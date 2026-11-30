@@ -431,7 +431,7 @@
         <translation>ທອງແດງດ້ານເທິງ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="430"/>
+        <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="431"/>
         <source>Inner Copper</source>
         <translation>ທອງແດງຊັ້ນໃນ</translation>
     </message>
@@ -4875,7 +4875,7 @@ This cutout is on the &quot;%1&quot; layer but does not have copper on both top 
         <translation>ທອງແດງດ້ານລຸ່ມ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/layer.cpp" line="371"/>
+        <location filename="libs/librepcb/core/types/layer.cpp" line="372"/>
         <source>Inner Copper %1</source>
         <translation>ທອງແດງຊັ້ນໃນ %1</translation>
     </message>
@@ -4883,12 +4883,12 @@ This cutout is on the &quot;%1&quot; layer but does not have copper on both top 
 <context>
     <name>Length</name>
     <message>
-        <location filename="libs/librepcb/core/types/length.h" line="488"/>
+        <location filename="libs/librepcb/core/types/length.h" line="487"/>
         <source>Value must be &gt;= 0!</source>
         <translation>ຄ່າຕ້ອງມີຫຼາຍກວ່າ ຫຼື ເທົ່າກັບ 0!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/length.h" line="604"/>
+        <location filename="libs/librepcb/core/types/length.h" line="603"/>
         <source>Value must be &gt; 0!</source>
         <translation>ຄ່າຕ້ອງມີຫຼາຍກວ່າ 0!</translation>
     </message>
@@ -5877,42 +5877,42 @@ It looks like this rule is not followed in this symbol. However, for irregular s
         <translation>ສີຟ້າ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="101"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="102"/>
         <source>Clear</source>
         <translation>ສີໃສ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="107"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="108"/>
         <source>Green</source>
         <translation>ສີຂຽວ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="113"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="114"/>
         <source>Green Matte</source>
         <translation>ສີຂຽວດ້ານ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="119"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="120"/>
         <source>Purple</source>
         <translation>ສີມ່ວງ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="125"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="126"/>
         <source>Red</source>
         <translation>ສີແດງ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="131"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="132"/>
         <source>White</source>
         <translation>ສີຂາວ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="138"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="139"/>
         <source>Yellow</source>
         <translation>ສີເຫຼືອງ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="145"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="146"/>
         <source>Other</source>
         <translation>ອື່ນໆ</translation>
     </message>

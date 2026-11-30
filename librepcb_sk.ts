@@ -431,7 +431,7 @@
         <translation>Spoje vrchné</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="430"/>
+        <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="431"/>
         <source>Inner Copper</source>
         <translation type="unfinished"/>
     </message>
@@ -4876,7 +4876,7 @@ Skontrolujte, či nechýba spojenie s iným vodičom alebo vývodom súčiastky 
         <translation>Spodné spoje</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/layer.cpp" line="371"/>
+        <location filename="libs/librepcb/core/types/layer.cpp" line="372"/>
         <source>Inner Copper %1</source>
         <translation>Vnútorné spoje %1</translation>
     </message>
@@ -4884,12 +4884,12 @@ Skontrolujte, či nechýba spojenie s iným vodičom alebo vývodom súčiastky 
 <context>
     <name>Length</name>
     <message>
-        <location filename="libs/librepcb/core/types/length.h" line="488"/>
+        <location filename="libs/librepcb/core/types/length.h" line="487"/>
         <source>Value must be &gt;= 0!</source>
         <translation>Hodnota musí byť &gt;= 0!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/length.h" line="604"/>
+        <location filename="libs/librepcb/core/types/length.h" line="603"/>
         <source>Value must be &gt; 0!</source>
         <translation>Hodnota musí byť &gt; 0!</translation>
     </message>
@@ -5896,42 +5896,42 @@ Zdá sa, že toto pravidlo sa v tomto symbole nedodržiava. V prípade nepravide
         <translation>Modrá</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="101"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="102"/>
         <source>Clear</source>
         <translation>Priehľadná</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="107"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="108"/>
         <source>Green</source>
         <translation>Zelená</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="113"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="114"/>
         <source>Green Matte</source>
         <translation>Zelená matná</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="119"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="120"/>
         <source>Purple</source>
         <translation>Purpurová</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="125"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="126"/>
         <source>Red</source>
         <translation>Červená</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="131"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="132"/>
         <source>White</source>
         <translation>Biela</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="138"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="139"/>
         <source>Yellow</source>
         <translation>Žltá</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="145"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="146"/>
         <source>Other</source>
         <translation>Iná</translation>
     </message>

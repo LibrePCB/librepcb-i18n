@@ -431,7 +431,7 @@
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="430"/>
+        <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="431"/>
         <source>Inner Copper</source>
         <translation type="unfinished"/>
     </message>
@@ -4859,7 +4859,7 @@ This cutout is on the &quot;%1&quot; layer but does not have copper on both top 
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/layer.cpp" line="371"/>
+        <location filename="libs/librepcb/core/types/layer.cpp" line="372"/>
         <source>Inner Copper %1</source>
         <translation type="unfinished"/>
     </message>
@@ -4867,12 +4867,12 @@ This cutout is on the &quot;%1&quot; layer but does not have copper on both top 
 <context>
     <name>Length</name>
     <message>
-        <location filename="libs/librepcb/core/types/length.h" line="488"/>
+        <location filename="libs/librepcb/core/types/length.h" line="487"/>
         <source>Value must be &gt;= 0!</source>
         <translation>值必须 &gt;= 0！</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/length.h" line="604"/>
+        <location filename="libs/librepcb/core/types/length.h" line="603"/>
         <source>Value must be &gt; 0!</source>
         <translation>值必须 &gt; 0！</translation>
     </message>
@@ -5862,42 +5862,42 @@ It looks like this rule is not followed in this symbol. However, for irregular s
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="101"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="102"/>
         <source>Clear</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="107"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="108"/>
         <source>Green</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="113"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="114"/>
         <source>Green Matte</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="119"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="120"/>
         <source>Purple</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="125"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="126"/>
         <source>Red</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="131"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="132"/>
         <source>White</source>
         <translation>白色</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="138"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="139"/>
         <source>Yellow</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="145"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="146"/>
         <source>Other</source>
         <translation>其他</translation>
     </message>

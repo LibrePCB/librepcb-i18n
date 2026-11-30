@@ -431,7 +431,7 @@
         <translation>Koppartopp</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="430"/>
+        <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="431"/>
         <source>Inner Copper</source>
         <translation>Inre koppar</translation>
     </message>
@@ -4875,7 +4875,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
         <translation>Botten koppar</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/layer.cpp" line="371"/>
+        <location filename="libs/librepcb/core/types/layer.cpp" line="372"/>
         <source>Inner Copper %1</source>
         <translation>Inre koppar %1</translation>
     </message>
@@ -4883,12 +4883,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
 <context>
     <name>Length</name>
     <message>
-        <location filename="libs/librepcb/core/types/length.h" line="488"/>
+        <location filename="libs/librepcb/core/types/length.h" line="487"/>
         <source>Value must be &gt;= 0!</source>
         <translation>Värdet måste vara &gt;= 0!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/length.h" line="604"/>
+        <location filename="libs/librepcb/core/types/length.h" line="603"/>
         <source>Value must be &gt; 0!</source>
         <translation>Värdet måste vara &gt; 0!</translation>
     </message>
@@ -5898,42 +5898,42 @@ Det verkar som om denna regel inte följs i denna symbol. Men för oregelbundna 
         <translation>Blå</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="101"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="102"/>
         <source>Clear</source>
         <translation>Rensa</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="107"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="108"/>
         <source>Green</source>
         <translation>Grönt</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="113"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="114"/>
         <source>Green Matte</source>
         <translation>Grön matt</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="119"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="120"/>
         <source>Purple</source>
         <translation>Lila</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="125"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="126"/>
         <source>Red</source>
         <translation>Röd</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="131"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="132"/>
         <source>White</source>
         <translation>Vit</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="138"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="139"/>
         <source>Yellow</source>
         <translation>Gul</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="145"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="146"/>
         <source>Other</source>
         <translation>Annat</translation>
     </message>

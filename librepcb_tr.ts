@@ -431,7 +431,7 @@
         <translation>Üst Bakır</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="430"/>
+        <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="431"/>
         <source>Inner Copper</source>
         <translation>İç Bakır</translation>
     </message>
@@ -4874,7 +4874,7 @@ Bu kesim &quot;%1&quot; katmanında, ancak tüm dış hattı boyunca hem üst he
         <translation>Alt Bakır</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/layer.cpp" line="371"/>
+        <location filename="libs/librepcb/core/types/layer.cpp" line="372"/>
         <source>Inner Copper %1</source>
         <translation>İç Bakır %1</translation>
     </message>
@@ -4882,12 +4882,12 @@ Bu kesim &quot;%1&quot; katmanında, ancak tüm dış hattı boyunca hem üst he
 <context>
     <name>Length</name>
     <message>
-        <location filename="libs/librepcb/core/types/length.h" line="488"/>
+        <location filename="libs/librepcb/core/types/length.h" line="487"/>
         <source>Value must be &gt;= 0!</source>
         <translation>Değer &gt;= 0 olmalıdır!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/length.h" line="604"/>
+        <location filename="libs/librepcb/core/types/length.h" line="603"/>
         <source>Value must be &gt; 0!</source>
         <translation>Değer &gt; 0 olmalıdır!</translation>
     </message>
@@ -5897,42 +5897,42 @@ Bu sembolde bu kuralın izlenmediği görülüyor. Ancak düzensiz sembol şekil
         <translation>Mavi</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="101"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="102"/>
         <source>Clear</source>
         <translation>Şeffaf</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="107"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="108"/>
         <source>Green</source>
         <translation>Yeşil</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="113"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="114"/>
         <source>Green Matte</source>
         <translation>Mat Yeşil</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="119"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="120"/>
         <source>Purple</source>
         <translation>Mor</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="125"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="126"/>
         <source>Red</source>
         <translation>Kırmızı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="131"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="132"/>
         <source>White</source>
         <translation>Beyaz</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="138"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="139"/>
         <source>Yellow</source>
         <translation>Sarı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="145"/>
+        <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="146"/>
         <source>Other</source>
         <translation>Diğer</translation>
     </message>
