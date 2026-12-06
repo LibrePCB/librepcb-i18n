@@ -4183,7 +4183,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1886"/>
         <source>Restore default value</source>
-        <translation type="unfinished"/>
+        <translation>Återställ standardvärdet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1894"/>
@@ -7662,14 +7662,14 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/board2dtab.cpp" line="1537"/>
         <source>Auto Net</source>
-        <translation type="unfinished"/>
+        <translation>Automatiskt nät</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/board2dtab.cpp" line="1539"/>
         <location filename="libs/librepcb/editor/project/board/board2dtab.cpp" line="1577"/>
         <location filename="libs/librepcb/editor/project/board/board2dtab.cpp" line="1899"/>
         <source>No Net</source>
-        <translation type="unfinished"/>
+        <translation>Inget nät</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/board2dtab.cpp" line="2561"/>
