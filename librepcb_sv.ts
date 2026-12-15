@@ -4797,7 +4797,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/types/layer.cpp" line="254"/>
         <source>Top Package Outlines</source>
-        <translation>Topppaketkonturer</translation>
+        <translation>Paketkonturer på ovansidan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/types/layer.cpp" line="262"/>
@@ -9759,7 +9759,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdcombineschematicbussegments.cpp" line="56"/>
         <source>Merge Bus Segments</source>
-        <translation>Slå samman busssegment</translation>
+        <translation>Slå samman buss-segment</translation>
     </message>
 </context>
 <context>
@@ -10310,7 +10310,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentadd.cpp" line="42"/>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentadd.cpp" line="50"/>
         <source>Add Bus Segment</source>
-        <translation>Lägg till busssegment</translation>
+        <translation>Lägg till buss-segment</translation>
     </message>
 </context>
 <context>
@@ -10318,7 +10318,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentaddelements.cpp" line="43"/>
         <source>Add Bus Segment Elements</source>
-        <translation>Lägg till busssegmentelement</translation>
+        <translation>Lägg till buss-segmentelement</translation>
     </message>
 </context>
 <context>
@@ -10326,7 +10326,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentedit.cpp" line="41"/>
         <source>Edit Bus Segment</source>
-        <translation>Redigera busssegment</translation>
+        <translation>Redigera buss-segment</translation>
     </message>
 </context>
 <context>
@@ -10334,7 +10334,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentremove.cpp" line="42"/>
         <source>Remove Bus Segment</source>
-        <translation>Ta bort busssegment</translation>
+        <translation>Ta bort buss-segment</translation>
     </message>
 </context>
 <context>
@@ -10342,7 +10342,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentremoveelements.cpp" line="44"/>
         <source>Remove Bus Segment Elements</source>
-        <translation>Ta bort busssegmentelement</translation>
+        <translation>Ta bort buss-segmentelement</translation>
     </message>
 </context>
 <context>
@@ -10487,7 +10487,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdsimplifyschematicsegments.cpp" line="60"/>
         <source>Simplify Schematic Net/Bus Segments</source>
-        <translation>Förenkla schematiska nät/busssegment</translation>
+        <translation>Förenkla schematiska nät/buss-segment</translation>
     </message>
 </context>
 <context>
@@ -15276,7 +15276,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;  - The update cannot be undone. It&apos;s recommended to first create a backup of the project!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { blanksteg: pre-wrap; }
+p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Noto Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Denna dialogruta låter dig uppdatera alla projektbibliotekselement till den senaste versionen som finns i arbetsytans bibliotek.&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Så om du modifierade några bibliotekselement i arbetsytan, tillämpar denna uppdatering dessa ändringar även på projektet.&lt;/p&gt;
@@ -15455,7 +15455,7 @@ Efteråt kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.ui" line="20"/>
         <source>Rename Bus Segment</source>
-        <translation>Byt namn på busssegment</translation>
+        <translation>Byt namn på buss-segment</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.ui" line="28"/>
@@ -15465,7 +15465,7 @@ Efteråt kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.ui" line="50"/>
         <source>Rename only this bus segment</source>
-        <translation>Byt namn på endast detta busssegment</translation>
+        <translation>Byt namn på endast detta buss-segment</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.ui" line="60"/>
@@ -15476,7 +15476,7 @@ Efteråt kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.cpp" line="134"/>
         <source>Change Bus of Bus Segment</source>
-        <translation>Ändra buss av busssegment</translation>
+        <translation>Ändra buss av buss-segment</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.cpp" line="151"/>
