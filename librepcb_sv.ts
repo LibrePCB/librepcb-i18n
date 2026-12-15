@@ -17740,12 +17740,12 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
         <translation>När det läggs till i ett schema, visa namnet på nätet som är anslutet till detta stift (om någon)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="327"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="328"/>
         <source>Change Symbol</source>
         <translation>Byt symbol</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="336"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="337"/>
         <source>Move Up</source>
         <translation>Flytta upp</translation>
     </message>
@@ -17816,7 +17816,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
         <translation>Detta paket innehåller inga signaler (ännu).</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentsignallistview.slint" line="319"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentsignallistview.slint" line="320"/>
         <source>Set Forced Net Name</source>
         <translation>Ställ in påtvingat nätnamn</translation>
     </message>
@@ -17895,68 +17895,68 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
 <context>
     <name>ui::ComponentVariantListItem</name>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="379"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="380"/>
         <source>Now define the names of the electrical signals of the component in the table below. Usually you can just keep the names from the symbol pins.</source>
         <translation>Definiera nu namnen på de elektriska signalerna för komponenten i tabellen nedan. Vanligtvis kan du bara behålla namnen från symbolnålarna.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="380"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="381"/>
         <source>Note that unconnected or inter-connected pins (i.e. duplicate signal names) are not allowed in this step, but you can rework them on the following pages.</source>
         <translation>Observera att oanslutna eller sammankopplade stift (dvs. dubbla signalnamn) inte är tillåtna i detta steg, men du kan omarbeta dem på följande sidor.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="397"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="398"/>
         <source>Variant</source>
         <translation>Variant</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="423"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="424"/>
         <source>Description</source>
         <translation>Beskrivning</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="451"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="452"/>
         <source>Norm</source>
         <translation>Norm</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="522"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="523"/>
         <source>Component Preview Placement</source>
         <translation>Komponentförhandsvisningsplacering</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="665"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="666"/>
         <source>This variant contains no gate!</source>
         <translation>Denna variant innehåller ingen grind!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="669"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="670"/>
         <source>Add gates to this component by choosing the corresponding symbols.</source>
         <translation>Lägg till grindar till denna komponent genom att välja motsvarande symboler.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="670"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="671"/>
         <source>Most components consist of only one gate, but for example a 4-channel ADC could be built up with four single-channel ADC gates.</source>
         <translation>De flesta komponenter består av endast en grind, men till exempel skulle en 4-kanals ADC kunna byggas upp med fyra enkanaliga ADC-grindar.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="671"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="672"/>
         <source>Those gates are all part of the same component, but can be placed individually in the schematics.</source>
         <translation>Dessa grindar är alla en del av samma komponent, men kan placeras individuellt i schemat.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="681"/>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="698"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="682"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="700"/>
         <source>Add Gate</source>
         <translation>Lägg till Gate</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="707"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="709"/>
         <source>Move Up</source>
         <translation>Flytta upp</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="717"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="719"/>
         <source>Set as Default</source>
         <translation>Ställ in som standard</translation>
     </message>
@@ -17964,7 +17964,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
 <context>
     <name>ui::ComponentVariantListView</name>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="774"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="776"/>
         <source>Add Variant</source>
         <translation>Lägg till variant</translation>
     </message>
@@ -18820,12 +18820,12 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
 <context>
     <name>ui::HomePanel</name>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="224"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="226"/>
         <source>Quick Access</source>
         <translation>Snabb åtkomst</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="244"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="246"/>
         <source>Workspace Projects</source>
         <translation>Arbetsplatsprojekt</translation>
     </message>
@@ -19651,57 +19651,57 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
         <translation>Det kan finnas några problem med ditt schema eller PCB, vänligen kontrollera meddelandena ovan innan du fortsätter.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="195"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="196"/>
         <source>Order %1</source>
         <translation>Beställ %1</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="212"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="213"/>
         <source>Open web browser after upload</source>
         <translation>Öppna webbläsaren efter uppladdning</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="230"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="231"/>
         <source>Finished the PCB design? Let it manufacture by one of our fabrication partners - easy, safe and fast!</source>
         <translation>Är du klar med PCB-designen? Låt den tillverkas av en av våra tillverkningspartner - enkelt, säkert och snabbt!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="238"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="239"/>
         <source>Electrical Rule Check</source>
         <translation>Kontroll av elektriska regler</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="248"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="249"/>
         <source>Design Rule Check</source>
         <translation>Designregelkontroll</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="288"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="289"/>
         <source>Upload Project</source>
         <translation>Ladda upp projekt</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="314"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="315"/>
         <source>Checking availability</source>
         <translation>Kontrollerar tillgänglighet</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="348"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="349"/>
         <source>Details</source>
         <translation>Detaljer</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="360"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="361"/>
         <source>This tool helps you to quickly and easily get your designed PCB manufactured. The project directory will be exported to a *.lppz archive and uploaded to the API server configured in your workspace settings. Afterwards you can continue the order process in the web browser, e.g. to choose the preferred manufacturing partner. Just try it!</source>
         <translation>Detta verktyg hjälper dig att snabbt och enkelt få ditt designade kretskort tillverkat. Projektkatalogen kommer att exporteras till ett *.lppz-arkiv och laddas upp till API-servern som konfigurerats i dina arbetsytainställningar. Efteråt kan du fortsätta beställningsprocessen i webbläsaren, t.ex. att välja den föredragna tillverkningspartnern. Bara prova!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="365"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="366"/>
         <source>Privacy Policy</source>
         <translation>Sekretesspolicy</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="377"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="378"/>
         <source>Privacy and transparency are important to us. Details about how this feature works behind the scenes are available here:</source>
         <translation>Integritet och transparens är viktigt för oss. Detaljer om hur den här funktionen fungerar bakom kulisserna finns här:</translation>
     </message>
@@ -19978,32 +19978,32 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
 <context>
     <name>ui::PackageTab</name>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1101"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1102"/>
         <source>Metadata</source>
         <translation>Metadata</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1102"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1103"/>
         <source>Pads</source>
         <translation>Kuddar</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1103"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1104"/>
         <source>Footprints</source>
         <translation>Fotspår</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1104"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1105"/>
         <source>3D Models</source>
         <translation>3D-modeller</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1200"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1201"/>
         <source>This package is used by the following devices:</source>
         <translation>Det här paketet används av följande enheter:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1201"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1202"/>
         <source>This package is not used by any device.</source>
         <translation>Det här paketet används inte av någon enhet.</translation>
     </message>
@@ -20287,32 +20287,32 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
 <context>
     <name>ui::QuickAccessListView</name>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="59"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="60"/>
         <source>Open the project</source>
         <translation>Öppna projektet</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="69"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="70"/>
         <source>Pin to Quick Access</source>
         <translation>Fäst till snabbåtkomst</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="69"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="70"/>
         <source>Unpin from Quick Access</source>
         <translation>Lossa från snabbåtkomst</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="77"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="78"/>
         <source>Pin/unpin the project to the quick access</source>
         <translation>Fäst/lösgör projektet till snabbåtkomsten</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="88"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="89"/>
         <source>Remove From Quick Access</source>
         <translation>Ta bort från snabbåtkomst</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="90"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="91"/>
         <source>Remove the project from the quick access list</source>
         <translation>Ta bort projektet från snabbåtkomstlistan</translation>
     </message>
@@ -20727,27 +20727,27 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
 <context>
     <name>ui::WorkspaceFolderTreeView</name>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="141"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="143"/>
         <source>Open the file or project</source>
         <translation>Öppna filen eller projektet</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="170"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="172"/>
         <source>Pin to Quick Access</source>
         <translation>Fäst till snabbåtkomst</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="170"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="172"/>
         <source>Unpin from Quick Access</source>
         <translation>Lossa från snabbåtkomst</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="178"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="180"/>
         <source>Pin/unpin the project to the quick access</source>
         <translation>Fäst/lösgör projektet till snabbåtkomsten</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="191"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="193"/>
         <source>Remove the file or directory from the file system</source>
         <translation>Ta bort filen eller katalogen från filsystemet</translation>
     </message>

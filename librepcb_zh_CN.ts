@@ -17642,12 +17642,12 @@ Attention: This will be applied immediately and cannot be undone!</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="327"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="328"/>
         <source>Change Symbol</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="336"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="337"/>
         <source>Move Up</source>
         <translation>向上移动</translation>
     </message>
@@ -17718,7 +17718,7 @@ Attention: This will be applied immediately and cannot be undone!</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentsignallistview.slint" line="319"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentsignallistview.slint" line="320"/>
         <source>Set Forced Net Name</source>
         <translation type="unfinished"/>
     </message>
@@ -17797,68 +17797,68 @@ Attention: This will be applied immediately and cannot be undone!</source>
 <context>
     <name>ui::ComponentVariantListItem</name>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="379"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="380"/>
         <source>Now define the names of the electrical signals of the component in the table below. Usually you can just keep the names from the symbol pins.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="380"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="381"/>
         <source>Note that unconnected or inter-connected pins (i.e. duplicate signal names) are not allowed in this step, but you can rework them on the following pages.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="397"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="398"/>
         <source>Variant</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="423"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="424"/>
         <source>Description</source>
         <translation>描述</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="451"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="452"/>
         <source>Norm</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="522"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="523"/>
         <source>Component Preview Placement</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="665"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="666"/>
         <source>This variant contains no gate!</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="669"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="670"/>
         <source>Add gates to this component by choosing the corresponding symbols.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="670"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="671"/>
         <source>Most components consist of only one gate, but for example a 4-channel ADC could be built up with four single-channel ADC gates.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="671"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="672"/>
         <source>Those gates are all part of the same component, but can be placed individually in the schematics.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="681"/>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="698"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="682"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="700"/>
         <source>Add Gate</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="707"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="709"/>
         <source>Move Up</source>
         <translation>向上移动</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="717"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="719"/>
         <source>Set as Default</source>
         <translation type="unfinished"/>
     </message>
@@ -17866,7 +17866,7 @@ Attention: This will be applied immediately and cannot be undone!</source>
 <context>
     <name>ui::ComponentVariantListView</name>
     <message>
-        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="774"/>
+        <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="776"/>
         <source>Add Variant</source>
         <translation type="unfinished"/>
     </message>
@@ -18722,12 +18722,12 @@ Attention: This will be applied immediately and cannot be undone!</source>
 <context>
     <name>ui::HomePanel</name>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="224"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="226"/>
         <source>Quick Access</source>
         <translation>快速访问</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="244"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="246"/>
         <source>Workspace Projects</source>
         <translation>工作区工程</translation>
     </message>
@@ -19553,57 +19553,57 @@ Attention: This will be applied immediately and cannot be undone!</source>
         <translation>您的原理图或电路板可能存在一些问题，请在继续操作前先查看上方的提示信息。</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="195"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="196"/>
         <source>Order %1</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="212"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="213"/>
         <source>Open web browser after upload</source>
         <translation>上传后打开网络浏览器</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="230"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="231"/>
         <source>Finished the PCB design? Let it manufacture by one of our fabrication partners - easy, safe and fast!</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="238"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="239"/>
         <source>Electrical Rule Check</source>
         <translation>电气规则检查</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="248"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="249"/>
         <source>Design Rule Check</source>
         <translation>设计规则检查</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="288"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="289"/>
         <source>Upload Project</source>
         <translation>上传工程</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="314"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="315"/>
         <source>Checking availability</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="348"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="349"/>
         <source>Details</source>
         <translation>详情</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="360"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="361"/>
         <source>This tool helps you to quickly and easily get your designed PCB manufactured. The project directory will be exported to a *.lppz archive and uploaded to the API server configured in your workspace settings. Afterwards you can continue the order process in the web browser, e.g. to choose the preferred manufacturing partner. Just try it!</source>
         <translation>此工具可助您快速、轻松地将您设计的 PCB 送交制造。工程目录将被导出为 *.lppz 归档，并上传至您工作区设置中配置的 API 服务器。随后，您可以在网页浏览器中继续订购流程，例如选择首选的制造合作伙伴。快试一试吧！</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="365"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="366"/>
         <source>Privacy Policy</source>
         <translation>隐私政策</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="377"/>
+        <location filename="libs/librepcb/ui/project/orderpanel.slint" line="378"/>
         <source>Privacy and transparency are important to us. Details about how this feature works behind the scenes are available here:</source>
         <translation>我们非常重视隐私和透明度。有关此功能后台运作的详细信息，请参阅此处：</translation>
     </message>
@@ -19880,32 +19880,32 @@ Attention: This will be applied immediately and cannot be undone!</source>
 <context>
     <name>ui::PackageTab</name>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1101"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1102"/>
         <source>Metadata</source>
         <translation>元数据</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1102"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1103"/>
         <source>Pads</source>
         <translation>焊盘</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1103"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1104"/>
         <source>Footprints</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1104"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1105"/>
         <source>3D Models</source>
         <translation>3D 模型</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1200"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1201"/>
         <source>This package is used by the following devices:</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1201"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1202"/>
         <source>This package is not used by any device.</source>
         <translation type="unfinished"/>
     </message>
@@ -20189,32 +20189,32 @@ Attention: This will be applied immediately and cannot be undone!</source>
 <context>
     <name>ui::QuickAccessListView</name>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="59"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="60"/>
         <source>Open the project</source>
         <translation>打开项目</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="69"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="70"/>
         <source>Pin to Quick Access</source>
         <translation>固定到快速访问</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="69"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="70"/>
         <source>Unpin from Quick Access</source>
         <translation>从快速访问中取消固定</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="77"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="78"/>
         <source>Pin/unpin the project to the quick access</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="88"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="89"/>
         <source>Remove From Quick Access</source>
         <translation>从快速访问中移除</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="90"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="91"/>
         <source>Remove the project from the quick access list</source>
         <translation type="unfinished"/>
     </message>
@@ -20629,27 +20629,27 @@ Attention: This will be applied immediately and cannot be undone!</source>
 <context>
     <name>ui::WorkspaceFolderTreeView</name>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="141"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="143"/>
         <source>Open the file or project</source>
         <translation>打开文件或项目</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="170"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="172"/>
         <source>Pin to Quick Access</source>
         <translation>固定到快速访问</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="170"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="172"/>
         <source>Unpin from Quick Access</source>
         <translation>从快速访问中取消固定</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="178"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="180"/>
         <source>Pin/unpin the project to the quick access</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/homepanel.slint" line="191"/>
+        <location filename="libs/librepcb/ui/homepanel.slint" line="193"/>
         <source>Remove the file or directory from the file system</source>
         <translation>从文件系统中删除文件或目录</translation>
     </message>
