@@ -14889,7 +14889,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/partinformationtooltip.cpp" line="144"/>
         <source>For more information about the part, click on the source logo above.</source>
-        <translation>För mer information om delen, klicka på källlogotypen ovan.</translation>
+        <translation>Klicka på källans logotyp ovan för mer information om delen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/partinformationtooltip.cpp" line="198"/>
