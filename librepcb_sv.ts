@@ -511,7 +511,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="137"/>
         <source>Override DRC settings by providing a *.lp file containing custom settings. If not set, the settings from the boards will be used instead.</source>
-        <translation>Åsidosätt DRC-inställningar genom att tillhandahålla en *.lp-fil som innehåller anpassade inställningar. Om den inte är inställd kommer inställningarna från kretskorten att användas istället.</translation>
+        <translation>Åsidosätt DRC-inställningar genom att tillhandahålla en *.lp-fil som innehåller anpassade inställningar. Om den inte är inställd kommer inställningarna från kretskorten att användas i stället.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="140"/>
@@ -550,7 +550,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="150"/>
         <source>Override output jobs with a *.lp file containing custom jobs. If not set, the jobs from the project will be used instead.</source>
-        <translation>Åsidosätt utdatajobb med en *.lp-fil som innehåller anpassade jobb. Om inte inställt kommer jobben från projektet att användas istället.</translation>
+        <translation>Åsidosätt utdatajobb med en *.lp-fil som innehåller anpassade jobb. Om inte inställt kommer jobben från projektet att användas i stället.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="155"/>
@@ -595,7 +595,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="189"/>
         <source>Override PCB fabrication output settings by providing a *.lp file containing custom settings. If not set, the settings from the boards will be used instead.</source>
-        <translation>Åsidosätt utskriftsinställningar för PCB-tillverkning genom att tillhandahålla en *.lp-fil som innehåller anpassade inställningar. Om den inte är inställd kommer inställningarna från kretskorten att användas istället.</translation>
+        <translation>Åsidosätt utskriftsinställningar för PCB-tillverkning genom att tillhandahålla en *.lp-fil som innehåller anpassade inställningar. Om den inte är inställd kommer inställningarna från kretskorten att användas i stället.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="195"/>
@@ -620,7 +620,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="218"/>
         <source>Same as &apos;%1&apos;, but allows to specify boards by index instead of by name.</source>
-        <translation>Samma som &apos;%1&apos;, men gör det möjligt att specificera PCB med index istället för med namn.</translation>
+        <translation>Samma som &apos;%1&apos;, men gör det möjligt att specificera PCB med index i stället för med namn.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="221"/>
@@ -641,7 +641,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="235"/>
         <source>Same as &apos;%1&apos;, but allows to specify assembly variants by index instead of by name.</source>
-        <translation>Samma som &apos;%1&apos;, men tillåter att specificera monteringsvarianter efter index istället för efter namn.</translation>
+        <translation>Samma som &apos;%1&apos;, men tillåter att specificera monteringsvarianter efter index i stället för efter namn.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="241"/>
@@ -1099,7 +1099,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1803"/>
         <source>This application version is UNSTABLE! Option &apos;%1&apos; is disabled to avoid breaking projects or libraries. Please use a stable release instead.</source>
-        <translation>Denna applikationsversion är INSTABIL! Alternativet &apos;%1&apos; är inaktiverat för att undvika att projekt eller bibliotek går sönder. Använd en stabil version istället.</translation>
+        <translation>Denna applikationsversion är INSTABIL! Alternativet &apos;%1&apos; är inaktiverat för att undvika att projekt eller bibliotek går sönder. Använd en stabil version i stället.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1831"/>
@@ -2152,7 +2152,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men skär kopparlager längs d
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1895"/>
         <source>The thermal spoke width of the plane is set to a value smaller than the planes minimum width, which is not allowed. Therefore the plane filling algorithm ignores the specified spoke width and uses the specified minimum width instead.</source>
-        <translation>Den termiska ekerbredden på planet är inställd på ett värde som är mindre än planets minimibredd, vilket inte är tillåtet. Därför ignorerar planfyllningsalgoritmen den specificerade ekerbredden och använder istället den specificerade minimibredden.</translation>
+        <translation>Den termiska ekerbredden på planet är inställd på ett värde som är mindre än planets minimibredd, vilket inte är tillåtet. Därför ignorerar planfyllningsalgoritmen den specificerade ekerbredden och använder i stället den specificerade minimibredden.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1900"/>
@@ -5023,7 +5023,7 @@ Om den här enheten inte representerar en beställningsbar del, ignorera bara de
 For neutral packages (e.g. SOT23), pads should be named only by numbers anyway, not by functionality (e.g. name them &apos;1&apos;, &apos;2&apos;, &apos;3&apos; instead of &apos;D&apos;, &apos;G&apos;, &apos;S&apos;).</source>
         <translation>Alla förpackningsblock måste ha unika namn, annars kan de inte särskiljas senare i enhetsredigeraren. Om din del har flera avledningar med samma funktionalitet (t.ex. flera GND-avledningar), kan du tilldela alla dessa pads till samma komponentsignal senare i enhetsredigeraren.
 
-För neutrala förpackningar (t.ex. SOT23) ska pads bara benämnas med siffror ändå, inte efter funktionalitet (t.ex. namnge dem &apos;1&apos;, &apos;2&apos;, &apos;3&apos; istället för &apos;D&apos;, &apos;G&apos;, &apos;S&apos;).</translation>
+För neutrala förpackningar (t.ex. SOT23) ska pads bara benämnas med siffror ändå, inte efter funktionalitet (t.ex. namnge dem &apos;1&apos;, &apos;2&apos;, &apos;3&apos; i stället för &apos;D&apos;, &apos;G&apos;, &apos;S&apos;).</translation>
     </message>
 </context>
 <context>
@@ -5036,7 +5036,7 @@ För neutrala förpackningar (t.ex. SOT23) ska pads bara benämnas med siffror �
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="42"/>
         <source>All symbol pins must have unique names, otherwise they cannot be distinguished later in the component editor. If your part has several pins with same functionality (e.g. multiple GND pins), you should add only one of these pins to the symbol. The assignment to multiple leads should be done in the device editor instead.</source>
-        <translation>Alla symbolstift måste ha unika namn, annars kan de inte särskiljas senare i komponentredigeraren. Om din del har flera stift med samma funktionalitet (t.ex. flera GND-stift), bör du bara lägga till en av dessa stift till symbolen. Tilldelningen till flera leads bör göras i enhetsredigeraren istället.</translation>
+        <translation>Alla symbolstift måste ha unika namn, annars kan de inte särskiljas senare i komponentredigeraren. Om din del har flera stift med samma funktionalitet (t.ex. flera GND-stift), bör du bara lägga till en av dessa stift till symbolen. Tilldelningen till flera leads bör göras i enhetsredigeraren i stället.</translation>
     </message>
 </context>
 <context>
@@ -5049,7 +5049,7 @@ För neutrala förpackningar (t.ex. SOT23) ska pads bara benämnas med siffror �
     <message>
         <location filename="libs/librepcb/core/library/cmp/componentcheckmessages.cpp" line="42"/>
         <source>All component signals must have unique names, otherwise they cannot be distinguished later in the device editor. If your part has several pins which are electrically exactly equal (e.g. multiple GND pins), you should add only one of these pins as a component signal. The assignment to multiple pins should be done in the device editor instead.</source>
-        <translation>Alla komponentsignaler måste ha unika namn, annars kan de inte särskiljas senare i enhetsredigeraren. Om din del har flera stift som är elektriskt exakt lika (t.ex. flera GND-stift), bör du bara lägga till en av dessa stift som en komponentsignal. Tilldelningen till flera stift bör göras i enhetsredigeraren istället.</translation>
+        <translation>Alla komponentsignaler måste ha unika namn, annars kan de inte särskiljas senare i enhetsredigeraren. Om din del har flera stift som är elektriskt exakt lika (t.ex. flera GND-stift), bör du bara lägga till en av dessa stift som en komponentsignal. Tilldelningen till flera stift bör göras i enhetsredigeraren i stället.</translation>
     </message>
 </context>
 <context>
@@ -5563,7 +5563,7 @@ Det rekommenderas att prefixet inverterade stiftnamn med &quot;%1&quot;, oavsett
 For THT pads, the origin must be located within a drill hole since on some layers the pad might only have a small annular ring instead of the full pad shape.</source>
         <translation>Ursprunget för varje dyna måste placeras inom dess kopparområde, annars ansluts inte spåren ordentligt.
 
-För THT-kuddar måste utgångspunkten vara placerad i ett borrhål, eftersom på vissa lager kan dynan bara ha en liten ringformad ring istället för den fullständiga dynans form.</translation>
+För THT-kuddar måste utgångspunkten vara placerad i ett borrhål, eftersom på vissa lager kan dynan bara ha en liten ringformad ring i stället för den fullständiga dynans form.</translation>
     </message>
 </context>
 <context>
@@ -11493,7 +11493,7 @@ Vill du verkligen stänga den?</translation>
         <translation>Tänk på dessa viktiga anmärkningar när du använder det här verktyget:
 &lt;ul&gt;
   &lt;li&gt;LibrePCB-bibliotek är organiserade annorlunda än EAGLE-bibliotek, så kvaliteten på de importerade elementen kommer sannolikt inte att vara lika hög som när man skapar dem manuellt från grunden. Viss manuell omarbetning kan behövas efter importen.&lt;/li&gt;
-  &lt;li&gt;Om du importerar bibliotekselement flera gånger kommer du att få dubbletter. Det rekommenderas att importera varje EAGLE-bibliotek endast en gång. Så du bör välja alla element du någonsin kan behöva, istället för att importera ett bibliotek steg för steg.&lt;/li&gt;
+  &lt;li&gt;Om du importerar bibliotekselement flera gånger kommer du att få dubbletter. Det rekommenderas att importera varje EAGLE-bibliotek endast en gång. Så du bör välja alla element du någonsin kan behöva, i stället för att importera ett bibliotek steg för steg.&lt;/li&gt;
   &lt;li&gt;E, speciellt om du planerar att importera många element, kan det vara en bra idé att skapa ett separat LibrePCB-bibliotek för dem. Detta ger en tydlig åtskillnad mellan importerade element och manuellt skapade element.&lt;/li&gt;
 &lt;/ul&gt;</translation>
     </message>
@@ -11905,7 +11905,7 @@ Varning: Detta kan inte ångras!</translation>
         <source>Export slots as drilled (G85) instead of routed (G00..G03).
 Not recommended unless the G00..G03 are causing troubles with the PCB manufacturer.
 Attention: Curved slots are not supported in G85 mode (will raise an error).</source>
-        <translation>Exportera spår som borrade (G85) istället för dragna (G00..G03).
+        <translation>Exportera spår som borrade (G85) i stället för dragna (G00..G03).
 Rekommenderas inte om inte G00..G03 orsakar problem med PCB-tillverkaren.
 Observera: Böjda platser stöds inte i G85-läge (kommer att visa ett fel).</translation>
     </message>
@@ -11991,7 +11991,7 @@ Observera: Böjda platser stöds inte i G85-läge (kommer att visa ett fel).</tr
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/gerberexcellonoutputjobwidget.cpp" line="66"/>
         <source>As a simpler and faster alternative, you could use the &lt;a href=&quot;%1&quot;&gt;Order PCB&lt;/a&gt; feature instead.</source>
-        <translation>Som ett enklare och snabbare alternativ kan du använda &lt;a href=&quot;%1&quot;&gt;Order PCB&lt;/a&gt;-funktionen istället.</translation>
+        <translation>Som ett enklare och snabbare alternativ kan du använda &lt;a href=&quot;%1&quot;&gt;Order PCB&lt;/a&gt;-funktionen i stället.</translation>
     </message>
 </context>
 <context>
@@ -12281,7 +12281,7 @@ Observera: Böjda platser stöds inte i G85-läge (kommer att visa ett fel).</tr
     <message>
         <location filename="libs/librepcb/editor/dialogs/graphicsexportdialog.cpp" line="123"/>
         <source>Copy the image to the clipboard instead of saving it as a file.</source>
-        <translation>Kopiera bilden till urklipp istället för att spara den som en fil.</translation>
+        <translation>Kopiera bilden till urklipp i stället för att spara den som en fil.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/graphicsexportdialog.cpp" line="132"/>
@@ -13557,7 +13557,7 @@ Vill du spara dem innan du stänger den?</translation>
         <source>WARNING: Library elements must normally NOT be removed because this will break other elements which depend on this one! They should be just marked as deprecated instead.
 
 Are you still sure to delete the following library elements?</source>
-        <translation>VARNING: Bibliotekselement får normalt INTE tas bort eftersom detta kommer att bryta andra element som är beroende av detta! De bör bara markeras som utfasade istället.
+        <translation>VARNING: Bibliotekselement får normalt INTE tas bort eftersom detta kommer att bryta andra element som är beroende av detta! De bör bara markeras som utfasade i stället.
 
 Är du fortfarande säker på att ta bort följande bibliotekselement?</translation>
     </message>
@@ -14252,7 +14252,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="276"/>
         <source>Since this project does not have any output jobs at all yet, you may even add a complete set of output jobs instead with the link at the bottom left. Just try it out!</source>
-        <translation>Eftersom det här projektet inte har några utdatajobb alls ännu, kan du till och med lägga till en komplett uppsättning utdatajobb istället med länken längst ner till vänster. Bara prova!</translation>
+        <translation>Eftersom det här projektet inte har några utdatajobb alls ännu, kan du till och med lägga till en komplett uppsättning utdatajobb i stället med länken längst ner till vänster. Bara prova!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="281"/>
@@ -18362,7 +18362,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/library/downloadlibrarytab.slint" line="127"/>
         <source>URL does not seem to point to a ZIP file. Consider using this URL instead:</source>
-        <translation>URL verkar inte peka på en ZIP-fil. Överväg att använda den här webbadressen istället:</translation>
+        <translation>URL verkar inte peka på en ZIP-fil. Överväg att använda den här webbadressen i stället:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/downloadlibrarytab.slint" line="147"/>
@@ -18387,7 +18387,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/library/downloadlibrarytab.slint" line="66"/>
         <source>Please note that this is not the preferred way to install libraries as they won&apos;t be kept up to date. For our official libraries, it&apos;s recommended to install them from the libraries panel instead, which allows to keep libraries up to date.</source>
-        <translation>Observera att detta inte är det föredragna sättet att installera bibliotek eftersom de inte kommer att hållas uppdaterade. För våra officiella bibliotek rekommenderas det att installera dem från bibliotekspanelen istället, vilket gör det möjligt att hålla biblioteken uppdaterade.</translation>
+        <translation>Observera att detta inte är det föredragna sättet att installera bibliotek eftersom de inte kommer att hållas uppdaterade. För våra officiella bibliotek rekommenderas det att installera dem från bibliotekspanelen i stället, vilket gör det möjligt att hålla biblioteken uppdaterade.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/downloadlibrarytab.slint" line="84"/>
