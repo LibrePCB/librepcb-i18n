@@ -11349,7 +11349,7 @@ Vill du verkligen stänga den?</translation>
   &lt;li&gt;Review and rework geometry of symbols and footprints&lt;/li&gt;
   &lt;li&gt;Fix any remaining warnings shown in the library editor&lt;/li&gt;
 &lt;/ul&gt;</source>
-        <translation>&lt;p&gt;A Efter importen rekommenderas det starkt att utföra följande uppgifter med vart och ett av de importerade elementen: &lt;/p&gt;
+        <translation>&lt;p&gt;Efter importen rekommenderas det starkt att utföra följande uppgifter med vart och ett av de importerade elementen: &lt;/p&gt;
 &lt;ul&gt;
   &lt;li&gt;Atilldela rimliga kategorier (om inte gjort ännu)&lt;/li&gt;
   &lt;li&gt; Granska och omarbeta geometrin för symboler och fotspår&lt;/li&gt;
@@ -14799,7 +14799,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2559"/>
         <source>Apply to all unspecified pads</source>
-        <translation>Applicera på alla ospecificerade bindor</translation>
+        <translation>Tillämpa på alla ospecificerade anslutningsytor</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2582"/>
