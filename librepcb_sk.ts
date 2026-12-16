@@ -20566,17 +20566,17 @@ Upozornenie: Táto zmena bude vykonaná okamžite a nemožno ju vrátiť späť!
 <context>
     <name>ui::StatusBar</name>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="297"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>Grid Interval</source>
         <translation>Interval rastra</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="297"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>scroll up/down on hover</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="333"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="334"/>
         <source>Grid Style</source>
         <translation>Štýl Rastra</translation>
     </message>

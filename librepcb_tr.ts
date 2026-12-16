@@ -20548,17 +20548,17 @@ Dikkat: Bu hemen uygulanacak ve geri alınamaz!</translation>
 <context>
     <name>ui::StatusBar</name>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="297"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>Grid Interval</source>
         <translation>Izgara Aralığı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="297"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>scroll up/down on hover</source>
         <translation>üzerine gelip yukarı/aşağı kaydırın</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="333"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="334"/>
         <source>Grid Style</source>
         <translation>Izgara Stili</translation>
     </message>

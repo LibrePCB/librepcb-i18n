@@ -20444,17 +20444,17 @@ Attenzione: questo verrà applicato immediatamente e non può essere annullato!<
 <context>
     <name>ui::StatusBar</name>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="297"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>Grid Interval</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="297"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>scroll up/down on hover</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="333"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="334"/>
         <source>Grid Style</source>
         <translation type="unfinished"/>
     </message>

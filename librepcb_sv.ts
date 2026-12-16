@@ -20569,17 +20569,17 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
 <context>
     <name>ui::StatusBar</name>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="297"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>Grid Interval</source>
         <translation>Rutnätsintervall</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="297"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>scroll up/down on hover</source>
         <translation>scrolla upp/ner när du håller muspekaren</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="333"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="334"/>
         <source>Grid Style</source>
         <translation>Rutnät stil</translation>
     </message>

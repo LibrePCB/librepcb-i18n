@@ -20536,17 +20536,17 @@ Attention: This will be applied immediately and cannot be undone!</source>
 <context>
     <name>ui::StatusBar</name>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="297"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>Grid Interval</source>
         <translation>ໄລຍະຫ່າງເສັ້ນຕາຕະລາງ (Grid)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="297"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>scroll up/down on hover</source>
         <translation>ເລື່ອນຂຶ້ນ/ລົງ ເມື່ອຊີ້ເມົ້າ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="333"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="334"/>
         <source>Grid Style</source>
         <translation>ຮູບແບບເສັ້ນຕາຕະລາງ</translation>
     </message>
