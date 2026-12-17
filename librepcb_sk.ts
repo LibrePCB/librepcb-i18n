@@ -18438,47 +18438,47 @@ Upozornenie: Táto zmena bude vykonaná okamžite a nemožno ju vrátiť späť!
         <translation>Vrstvy</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="18"/>
+        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="17"/>
         <source>Top</source>
         <translation>Vrchná</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="22"/>
+        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="18"/>
         <source>Inner</source>
         <translation>Vnútorná</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="26"/>
+        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="19"/>
         <source>Bottom</source>
         <translation>Spodná</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="43"/>
+        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="39"/>
         <source>Keepout</source>
         <translation>Zakázaná oblasť</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="46"/>
+        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="41"/>
         <source>Copper</source>
         <translation>Vodiný prvok</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="50"/>
+        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="42"/>
         <source>Planes</source>
         <translation>Vyplnené plochy</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="54"/>
+        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="43"/>
         <source>Exposures</source>
         <translation>Odmaskovanie</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="58"/>
+        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="44"/>
         <source>Devices</source>
         <translation>Súčiastky</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="78"/>
+        <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="68"/>
         <source>Arc Angle</source>
         <translation>Uhol oblúka</translation>
     </message>
@@ -18610,27 +18610,27 @@ Upozornenie: Táto zmena bude vykonaná okamžite a nemožno ju vrátiť späť!
         <translation>Zakázaná oblasť</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/board/drawzonetoolbar.slint" line="31"/>
+        <location filename="libs/librepcb/ui/project/board/drawzonetoolbar.slint" line="30"/>
         <source>Copper</source>
         <translation>Vodiný prvok</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/board/drawzonetoolbar.slint" line="35"/>
+        <location filename="libs/librepcb/ui/project/board/drawzonetoolbar.slint" line="31"/>
         <source>Planes</source>
         <translation>Vyplnené plochy</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/board/drawzonetoolbar.slint" line="39"/>
+        <location filename="libs/librepcb/ui/project/board/drawzonetoolbar.slint" line="32"/>
         <source>Exposures</source>
         <translation>Odmaskovanie</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/board/drawzonetoolbar.slint" line="43"/>
+        <location filename="libs/librepcb/ui/project/board/drawzonetoolbar.slint" line="33"/>
         <source>Devices</source>
         <translation>Súčiastky</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/project/board/drawzonetoolbar.slint" line="63"/>
+        <location filename="libs/librepcb/ui/project/board/drawzonetoolbar.slint" line="57"/>
         <source>Arc Angle</source>
         <translation>Uhol oblúka</translation>
     </message>
