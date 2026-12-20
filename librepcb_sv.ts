@@ -1407,7 +1407,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1121"/>
         <source>Via in copper keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is net name</comment>
-        <translation>Via i kopparskyddszon: &apos;%1&apos;</translation>
+        <translation>Via i kopparspärrområdet: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1138"/>
@@ -1571,7 +1571,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1411"/>
         <source>Via in exposure keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is net name</comment>
-        <translation>Via i exponeringsskyddszon: &apos;%1&apos;</translation>
+        <translation>Via i spärrat exponeringsområde: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1425"/>
@@ -1740,7 +1740,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1873"/>
         <source>The via is only drilled between one layer and is therefore invalid.</source>
-        <translation>Via borras endast mellan ett lager och är därför ogiltig.</translation>
+        <translation>Vian är endast borrad genom ett lager och är därför ogiltig.</translation>
     </message>
 </context>
 <context>
@@ -1749,7 +1749,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1511"/>
         <source>Via annular ring of &apos;%1&apos; &lt; %2 %3</source>
         <comment>Placeholders: Net name, minimum annular width, unit</comment>
-        <translation>Via ringformad ring av &apos;%1&apos; &lt; %2 %3</translation>
+        <translation>Ringbredd för via &apos;%1&apos; &lt; %2 %3</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1515"/>
@@ -1803,7 +1803,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1603"/>
         <source>Via drill diameter of &apos;%1&apos;: %2 &lt; %3 %4</source>
         <comment>Placeholders: Net name, actual diameter, minimum diameter</comment>
-        <translation>Via borrdiameter på &apos;%1&apos;: %2 &lt; %3 %4</translation>
+        <translation>Borrdiameter för via &apos;%1&apos;: %2 &lt; %3 %4</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1608"/>
@@ -2228,7 +2228,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1963"/>
         <source>The via is connected on less than two layers, thus it seems to be useless.</source>
-        <translation>Via är ansluten på mindre än två lager, så det verkar vara värdelöst.</translation>
+        <translation>Vian är ansluten till färre än två lager och verkar därför vara överflödig.</translation>
     </message>
 </context>
 <context>
@@ -2806,7 +2806,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="617"/>
         <source>Generate IPC-D-356A Netlist</source>
-        <translation>Generera IPC-D-356A Netlist</translation>
+        <translation>Generera nätlista i IPC-D-356A-format</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="618"/>
@@ -7697,7 +7697,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/board2dtab.cpp" line="2660"/>
         <source>Export IPC D-356A Netlist</source>
-        <translation>Exportera IPC D-356A Netlist</translation>
+        <translation>Exportera nätlista i IPC-D-356A-format</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/board2dtab.cpp" line="2724"/>
@@ -7879,7 +7879,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="459"/>
         <source>Add Pad to Board</source>
-        <translation>Lägg till Pad till PCB</translation>
+        <translation>Lägg till lödö på kortet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="481"/>
@@ -8085,7 +8085,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2396"/>
         <source>Net</source>
-        <translation>Netto</translation>
+        <translation>Nät</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2399"/>
@@ -8175,7 +8175,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="14"/>
         <source>Pad Properties</source>
-        <translation>Pad egenskaper</translation>
+        <translation>Lödöns egenskaper</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="24"/>
@@ -8185,7 +8185,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="33"/>
         <source>Net:</source>
-        <translation>Netto:</translation>
+        <translation>Nät:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="40"/>
@@ -8494,7 +8494,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardplanepropertiesdialog.ui" line="14"/>
         <source>Plane Properties</source>
-        <translation>Plane Properties</translation>
+        <translation>Kopparplans egenskaper</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardplanepropertiesdialog.ui" line="25"/>
@@ -8670,7 +8670,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="280"/>
         <source>Autom. Pads Annular Ring:</source>
-        <translation>Autom. Pads ringformig ring:</translation>
+        <translation>Autom. ringbredd för lödöar:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="298"/>
@@ -8685,7 +8685,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="318"/>
         <source>Vias Annular Ring:</source>
-        <translation>Vias ringformad ring:</translation>
+        <translation>Ringbredd för vior:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="325"/>
@@ -8730,7 +8730,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="407"/>
         <source>Tented Vias Diameter:</source>
-        <translation>Tältad Vias Diameter:</translation>
+        <translation>Diameter för täckta vior:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="454"/>
@@ -8760,7 +8760,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="659"/>
         <source>Blind Vias</source>
-        <translation>Blind Vias</translation>
+        <translation>Blinda vior</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="666"/>
@@ -8775,7 +8775,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="686"/>
         <source>Buried Vias</source>
-        <translation>Begravda Vias</translation>
+        <translation>Begravda vior</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="693"/>
@@ -8820,7 +8820,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="761"/>
         <source>Via Types:</source>
-        <translation>Via typer:</translation>
+        <translation>Viatyper:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="771"/>
@@ -8953,7 +8953,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="14"/>
         <source>Via Properties</source>
-        <translation>Via Properties</translation>
+        <translation>Vians egenskaper</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="25"/>
@@ -10374,7 +10374,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicnetlabeladd.cpp" line="41"/>
         <source>Add Net Label</source>
-        <translation>Lägg till Net Label</translation>
+        <translation>Lägg till nätnamnsetikett</translation>
     </message>
 </context>
 <context>
@@ -11627,7 +11627,7 @@ Varning: Detta kan inte ångras!</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/footprintpadpropertiesdialog.ui" line="14"/>
         <source>Pad Properties</source>
-        <translation>Pad egenskaper</translation>
+        <translation>Lödöns egenskaper</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/footprintpadpropertiesdialog.ui" line="24"/>
@@ -11825,7 +11825,7 @@ Varning: Detta kan inte ångras!</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/footprintpadpropertiesdialog.cpp" line="409"/>
         <source>Pad has no holes</source>
-        <translation>Pad har inga hål</translation>
+        <translation>Lödön har inga hål</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/footprintpadpropertiesdialog.cpp" line="458"/>
@@ -14442,7 +14442,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_addholes.cpp" line="139"/>
         <source>Add Footprint Hole</source>
-        <translation>Lägg till Footprint Hole</translation>
+        <translation>Lägg till hål i kapslingsmönstret</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_addholes.cpp" line="152"/>
@@ -14472,7 +14472,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_drawcircle.cpp" line="200"/>
         <source>Add Footprint Circle</source>
-        <translation>Lägg till Footprint Circle</translation>
+        <translation>Lägg till cirkel i kapslingsmönstret</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_drawcircle.cpp" line="213"/>
@@ -14488,7 +14488,7 @@ Vill du spara dem innan du stänger den?</translation>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_drawpolygonbase.cpp" line="278"/>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_drawpolygonbase.cpp" line="372"/>
         <source>Add Footprint Polygon</source>
-        <translation>Lägg till Footprint Polygon</translation>
+        <translation>Lägg till polygon i kapslingsmönstret</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_drawpolygonbase.cpp" line="293"/>
@@ -14564,7 +14564,7 @@ Vill du spara dem innan du stänger den?</translation>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_drawzone.cpp" line="216"/>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_drawzone.cpp" line="284"/>
         <source>Add Footprint Zone</source>
-        <translation>Lägg till Footprint Zone</translation>
+        <translation>Lägg till zon i kapslingsmönstret</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_drawzone.cpp" line="231"/>
@@ -15540,7 +15540,7 @@ Efteråt kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamenetsegmentdialog.cpp" line="136"/>
         <source>Change net of net segment</source>
-        <translation>Förändring netto efter nettosegment</translation>
+        <translation>Ändra nät för nätsegment</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamenetsegmentdialog.cpp" line="156"/>
@@ -15801,7 +15801,7 @@ Efteråt kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1442"/>
         <source>Net</source>
-        <translation>Netto</translation>
+        <translation>Nät</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1445"/>
@@ -15826,7 +15826,7 @@ Efteråt kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1458"/>
         <source>Pad(s)</source>
-        <translation>Pad(ar)</translation>
+        <translation>Lödöar</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1460"/>
@@ -17188,7 +17188,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/project/board/addholetoolbar.slint" line="17"/>
         <source>Via Drill Diameter</source>
-        <translation>Via borrdiameter</translation>
+        <translation>Vians borrdiameter</translation>
     </message>
 </context>
 <context>
@@ -17319,7 +17319,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/project/board/addviatoolbar.slint" line="33"/>
         <source>Via Drill Diameter</source>
-        <translation>Via borrdiameter</translation>
+        <translation>Vians borrdiameter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/addviatoolbar.slint" line="69"/>
@@ -17344,7 +17344,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/project/board/addviatoolbar.slint" line="93"/>
         <source>Via Outer Diameter</source>
-        <translation>Via Ytterdiameter</translation>
+        <translation>Vians ytterdiameter</translation>
     </message>
 </context>
 <context>
@@ -17732,7 +17732,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="296"/>
         <source>Net</source>
-        <translation>Netto</translation>
+        <translation>Nät</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="304"/>
@@ -18558,7 +18558,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="157"/>
         <source>Via Outer Diameter</source>
-        <translation>Via Ytterdiameter</translation>
+        <translation>Vians ytterdiameter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="193"/>
@@ -18602,7 +18602,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="97"/>
         <source>Via Drill Diameter</source>
-        <translation>Via borrdiameter</translation>
+        <translation>Vians borrdiameter</translation>
     </message>
 </context>
 <context>
@@ -19962,7 +19962,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="292"/>
         <source>Pad name (may contain ranges like \&quot;1..5\&quot;)</source>
-        <translation>Pad namn (kan innehålla intervall som \&quot;1..5\&quot;)</translation>
+        <translation>Lödöns namn (kan innehålla intervall som &quot;1..5&quot;)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="340"/>
