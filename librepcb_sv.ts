@@ -348,12 +348,12 @@
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="329"/>
         <source>Courtyard Top</source>
-        <translation>Innergård Top</translation>
+        <translation>Friområde, ovansida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="335"/>
         <source>Courtyard Bottom</source>
-        <translation>Innergård Botten</translation>
+        <translation>Friområde, undersida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="340"/>
@@ -771,7 +771,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="484"/>
         <source>Missing arguments:</source>
-        <translation>Saknade argument:</translation>
+        <translation>Argument saknas:</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="490"/>
@@ -1218,7 +1218,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="893"/>
         <source>The clearance between a via and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Spelet mellan en via och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en via och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="897"/>
@@ -1234,7 +1234,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="915"/>
         <source>The clearance between a trace and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Spelrummet mellan ett spår och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan ett spår och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="919"/>
@@ -1250,7 +1250,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="951"/>
         <source>The clearance between a plane and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Spelet mellan ett plan och PCB-konturen är mindre än PCB-konturspelet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan ett plan och PCB-konturen är mindre än avståndet till PCB-konturen som konfigurerats i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="955"/>
@@ -1266,7 +1266,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="972"/>
         <source>The clearance between a polygon and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Spelet mellan en polygon och PCB-konturen är mindre än PCB-konturspelet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en polygon och PCB-konturen är mindre än avståndet till PCB-konturen som konfigurerats i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="975"/>
@@ -1282,7 +1282,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="995"/>
         <source>The clearance between a circle and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Spelet mellan en cirkel och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en cirkel och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="998"/>
@@ -1298,7 +1298,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1017"/>
         <source>The clearance between a stroke text and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Spelet mellan en strecktext och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en strecktext och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1021"/>
@@ -1314,7 +1314,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1044"/>
         <source>The clearance between a pad and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Spelet mellan en pad och PCB-konturen är mindre än PCB-konturspelet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en pad och PCB-konturen är mindre än avståndet till PCB-konturen som konfigurerats i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1048"/>
@@ -1368,7 +1368,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="839"/>
         <source>The clearance between two copper objects of different nets is smaller than the minimum copper clearance configured in the DRC settings.</source>
-        <translation>Spelrummet mellan två kopparobjekt i olika nät är mindre än det minsta kopparspel som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan två kopparobjekt i olika nät är mindre än det minsta kopparavstånd som konfigurerats i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="843"/>
@@ -1393,7 +1393,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1065"/>
         <source>The clearance between a non-plated hole and copper objects is smaller than the hole clearance configured in the DRC settings.</source>
-        <translation>Spelet mellan ett icke pläterat hål och kopparföremål är mindre än det hålspel som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan ett icke pläterat hål och kopparföremål är mindre än det hålavstånd som konfigurerats i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1068"/>
@@ -1473,12 +1473,12 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1289"/>
         <source>Device in courtyard: &apos;%1&apos; ↔ &apos;%2&apos;</source>
         <comment>Placeholders: Device 1 name, device 2 name</comment>
-        <translation>Enhet på innergården: &apos;%1&apos; ↔ &apos;%2&apos;</translation>
+        <translation>Enhet i friområdet: &apos;%1&apos; ↔ &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1293"/>
         <source>A device is placed within the courtyard of another device, which might cause troubles during assembly of these parts.</source>
-        <translation>En enhet placeras på innergården till en annan enhet, vilket kan orsaka problem under monteringen av dessa delar.</translation>
+        <translation>En enhet är placerad inom en annan enhets friområde, vilket kan orsaka problem vid monteringen av dessa delar.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1296"/>
@@ -1529,7 +1529,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1268"/>
         <source>The clearance between a drill and the board outline is smaller than the drill clearance configured in the DRC settings.</source>
-        <translation>Spelet mellan en borr och PCB-konturen är mindre än borravståndet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en borr och PCB-konturen är mindre än borravståndet som konfigurerats i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1271"/>
@@ -2039,7 +2039,7 @@ Observera att spår måste fästas till ursprunget för fotavtrycksdynor för at
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="117"/>
         <source>Missing device: &apos;%1&apos;</source>
         <comment>Placeholders: Device name</comment>
-        <translation>Saknad enhet: &apos;%1&apos;</translation>
+        <translation>Enhet saknas: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="118"/>
@@ -2188,7 +2188,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1921"/>
         <source>The clearance between a silkscreen text and a solder resist opening is smaller than the minimum clearance configured in the DRC settings. This could lead to clipped silkscreen during production.</source>
-        <translation>Spelet mellan en silkscreen-text och en lödmotståndsöppning är mindre än det minsta spelet som konfigurerats i DRC-inställningarna. Detta kan leda till klippt silkscreen under produktionen.</translation>
+        <translation>Avståndet mellan en silkscreen-text och en lödmotståndsöppning är mindre än det minsta avståndet som konfigurerats i DRC-inställningarna. Detta kan leda till klippt silkscreen under produktionen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1926"/>
@@ -3477,12 +3477,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1239"/>
         <source>Generate Courtyard</source>
-        <translation>Skapa innergård</translation>
+        <translation>Skapa friområde</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1240"/>
         <source>Automatically generate the courtyard polygon</source>
-        <translation>Generera automatiskt innergårdspolygonen</translation>
+        <translation>Generera friområdets polygon automatiskt</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1248"/>
@@ -4636,7 +4636,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/kicadimport/kicadtypes.cpp" line="1168"/>
         <source>Unsupported footprint child: &apos;%1&apos;</source>
-        <translation>Fotavtrycksbarn som inte stöds: &apos;%1&apos;</translation>
+        <translation>Underordnat objekt i fotavtrycket stöds inte: &apos;%1&apos;</translation>
     </message>
 </context>
 <context>
@@ -4807,12 +4807,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/types/layer.cpp" line="270"/>
         <source>Top Courtyard</source>
-        <translation>Översta innergården</translation>
+        <translation>Friområde på ovansidan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/types/layer.cpp" line="278"/>
         <source>Bottom Courtyard</source>
-        <translation>Nedre innergården</translation>
+        <translation>Friområde på undersidan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/types/layer.cpp" line="286"/>
@@ -5127,7 +5127,7 @@ Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna 
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="64"/>
         <source>Missing image file: &apos;%1&apos;</source>
-        <translation>Saknad bildfil: &apos;%1&apos;</translation>
+        <translation>Bildfil saknas: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="66"/>
@@ -5160,7 +5160,7 @@ Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna 
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="203"/>
         <source>A footprint pad is connected to a package pad which doesn&apos;t exist. Check all pads for proper connections.</source>
-        <translation>En fotavtrycksdyna är ansluten till en förpackningsdyna som inte finns. Kontrollera alla elektroder för korrekta anslutningar.</translation>
+        <translation>En lödyta i fotavtrycket är ansluten till en lödyta i paketet som inte finns. Kontrollera att alla lödytor är korrekt anslutna.</translation>
     </message>
 </context>
 <context>
@@ -5269,12 +5269,12 @@ Passiva delar: Genom att använda ett attribut, t.ex. %3</translation>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="300"/>
         <source>Missing courtyard in footprint &apos;%1&apos;</source>
-        <translation>Saknad innergård i fotavtryck &apos;%1&apos;</translation>
+        <translation>Friområde saknas i fotavtrycket &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="302"/>
         <source>It is recommended to draw the package courtyard with a single, closed, zero-width polygon or circle on layer &apos;%1&apos;. This allows the DRC to warn if another device is placed within the courtyard of this device (i.e. too close).</source>
-        <translation>Det rekommenderas att rita paketgården med en enkel, sluten, noll-bredd polygon eller cirkel på lagret &apos;%1&apos;. Detta gör att DRC kan varna om en annan enhet placeras inom gården till denna enhet (dvs. för nära).</translation>
+        <translation>Vi rekommenderar att du ritar paketets friområde som en enda sluten polygon eller cirkel med bredden noll på lagret &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="308"/>
@@ -5533,7 +5533,7 @@ Det rekommenderas att prefixet inverterade stiftnamn med &quot;%1&quot;, oavsett
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="500"/>
         <source>Pads must have at least %1 clearance between each other, as configured in the package. Either increase the clearance between those pads, or reduce the configured minimum clearance value if you are sure the PCB manufacturer can reliably handle it.</source>
-        <translation>Pads måste ha minst %1-avstånd mellan varandra, enligt konfigurationen i paketet. Öka antingen spelet mellan dessa kuddar eller minska det konfigurerade minimiavståndet om du är säker på att PCB-tillverkaren kan hantera det på ett tillförlitligt sätt.</translation>
+        <translation>Pads måste ha minst %1-avstånd mellan varandra, enligt konfigurationen i paketet. Öka antingen avståndet mellan dessa kuddar eller minska det konfigurerade minimiavståndet om du är säker på att PCB-tillverkaren kan hantera det på ett tillförlitligt sätt.</translation>
     </message>
 </context>
 <context>
@@ -9015,7 +9015,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="147"/>
         <source>A solder resist opening with a custom clearance is created to expose the via.</source>
-        <translation>En lödmotståndsöppning med ett anpassat spelrum skapas för att exponera via.</translation>
+        <translation>En lödmotståndsöppning med ett anpassat avstånd skapas för att exponera via.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="150"/>
@@ -14687,12 +14687,12 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_select.cpp" line="1418"/>
         <source>Courtyard Excess</source>
-        <translation>Innergårdsöverskott</translation>
+        <translation>Överskridet friområde</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_select.cpp" line="1443"/>
         <source>Generate courtyard</source>
-        <translation>Skapa innergård</translation>
+        <translation>Skapa friområde</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_select.cpp" line="1526"/>
@@ -14702,7 +14702,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_select.cpp" line="1527"/>
         <source>The courtyard can only be generated if there&apos;s a package outline polygon or circle, so that needs to be added first.</source>
-        <translation>Gården kan bara genereras om det finns en paketkonturpolygon eller cirkel, så den måste läggas till först.</translation>
+        <translation>Friområdet kan bara genereras om det finns en polygon eller cirkel som anger paketets kontur. Lägg därför till en sådan först.</translation>
     </message>
 </context>
 <context>
