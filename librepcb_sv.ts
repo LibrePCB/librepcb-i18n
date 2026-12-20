@@ -1865,7 +1865,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1684"/>
         <source>Check the DRC settings and increase the slot width if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och öka spårbredden om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och öka spårhålets bredd om det behövs.</translation>
     </message>
 </context>
 <context>
