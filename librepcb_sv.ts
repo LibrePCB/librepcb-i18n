@@ -5075,7 +5075,7 @@ För neutrala förpackningar (t.ex. SOT23) ska pads bara benämnas med siffror �
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="129"/>
         <source>The stop mask expansion of the fiducial pad is set to automatic, which is unusual. Typically the stop mask expansion of fiducials need to be manually set to a much larger value.</source>
-        <translation>Utvidgningen av stoppmasken för kopplingsplattan är inställd på automatisk, vilket är ovanligt. Vanligtvis måste stoppmaskexpansionen för fiducials manuellt ställas in på ett mycket högre värde.</translation>
+        <translation>Stoppmaskens utvidgning för referenspaden är inställd på automatisk, vilket är ovanligt. För referensmärken behöver den vanligtvis ställas in manuellt på ett mycket högre värde.</translation>
     </message>
 </context>
 <context>
@@ -8660,7 +8660,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="249"/>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="432"/>
         <source>Automatic Annular Ring</source>
-        <translation>Automatisk ringformad ring</translation>
+        <translation>Automatisk anslutningsring</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardsetupdialog.ui" line="267"/>
@@ -11349,11 +11349,11 @@ Vill du verkligen stänga den?</translation>
   &lt;li&gt;Review and rework geometry of symbols and footprints&lt;/li&gt;
   &lt;li&gt;Fix any remaining warnings shown in the library editor&lt;/li&gt;
 &lt;/ul&gt;</source>
-        <translation>&lt;p&gt;Efter importen rekommenderas det starkt att utföra följande uppgifter med vart och ett av de importerade elementen: &lt;/p&gt;
+        <translation>&lt;p&gt;Efter importen rekommenderas följande uppgifter för varje importerat element:&lt;/p&gt;
 &lt;ul&gt;
-  &lt;li&gt;Atilldela rimliga kategorier (om inte gjort ännu)&lt;/li&gt;
-  &lt;li&gt; Granska och omarbeta geometrin för symboler och fotspår&lt;/li&gt;
-  &lt;li&gt;Fixa eventuella återstående varningar som visas i biblioteksredigeraren&lt;/li&gt;
+  &lt;li&gt;Tilldela lämpliga kategorier om det inte redan är gjort&lt;/li&gt;
+  &lt;li&gt;Granska och omarbeta symbolernas och fotavtryckens geometri&lt;/li&gt;
+  &lt;li&gt;Åtgärda eventuella återstående varningar i biblioteksredigeraren&lt;/li&gt;
 &lt;/ul&gt;</translation>
     </message>
     <message>
