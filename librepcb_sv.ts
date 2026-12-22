@@ -25,7 +25,7 @@
     <message>
         <location filename="libs/librepcb/core/attribute/attributetype.cpp" line="77"/>
         <source>Unknown unit of attribute type &quot;%1&quot;: &quot;%2&quot;</source>
-        <translation>Okänd enhet av attributtypen &quot;%1&quot;: &quot;%2&quot;</translation>
+        <translation>Okänd enhet för attributtypen &quot;%1&quot;: &quot;%2&quot;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/attribute/attributetype.cpp" line="130"/>
@@ -51,7 +51,7 @@
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="53"/>
         <source>Depending on the capabilities of the PCB manufacturer, this could cause higher costs or even serious troubles during production, leading to a possibly non-functional PCB.</source>
-        <translation>Beroende på PCB-tillverkarens kapacitet kan detta orsaka högre kostnader eller till och med allvarliga problem under produktionen, vilket kan leda till ett eventuellt icke-fungerande PCB.</translation>
+        <translation>Beroende på vad kretskortstillverkaren klarar av kan det leda till högre kostnader eller allvarliga problem under tillverkningen, vilket i värsta fall kan göra kretskortet obrukbart.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="64"/>
@@ -69,7 +69,7 @@
     <message>
         <location filename="libs/librepcb/core/job/bomoutputjob.h" line="79"/>
         <source>Bill Of Materials</source>
-        <translation>Materiallista</translation>
+        <translation>Materialförteckning</translation>
     </message>
 </context>
 <context>
@@ -77,7 +77,7 @@
     <message>
         <location filename="libs/librepcb/core/types/boundedunsignedratio.cpp" line="108"/>
         <source>Minimum value must not be greater than maximum value.</source>
-        <translation>Minimivärdet får inte vara större än maxvärdet.</translation>
+        <translation>Minimivärdet får inte vara större än maximivärdet.</translation>
     </message>
 </context>
 <context>
@@ -101,7 +101,7 @@
     <message>
         <location filename="libs/librepcb/core/library/cmp/cmpsigpindisplaytype.h" line="95"/>
         <source>None (no text)</source>
-        <translation>Ingen (ingen text)</translation>
+        <translation>Ingen text</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/cmp/cmpsigpindisplaytype.h" line="101"/>
@@ -137,13 +137,13 @@
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="70"/>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="195"/>
         <source>Info Box</source>
-        <translation>Infobox</translation>
+        <translation>Inforuta</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="75"/>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="200"/>
         <source>Selection</source>
-        <translation>Urval</translation>
+        <translation>Markering</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="80"/>
@@ -197,7 +197,7 @@
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="125"/>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="270"/>
         <source>Guide</source>
-        <translation>Guide</translation>
+        <translation>Hjälplinje</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="130"/>
@@ -213,7 +213,7 @@
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="141"/>
         <source>Hidden Grab Areas</source>
-        <translation>Dolda gripområden</translation>
+        <translation>Dolda greppområden</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="146"/>
@@ -273,7 +273,7 @@
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="235"/>
         <source>Vias</source>
-        <translation>Vias</translation>
+        <translation>Vior</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="240"/>
@@ -388,12 +388,12 @@
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="374"/>
         <source>Stop Mask Top</source>
-        <translation>Lödstoppmask, ovansida</translation>
+        <translation>Lödmask, ovansida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="380"/>
         <source>Stop Mask Bottom</source>
-        <translation>Lödstoppmask, undersida</translation>
+        <translation>Lödmask, undersida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="386"/>
@@ -913,7 +913,7 @@
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1084"/>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1111"/>
         <source>ERROR: Unknown extension &apos;%1&apos;.</source>
-        <translation>Filändelse</translation>
+        <translation>FEL: Okänt filnamnstillägg &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1004"/>
@@ -1039,7 +1039,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1371"/>
         <source>  - Minified &apos;%1&apos; from %2 to %3 bytes</source>
-        <translation>- Minifierad &quot;%1&quot; från %2 till %3 byte</translation>
+        <translation>  - Minifierad &quot;%1&quot; från %2 till %3 byte</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1390"/>
@@ -4048,7 +4048,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1763"/>
         <source>Give Feedback &amp;&amp; Get Support</source>
-        <translation>Ge feedback &amp;&amp; få support</translation>
+        <translation>Lämna återkoppling &amp;&amp; få hjälp</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1764"/>
@@ -4582,7 +4582,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/geometry/image.cpp" line="265"/>
         <source>Unsupported image file format &apos;%1&apos;. Supported formats are: %2</source>
-        <translation>Bildfilformatet &apos;%1&apos; stöds inte. Format som stöds är %2</translation>
+        <translation>Bildfilformatet &apos;%1&apos; stöds inte. Format som stöds är: %2</translation>
     </message>
 </context>
 <context>
@@ -6614,7 +6614,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/serialization/fileformatmigration.cpp" line="48"/>
         <source>NOTE</source>
-        <translation>OBS!</translation>
+        <translation>OBS</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/serialization/fileformatmigration.cpp" line="50"/>
@@ -6722,7 +6722,8 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
 You need at least LibrePCB %1 to open it.
 
 %2</source>
-        <translation>Det här bibliotekselementet skapades med en nyare programversion. Du behöver minst LibrePCB %1 för att öppna det.
+        <translation>Det här bibliotekselementet skapades med en nyare programversion.
+Du behöver minst LibrePCB %1 för att öppna det.
 
 %2</translation>
     </message>
@@ -7185,7 +7186,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
         <location filename="libs/librepcb/eagleimport/eaglelibraryimport.cpp" line="471"/>
         <source>Finished: %1 of %2 element(s) imported</source>
         <comment>Placeholders are numbers</comment>
-        <translation><numerusform>Slutfört: %1 av %2 element importerades.</numerusform><numerusform>Slutfört: %1 av %2 element importerades.</numerusform></translation>
+        <translation><numerusform>Slutfört: %1 av %2 element importerades</numerusform><numerusform>Slutfört: %1 av %2 element importerades</numerusform></translation>
     </message>
 </context>
 <context>
@@ -8553,7 +8554,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardplanepropertiesdialog.ui" line="113"/>
         <source>Themal Gap:</source>
-        <translation>Termiskt gap:</translation>
+        <translation>Termiskt avstånd:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardplanepropertiesdialog.ui" line="120"/>
@@ -9283,7 +9284,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/dialogs/circuitidentifierimportdialog.cpp" line="130"/>
         <source>Copy a whole table from the PDF and paste it into this field. Attention: If the table contains line breaks, manually remove unrelated lines afterwards! Also note that this does not work with every PDF reader.</source>
-        <translation>Kopiera en hel tabell från PDF-filen och klistra in den i det här fältet. Observera att du måste ta bort ovidkommande rader manuellt efteråt om tabellen innehåller radbrytningar. Detta fungerar inte med alla PDF-läsare.</translation>
+        <translation>Kopiera en hel tabell från PDF-filen och klistra in den i det här fältet. Observera: Om tabellen innehåller radbrytningar måste du ta bort ovidkommande rader manuellt efteråt! Tänk också på att det här inte fungerar med alla PDF-läsare.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/circuitidentifierimportdialog.cpp" line="135"/>
@@ -10309,7 +10310,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentadd.cpp" line="42"/>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentadd.cpp" line="50"/>
         <source>Add Bus Segment</source>
-        <translation>Lägg till busssegment</translation>
+        <translation>Lägg till buss-segment</translation>
     </message>
 </context>
 <context>
@@ -10317,7 +10318,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentaddelements.cpp" line="43"/>
         <source>Add Bus Segment Elements</source>
-        <translation>Lägg till busssegmentelement</translation>
+        <translation>Lägg till buss-segmentelement</translation>
     </message>
 </context>
 <context>
@@ -10325,7 +10326,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentedit.cpp" line="41"/>
         <source>Edit Bus Segment</source>
-        <translation>Redigera busssegment</translation>
+        <translation>Redigera buss-segment</translation>
     </message>
 </context>
 <context>
@@ -10333,7 +10334,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentremove.cpp" line="42"/>
         <source>Remove Bus Segment</source>
-        <translation>Ta bort busssegment</translation>
+        <translation>Ta bort buss-segment</translation>
     </message>
 </context>
 <context>
@@ -10341,7 +10342,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdschematicbussegmentremoveelements.cpp" line="44"/>
         <source>Remove Bus Segment Elements</source>
-        <translation>Ta bort busssegmentelement</translation>
+        <translation>Ta bort buss-segmentelement</translation>
     </message>
 </context>
 <context>
@@ -10486,7 +10487,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdsimplifyschematicsegments.cpp" line="60"/>
         <source>Simplify Schematic Net/Bus Segments</source>
-        <translation>Förenkla nät- och busssegment i schemat</translation>
+        <translation>Förenkla nät- och buss-segment i schemat</translation>
     </message>
 </context>
 <context>
@@ -11241,7 +11242,8 @@ Hjälper till att till exempel undvika ogiltiga PCB-konturpolygoner.</translatio
         <location filename="libs/librepcb/editor/dialogs/dxfimportdialog.ui" line="134"/>
         <source>If checked, circles will be imported as drills.
 If unchecked (the default), circles will be imported as polygons.</source>
-        <translation>Om alternativet är markerat importeras cirklar som borrhål. Annars (standard) importeras de som polygoner.</translation>
+        <translation>Om alternativet är markerat importeras cirklar som borrhål.
+Om det inte är markerat (standard) importeras cirklar som polygoner.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/dxfimportdialog.ui" line="138"/>
@@ -11281,7 +11283,9 @@ If unchecked (the default), circles will be imported as polygons.</source>
         <source>The import is currently in progress. Closing this window will abort it.
 
 Do you really want to close it?</source>
-        <translation>Importen pågår. Om du stänger fönstret avbryts importen. Vill du verkligen stänga det?</translation>
+        <translation>Importen pågår. Om du stänger fönstret avbryts den.
+
+Vill du verkligen stänga det?</translation>
     </message>
 </context>
 <context>
@@ -11458,7 +11462,7 @@ Do you really want to close it?</source>
     <message>
         <location filename="libs/librepcb/editor/library/eaglelibraryimportwizard/eaglelibraryimportwizardpage_setoptions.ui" line="172"/>
         <source>&lt;b&gt;Attention:&lt;/b&gt; The import cannot be undone (except by manually removing the imported elements)!</source>
-        <translation>&lt;b&gt;Observera!&lt;/b&gt; Importen kan bara ångras genom att du tar bort de importerade elementen manuellt.</translation>
+        <translation>&lt;b&gt;OBS:&lt;/b&gt; Importen går inte att ångra utan att de importerade elementen tas bort manuellt!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/eaglelibraryimportwizard/eaglelibraryimportwizardpage_setoptions.cpp" line="60"/>
@@ -11902,8 +11906,8 @@ Varning: Detta kan inte ångras!</translation>
 Not recommended unless the G00..G03 are causing troubles with the PCB manufacturer.
 Attention: Curved slots are not supported in G85 mode (will raise an error).</source>
         <translation>Exportera spår som borrade (G85) i stället för frästa (G00..G03).
-Vi rekommenderar det endast om G00..G03 orsakar problem hos PCB-tillverkaren.
-Observera att böjda spår inte stöds i G85-läget och ger ett fel.</translation>
+Vi rekommenderar det endast om G00..G03 orsakar problem hos kretskortstillverkaren.
+Observera: Böjda spår stöds inte i G85-läget (det leder till ett fel).</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/gerberexcellonoutputjobwidget.ui" line="189"/>
@@ -11914,7 +11918,8 @@ Observera att böjda spår inte stöds i G85-läget och ger ett fel.</translatio
         <location filename="libs/librepcb/editor/project/outputjobsdialog/gerberexcellonoutputjobwidget.ui" line="196"/>
         <source>Bottom Solder Paste
 (Bottom Stencil):</source>
-        <translation>Lödpasta undersida (undre stencil):</translation>
+        <translation>Lödpasta, undersida
+(undre schablon):</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/gerberexcellonoutputjobwidget.ui" line="204"/>
@@ -11965,7 +11970,8 @@ Observera att böjda spår inte stöds i G85-läget och ger ett fel.</translatio
         <location filename="libs/librepcb/editor/project/outputjobsdialog/gerberexcellonoutputjobwidget.ui" line="317"/>
         <source>Top Solder Paste
 (Top Stencil):</source>
-        <translation>Lödpasta ovansida (övre stencil):</translation>
+        <translation>Lödpasta, ovansida
+(övre schablon):</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/gerberexcellonoutputjobwidget.ui" line="371"/>
@@ -12858,7 +12864,8 @@ Observera att böjda spår inte stöds i G85-läget och ger ett fel.</translatio
         <location filename="libs/librepcb/editor/workspace/initializeworkspacewizard/initializeworkspacewizard_chooseworkspace.ui" line="29"/>
         <source>&lt;p&gt;LibrePCB stores settings, libraries and (optionally) projects in a directory called &lt;i&gt;workspace&lt;/i&gt;.&lt;/p&gt;
 &lt;p&gt;Workspaces are platform independent, so they can be used across different operating systems.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;LibrePCB lagrar inställningar, bibliotek och valfritt även projekt i en katalog som kallas &lt;i&gt;arbetsyta&lt;/i&gt;.&lt;/p&gt; &lt;p&gt;Arbetsytor är plattformsoberoende och kan användas på olika operativsystem.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;LibrePCB lagrar inställningar, bibliotek och, om du vill, projekt i en katalog som kallas &lt;i&gt;arbetsyta&lt;/i&gt;.&lt;/p&gt;
+&lt;p&gt;Arbetsytor är plattformsoberoende och kan användas med olika operativsystem.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/initializeworkspacewizard/initializeworkspacewizard_chooseworkspace.ui" line="53"/>
@@ -13085,7 +13092,9 @@ Observera att böjda spår inte stöds i G85-läget och ger ett fel.</translatio
         <source>An operation is currently in progress. Closing this window will abort it.
 
 Do you really want to close it?</source>
-        <translation>En åtgärd pågår. Om du stänger fönstret avbryts den. Vill du verkligen stänga det?</translation>
+        <translation>En åtgärd pågår. Om du stänger fönstret avbryts den.
+
+Vill du verkligen stänga det?</translation>
     </message>
 </context>
 <context>
@@ -13280,7 +13289,7 @@ Do you really want to close it?</source>
     <message>
         <location filename="libs/librepcb/editor/library/kicadlibraryimportwizard/kicadlibraryimportwizardpage_setoptions.ui" line="172"/>
         <source>&lt;b&gt;Attention:&lt;/b&gt; The import cannot be undone (except by manually removing the imported elements)!</source>
-        <translation>&lt;b&gt;Observera!&lt;/b&gt; Importen kan bara ångras genom att du tar bort de importerade elementen manuellt.</translation>
+        <translation>&lt;b&gt;OBS:&lt;/b&gt; Importen går inte att ångra utan att de importerade elementen tas bort manuellt!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/kicadlibraryimportwizard/kicadlibraryimportwizardpage_setoptions.cpp" line="60"/>
@@ -13436,7 +13445,8 @@ Do you really want to close it?</source>
         <location filename="libs/librepcb/editor/library/libraryeditor.cpp" line="130"/>
         <source>The library '%1' contains unsaved changes.
 Do you want to save them before closing it?</source>
-        <translation>Biblioteket &apos;%1&apos; innehåller osparade ändringar. Vill du spara dem innan du stänger det?</translation>
+        <translation>Biblioteket &apos;%1&apos; innehåller osparade ändringar.
+Vill du spara dem innan du stänger det?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/libraryeditor.cpp" line="161"/>
@@ -13650,7 +13660,8 @@ Are you still sure to delete the following library elements?</source>
         <location filename="libs/librepcb/editor/widgets/messagewidget.cpp" line="70"/>
         <source>Permanently hide this message.
 This can be reverted in the workspace settings dialog.</source>
-        <translation>Dölj meddelandet permanent. Det kan återställas i arbetsytans inställningar.</translation>
+        <translation>Dölj meddelandet permanent.
+Det kan återställas i dialogrutan för arbetsytans inställningar.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/widgets/messagewidget.cpp" line="90"/>
@@ -14321,7 +14332,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="529"/>
         <source> • And %1 more files!</source>
-        <translation>• Och %1 fler filer!</translation>
+        <translation> • Och %1 fler filer!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="532"/>
@@ -14772,7 +14783,8 @@ Vill du spara dem innan du stänger den?</translation>
         <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1277"/>
         <source>The package '%1' contains unsaved changes.
 Do you want to save them before closing it?</source>
-        <translation>Kapslingen &apos;%1&apos; innehåller osparade ändringar. Vill du spara dem innan du stänger den?</translation>
+        <translation>Kapslingen &apos;%1&apos; innehåller osparade ändringar.
+Vill du spara dem innan du stänger den?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1905"/>
@@ -15399,7 +15411,8 @@ Därefter kan projektbiblioteket uppdateras.</translation>
         <location filename="libs/librepcb/editor/project/projectsetupdialog.ui" line="134"/>
         <source>Preferred Languages:
 (Highest priority at top)</source>
-        <translation>Föredragna språk (högsta prioritet överst):</translation>
+        <translation>Föredragna språk:
+(Högsta prioritet överst)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/projectsetupdialog.ui" line="257"/>
@@ -15442,7 +15455,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.ui" line="20"/>
         <source>Rename Bus Segment</source>
-        <translation>Byt namn på busssegment</translation>
+        <translation>Byt namn på buss-segment</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.ui" line="28"/>
@@ -15452,7 +15465,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.ui" line="50"/>
         <source>Rename only this bus segment</source>
-        <translation>Byt bara namn på detta busssegment</translation>
+        <translation>Byt bara namn på detta buss-segment</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.ui" line="60"/>
@@ -15463,7 +15476,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.cpp" line="134"/>
         <source>Change Bus of Bus Segment</source>
-        <translation>Ändra buss för busssegment</translation>
+        <translation>Ändra buss för buss-segment</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/renamebussegmentdialog.cpp" line="151"/>
@@ -16557,7 +16570,8 @@ Vill du spara dem innan du stänger den?</translation>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="579"/>
         <source>Preferred Languages:
 (Highest priority at top)</source>
-        <translation>Föredragna språk (högsta prioritet överst):</translation>
+        <translation>Föredragna språk:
+(Högsta prioritet överst)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="587"/>
@@ -16985,7 +16999,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
         <location filename="libs/librepcb/kicadimport/kicadlibraryimport.cpp" line="989"/>
         <source>Finished: %1 of %2 element(s) imported</source>
         <comment>Placeholders are numbers</comment>
-        <translation><numerusform>Slutfört: %1 av %2 element importerades.</numerusform><numerusform>Slutfört: %1 av %2 element importerades.</numerusform></translation>
+        <translation><numerusform>Slutfört: %1 av %2 element importerades</numerusform><numerusform>Slutfört: %1 av %2 element importerades</numerusform></translation>
     </message>
 </context>
 <context>
@@ -16998,7 +17012,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="apps/librepcb/main.cpp" line="288"/>
         <source>&lt;p&gt;&lt;b&gt;ATTENTION: This application version is UNSTABLE!&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Everything you do with this application can break your workspace, libraries or projects! Saved files will not be readable with stable releases of LibrePCB. It&apos;s highly recommended to create a backup before proceeding. If you are unsure, please download an official stable release instead.&lt;/p&gt;&lt;p&gt;For details, please take a look at LibrePCB&apos;s &lt;a href=&quot;%1&quot;&gt;versioning concept&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Are you really sure to continue with the risk of breaking your files?!&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;b&gt;OBS: Den här programversionen är INSTABIL!&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Allt du gör med programmet kan skada din arbetsyta, dina bibliotek eller projekt. Sparade filer kan inte läsas av stabila versioner av LibrePCB. Vi rekommenderar starkt att du skapar en säkerhetskopia innan du fortsätter. Om du är osäker bör du i stället hämta en officiell stabil version.&lt;/p&gt;&lt;p&gt;Mer information finns i LibrePCBs &lt;a href=&quot;%1&quot;&gt;versionshanteringskoncept&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Är du säker på att du vill fortsätta, trots risken att skada dina filer?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;OBS: Den här programversionen är INSTABIL!&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Allt du gör med programmet kan skada din arbetsyta, dina bibliotek eller projekt. Sparade filer kan inte läsas av stabila versioner av LibrePCB. Vi rekommenderar starkt att du skapar en säkerhetskopia innan du fortsätter. Om du är osäker bör du i stället hämta en officiell stabil version.&lt;/p&gt;&lt;p&gt;Mer information finns i LibrePCBs &lt;a href=&quot;%1&quot;&gt;versionshanteringskoncept&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Är du säker på att du vill fortsätta, trots risken att skada dina filer?!&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -17514,7 +17528,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/library/messagebanners.slint" line="66"/>
         <source>You have removed the write protection. Keep in mind: With great power comes great responsibility!</source>
-        <translation>Du har tagit bort skrivskyddet. Tänk på att stor makt medför stort ansvar!</translation>
+        <translation>Du har tagit bort skrivskyddet. Kom ihåg: med stor makt följer stort ansvar!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/messagebanners.slint" line="77"/>
@@ -17683,7 +17697,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="209"/>
         <source>If marked as required, an ERC error is raised when this gate is not placed in the schematics</source>
-        <translation>Om logikporten är obligatorisk uppstår ett ERC-fel när den inte placeras i schemat.</translation>
+        <translation>Om logikporten är obligatorisk uppstår ett ERC-fel när den inte placeras i schemat</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="236"/>
@@ -17817,7 +17831,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componenttab.slint" line="448"/>
         <source>If you add or remove any signals, don&apos;t forget to update the pinout afterwards (on the next step)!</source>
-        <translation>Om du lägger till eller tar bort signaler ska du komma ihåg att uppdatera stifttilldelningen i nästa steg.</translation>
+        <translation>Om du lägger till eller tar bort signaler ska du komma ihåg att uppdatera stifttilldelningen i nästa steg!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componenttab.slint" line="454"/>
@@ -18041,8 +18055,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/library/createlibrarytab.slint" line="246"/>
         <source>Put library under the Public Domain License CC0-1.0\n(mandatory to publish it on librepcb.org)</source>
-        <translation>Licensiera biblioteket under Public Domain License CC0-1.0
-(krävs för publicering på librepcb.org)</translation>
+        <translation>Licensiera biblioteket under Public Domain License CC0-1.0\n(krävs för publicering på librepcb.org)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/createlibrarytab.slint" line="275"/>
