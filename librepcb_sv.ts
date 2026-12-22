@@ -560,27 +560,27 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="157"/>
         <source>path</source>
-        <translation>väg</translation>
+        <translation>sökväg</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="160"/>
         <source>Export schematics to given file(s). Existing files will be overwritten. Supported file extensions: %1</source>
-        <translation>Exportera scheman till givna fil(er). Befintliga filer kommer att skrivas över. Filtillägg som stöds: %1</translation>
+        <translation>Exportera scheman till angivna filer. Befintliga filer skrivs över. Filnamnstillägg som stöds: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="166"/>
         <source>Export generic BOM to given file(s). Existing files will be overwritten. Supported file extensions: %1</source>
-        <translation>Exportera generisk stycklista till givna fil(er). Befintliga filer kommer att skrivas över. Filtillägg som stöds: %1</translation>
+        <translation>Exportera en allmän materialförteckning till angivna filer. Befintliga filer skrivs över. Filnamnstillägg som stöds: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="172"/>
         <source>Export board-specific BOM to given file(s). Existing files will be overwritten. Supported file extensions: %1</source>
-        <translation>Exportera PCB-specifik stycklista till givna fil(er). Befintliga filer kommer att skrivas över. Filtillägg som stöds: %1</translation>
+        <translation>Exportera en materialförteckning för kretskort till angivna filer. Befintliga filer skrivs över. Filnamnstillägg som stöds: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="178"/>
         <source>Comma-separated list of additional attributes to be exported to the BOM. Example: &quot;%1&quot;</source>
-        <translation>Kommaseparerad lista över ytterligare attribut som ska exporteras till stycklistan. Exempel: &quot;%1&quot;</translation>
+        <translation>Kommaseparerad lista över ytterligare attribut som ska exporteras till materialförteckningen. Exempel: &quot;%1&quot;</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="181"/>
@@ -590,37 +590,37 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="184"/>
         <source>Export PCB fabrication data (Gerber/Excellon) according the fabrication output settings of boards. Existing files will be overwritten.</source>
-        <translation>Exportera PCB-tillverkningsdata (Gerber/Excellon) enligt tillverkningsutgångsinställningarna för PCB. Befintliga filer kommer att skrivas över.</translation>
+        <translation>Exportera tillverkningsdata för kretskort (Gerber/Excellon) enligt kortens exportinställningar för tillverkningen. Befintliga filer skrivs över.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="189"/>
         <source>Override PCB fabrication output settings by providing a *.lp file containing custom settings. If not set, the settings from the boards will be used instead.</source>
-        <translation>Åsidosätt utskriftsinställningar för PCB-tillverkning genom att tillhandahålla en *.lp-fil som innehåller anpassade inställningar. Om den inte är inställd kommer inställningarna från kretskorten att användas i stället.</translation>
+        <translation>Åsidosätt exportinställningarna för kretskortstillverkning genom att ange en *.lp-fil med anpassade inställningar. Om ingen fil anges används inställningarna från korten i stället.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="195"/>
         <source>Export pick&amp;place file for automated assembly of the top board side. Existing files will be overwritten. Supported file extensions: %1</source>
-        <translation>Exportera pick&amp;place-fil för automatisk montering av den övre PCB-sidan. Befintliga filer kommer att skrivas över. Filtillägg som stöds: %1</translation>
+        <translation>Exportera en komponentplaceringsfil för automatisk montering på kortets ovansida. Befintliga filer skrivs över. Filnamnstillägg som stöds: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="201"/>
         <source>Export pick&amp;place file for automated assembly of the bottom board side. Existing files will be overwritten. Supported file extensions: %1</source>
-        <translation>Exportera pick&amp;place-fil för automatiserad montering av den nedre PCB-sidan. Befintliga filer kommer att skrivas över. Filtillägg som stöds: %1</translation>
+        <translation>Exportera en komponentplaceringsfil för automatisk montering på kortets undersida. Befintliga filer skrivs över. Filnamnstillägg som stöds: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="208"/>
         <source>Export netlist file for automated PCB testing. Existing files will be overwritten. Supported file extensions: %1</source>
-        <translation>Exportera netlist-fil för automatiserad PCB-testning. Befintliga filer kommer att skrivas över. Filtillägg som stöds: %1</translation>
+        <translation>Exportera en nätlista för automatisk testning av kretskort. Befintliga filer skrivs över. Filnamnstillägg som stöds: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="213"/>
         <source>The name of the board(s) to export. Can be given multiple times. If not set, all boards are exported.</source>
-        <translation>Namnet på PCB:erna som ska exporteras. Kan ges flera gånger. Om inte inställt exporteras alla PCB.</translation>
+        <translation>Namn på kretskort som ska exporteras. Alternativet kan anges flera gånger. Om det inte anges exporteras alla kretskort.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="218"/>
         <source>Same as &apos;%1&apos;, but allows to specify boards by index instead of by name.</source>
-        <translation>Samma som &apos;%1&apos;, men gör det möjligt att specificera PCB med index i stället för med namn.</translation>
+        <translation>Samma som &apos;%1&apos;, men gör det möjligt att ange kretskort med index i stället för namn.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="221"/>
@@ -631,17 +631,17 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="224"/>
         <source>Remove all boards not specified with &apos;%1&apos; from the project before executing all the other actions. If &apos;%1&apos; is not passed, all boards will be removed. Pass &apos;%2&apos; to save the modified project to disk.</source>
-        <translation>Ta bort alla kort som inte anges med &apos;%1&apos; från projektet innan övriga åtgärder utförs. Om &apos;%1&apos; inte anges tas alla kort bort. Ange &apos;%2&apos; för att spara det ändrade projektet på disken.</translation>
+        <translation>Ta bort alla kretskort som inte anges med &apos;%1&apos; från projektet innan övriga åtgärder körs. Om &apos;%1&apos; inte anges tas alla kretskort bort. Ange &apos;%2&apos; för att spara det ändrade projektet på disken.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="230"/>
         <source>The name of the assembly variant(s) to export. Can be given multiple times. If not set, all assembly variants are exported.</source>
-        <translation>Namnet på monteringsvariant(erna) som ska exporteras. Kan ges flera gånger. Om inte inställt exporteras alla monteringsvarianter.</translation>
+        <translation>Namn på monteringsvarianter som ska exporteras. Alternativet kan anges flera gånger. Om det inte anges exporteras alla monteringsvarianter.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="235"/>
         <source>Same as &apos;%1&apos;, but allows to specify assembly variants by index instead of by name.</source>
-        <translation>Samma som &apos;%1&apos;, men tillåter att specificera monteringsvarianter efter index i stället för efter namn.</translation>
+        <translation>Samma som &apos;%1&apos;, men gör det möjligt att ange monteringsvarianter med index i stället för namn.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="241"/>
@@ -656,7 +656,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="250"/>
         <source>Fail if the project files are not strictly canonical, i.e. there would be changes when saving the project. Note that this option is not available for *.lppz files.</source>
-        <translation>Misslyckas om projektfilerna inte är strikt kanoniska, det vill säga det skulle bli ändringar när projektet sparas. Observera att det här alternativet inte är tillgängligt för *.lppz-filer.</translation>
+        <translation>Avsluta med fel om projektfilerna inte är strikt kanoniska, det vill säga om det skulle uppstå ändringar när projektet sparas. Alternativet är inte tillgängligt för *.lppz-filer.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="257"/>
@@ -666,12 +666,12 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="261"/>
         <source>Run the library element check, print all non-approved messages and report failure (exit code = 1) if there are non-approved messages.</source>
-        <translation>Kör bibliotekselementkontrollen, skriv ut alla icke-godkända meddelanden och rapportera misslyckande (utgångskod = 1) om det finns icke-godkända meddelanden.</translation>
+        <translation>Kör kontrollen av bibliotekselement, skriv ut alla ej godkända meddelanden och avsluta med felkod 1 om det finns några.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="265"/>
         <source>Minify the STEP models of all packages. Only works in conjunction with &apos;--all&apos;. Pass &apos;--save&apos; to write the minified files to disk.</source>
-        <translation>Förminska STEP-modellerna för alla paket. Fungerar endast i kombination med &apos;--all&apos;. Passera &apos;--save&apos; för att skriva de minifierade filerna till disken.</translation>
+        <translation>Minifiera STEP-modellerna för alla paket. Fungerar bara tillsammans med &apos;--all&apos;. Ange &apos;--save&apos; för att skriva de minifierade filerna till disken.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="269"/>
@@ -681,32 +681,32 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="273"/>
         <source>Fail if the opened files are not strictly canonical, i.e. there would be changes when saving the library elements.</source>
-        <translation>Misslyckas om de öppnade filerna inte är strikt kanoniska, d.v.s. det skulle bli ändringar när du sparar bibliotekselementen.</translation>
+        <translation>Avsluta med fel om de öppnade filerna inte är strikt kanoniska, det vill säga om bibliotekselementen ändras när de sparas.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="279"/>
         <source>Run the symbol check, print all non-approved messages and report failure (exit code = 1) if there are non-approved messages.</source>
-        <translation>Kör symbolkontrollen, skriv ut alla icke godkända meddelanden och rapportera fel (utgångskod = 1) om det finns icke godkända meddelanden.</translation>
+        <translation>Kör symbolkontrollen, skriv ut alla ej godkända meddelanden och avsluta med felkod 1 om det finns några.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="283"/>
         <source>Export the symbol to a graphical file. Supported file extensions: %1</source>
-        <translation>Exportera symbolen till en grafisk fil. Filtillägg som stöds: %1</translation>
+        <translation>Exportera symbolen till en bildfil. Filnamnstillägg som stöds: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="291"/>
         <source>Run the package check, print all non-approved messages and report failure (exit code = 1) if there are non-approved messages.</source>
-        <translation>Kör paketkontrollen, skriv ut alla icke-godkända meddelanden och rapportera misslyckande (utgångskod = 1) om det finns icke-godkända meddelanden.</translation>
+        <translation>Kör paketkontrollen, skriv ut alla ej godkända meddelanden och avsluta med felkod 1 om det finns några.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="295"/>
         <source>Export the contained footprint(s) to a graphical file. Supported file extensions: %1</source>
-        <translation>Exportera de inneslutna fotavtrycken till en grafisk fil. Filtillägg som stöds: %1</translation>
+        <translation>Exportera de ingående fotavtrycken till en bildfil. Filnamnstillägg som stöds: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="303"/>
         <source>Minify the STEP model before validating it. Use in conjunction with &apos;%1&apos; to save the output of the operation.</source>
-        <translation>Förminska STEP-modellen innan du validerar den. Använd tillsammans med &apos;%1&apos; för att spara utdata från operationen.</translation>
+        <translation>Minifiera STEP-modellen innan den valideras. Använd tillsammans med &apos;%1&apos; för att spara resultatet.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="308"/>
@@ -716,7 +716,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="313"/>
         <source>Write the (modified) STEP file to this output location (may be equal to the opened file path). Only makes sense in conjunction with &apos;%1&apos;.</source>
-        <translation>Skriv den (ändrade) STEP-filen till denna sökväg (den får vara samma som den öppnade filens). Används tillsammans med &apos;%1&apos;.</translation>
+        <translation>Skriv den ändrade STEP-filen till den här sökvägen (den kan vara samma som sökvägen till den öppnade filen). Det är bara meningsfullt tillsammans med &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="322"/>
@@ -791,7 +791,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="576"/>
         <source>SUCCESS</source>
-        <translation>FRAMGÅNG</translation>
+        <translation>LYCKADES</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="605"/>
@@ -806,7 +806,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="638"/>
         <source>Set default assembly variant to &apos;%1&apos;...</source>
-        <translation>Ställ in standard monteringsvariant till &apos;%1&apos;...</translation>
+        <translation>Ange &apos;%1&apos; som standardmonteringsvariant...</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="643"/>
@@ -827,12 +827,12 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="707"/>
         <source>ERROR: Board index &apos;%1&apos; is invalid.</source>
-        <translation>FEL: PCB-index &apos;%1&apos; är ogiltigt.</translation>
+        <translation>FEL: Kretskortsindex &apos;%1&apos; är ogiltigt.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="715"/>
         <source>Remove other boards...</source>
-        <translation>Ta bort andra PCB...</translation>
+        <translation>Ta bort övriga kretskort...</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="744"/>
@@ -864,7 +864,7 @@
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="810"/>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1024"/>
         <source>Board &apos;%1&apos;:</source>
-        <translation>PCB &apos;%1&apos;:</translation>
+        <translation>Kretskort &apos;%1&apos;:</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="850"/>
@@ -879,7 +879,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="877"/>
         <source>Run output job &apos;%1&apos;...</source>
-        <translation>Kör utgångsjobb &apos;%1&apos;...</translation>
+        <translation>Kör utdatajobbet &apos;%1&apos;...</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="896"/>
@@ -901,12 +901,12 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="961"/>
         <source>Export board-specific BOM to &apos;%1&apos;...</source>
-        <translation>Exportera PCB-specifik BOM till &apos;%1&apos;...</translation>
+        <translation>Exportera materialförteckningen för kretskort till &apos;%1&apos;...</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="964"/>
         <source>Export generic BOM to &apos;%1&apos;...</source>
-        <translation>Exportera generisk BOM till &apos;%1&apos;...</translation>
+        <translation>Exportera den allmänna materialförteckningen till &apos;%1&apos;...</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="994"/>
@@ -933,12 +933,12 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1055"/>
         <source>Export %1 assembly data to &apos;%2&apos;...</source>
-        <translation>Exportera %1-sammansättningsdata till &apos;%2&apos;...</translation>
+        <translation>Exportera monteringsdata för %1 till &apos;%2&apos;...</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1094"/>
         <source>Export netlist to &apos;%1&apos;...</source>
-        <translation>Exportera nätlista till &apos;%1&apos;...</translation>
+        <translation>Exportera nätlistan till &apos;%1&apos;...</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1119"/>
@@ -954,7 +954,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1145"/>
         <source>NOTE: To avoid writing files multiple times, make sure to pass unique filepaths to all export functions. For board output files, you could either add the placeholder &apos;%1&apos; to the path or specify the boards to export with the &apos;%2&apos; argument.</source>
-        <translation>OBS: För att undvika att skriva filer flera gånger, se till att skicka unika filsökvägar till alla exportfunktioner. För PCB-utdatafiler kan du antingen lägga till platshållaren &apos;%1&apos; till sökvägen eller ange PCB:erna som ska exporteras med argumentet &apos;%2&apos;.</translation>
+        <translation>OBS: Undvik att skriva till samma fil flera gånger genom att ange unika sökvägar för alla exportfunktioner. För kretskortsutdatafiler kan du lägga till platshållaren &apos;%1&apos; i sökvägen eller ange vilka kretskort som ska exporteras med argumentet &apos;%2&apos;.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1156"/>
@@ -1084,17 +1084,17 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1564"/>
         <source>Opened package: %1</source>
-        <translation>Öppnad förpackning: %1</translation>
+        <translation>Öppnade paketet: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1582"/>
         <source>Export footprint(s) to &apos;%1&apos;...</source>
-        <translation>Exportera fotavtryck till &apos;%1&apos;...</translation>
+        <translation>Exportera kapslingsavtryck till &apos;%1&apos;...</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1665"/>
         <source>NOTE: To avoid writing files multiple times, make sure to pass unique filepaths to all export functions. For footprint output files, you could add a placeholder like &apos;%1&apos; to the path.</source>
-        <translation>OBS: Ange unika filsökvägar för alla exportfunktioner så att filer inte skrivs flera gånger. För utdatafiler med kapslingsavtryck kan du lägga till en platshållare som &apos;%1&apos; i sökvägen.</translation>
+        <translation>OBS: Ange unika sökvägar för alla exportfunktioner så att filer inte skrivs flera gånger. För utdatafiler med kapslingsavtryck kan du lägga till en platshållare som &apos;%1&apos; i sökvägen.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="1803"/>
@@ -1156,12 +1156,12 @@
     <message>
         <location filename="libs/librepcb/editor/workspace/desktopintegration.cpp" line="131"/>
         <source>To avoid troubles, only proceed if there are no other (installed) LibrePCB applications on this computer.</source>
-        <translation>För att undvika problem, fortsätt bara om det inte finns några andra (installerade) LibrePCB-applikationer på den här datorn.</translation>
+        <translation>Fortsätt bara om det inte finns några andra LibrePCB-program (installerade) på datorn, så undviker du problem.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/desktopintegration.cpp" line="144"/>
         <source>Install Desktop Integration</source>
-        <translation>Skrivbordsintegration</translation>
+        <translation>Installera skrivbordsintegrationen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/desktopintegration.cpp" line="145"/>
@@ -1171,7 +1171,7 @@
     <message>
         <location filename="libs/librepcb/editor/workspace/desktopintegration.cpp" line="153"/>
         <source>Uninstall Desktop Integration</source>
-        <translation>Skrivbordsintegration</translation>
+        <translation>Avinstallera skrivbordsintegrationen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/desktopintegration.cpp" line="154"/>
@@ -1190,7 +1190,7 @@
 Please make sure this tool is available in PATH.</source>
         <translation>Det gick inte att köra &apos;%1&apos;.
 
-Se till att det här verktyget är tillgängligt i PATH.</translation>
+Kontrollera att verktyget finns i PATH.</translation>
     </message>
 </context>
 <context>
@@ -1213,113 +1213,113 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="890"/>
         <source>Clearance via ↔ board outline &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Avstånd via ↔ PCB-kontur &lt; %1 %2</translation>
+        <translation>Avstånd mellan via och kortkontur &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="893"/>
         <source>The clearance between a via and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan en via och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en via och kortkonturen är mindre än minsta kortkonturavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="897"/>
         <source>Check the DRC settings and move the via away from the board outline if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta genomgången bort från PCB-konturen om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och flytta vid behov vian bort från kortkonturen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="912"/>
         <source>Clearance trace ↔ board outline &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Avstånd spår ↔ PCB-kontur &lt; %1 %2</translation>
+        <translation>Avstånd mellan spår och kortkontur &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="915"/>
         <source>The clearance between a trace and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan ett spår och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan ett spår och kortkonturen är mindre än minsta kortkonturavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="919"/>
         <source>Check the DRC settings and move the trace away from the board outline if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta spåret bort från PCB-konturen om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och flytta vid behov spåret bort från kortkonturen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="948"/>
         <source>Clearance plane ↔ board outline &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Frigångsplan ↔ PCB-kontur &lt; %1 %2</translation>
+        <translation>Avstånd mellan kopparplan och kortkontur &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="951"/>
         <source>The clearance between a plane and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan ett plan och PCB-konturen är mindre än avståndet till PCB-konturen som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan ett kopparplan och kortkonturen är mindre än minsta kortkonturavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="955"/>
         <source>Check the DRC settings and increase the configured plane clearance if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och öka den konfigurerade planfrigången om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och öka vid behov det inställda frigångsavståndet för kopparplanet.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="969"/>
         <source>Clearance copper polygon ↔ board outline &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Avstånd kopparpolygon ↔ PCB-kontur &lt; %1 %2</translation>
+        <translation>Avstånd mellan kopparpolygon och kortkontur &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="972"/>
         <source>The clearance between a polygon and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan en polygon och PCB-konturen är mindre än avståndet till PCB-konturen som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en polygon och kortkonturen är mindre än minsta kortkonturavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="975"/>
         <source>Check the DRC settings and move the polygon away from the board outline if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta polygonen bort från PCB-konturen om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och flytta vid behov polygonen bort från kortkonturen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="992"/>
         <source>Clearance copper circle ↔ board outline &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Avstånd kopparcirkel ↔ PCB-kontur &lt; %1 %2</translation>
+        <translation>Avstånd mellan kopparcirkel och kortkontur &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="995"/>
         <source>The clearance between a circle and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan en cirkel och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en cirkel och kortkonturen är mindre än minsta kortkonturavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="998"/>
         <source>Check the DRC settings and move the circle away from the board outline if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta cirkeln bort från PCB-konturen om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och flytta vid behov cirkeln bort från kortkonturen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1014"/>
         <source>Clearance copper text ↔ board outline &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Avstånd koppartext ↔ PCB-kontur &lt; %1 %2</translation>
+        <translation>Avstånd mellan koppartext och kortkontur &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1017"/>
         <source>The clearance between a stroke text and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan en strecktext och PCB-konturen är mindre än PCB-konturavståndet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en text med streckteckensnitt och kortkonturen är mindre än minsta kortkonturavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1021"/>
         <source>Check the DRC settings and move the stroke text away from the board outline if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta strecktexten bort från PCB-konturen om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och flytta vid behov texten bort från kortkonturen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1036"/>
         <source>Clearance pad ↔ board outline &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Avstånd lödyta ↔ PCB-kontur &lt; %1 %2</translation>
+        <translation>Avstånd mellan lödyta och kortkontur &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1044"/>
         <source>The clearance between a pad and the board outline is smaller than the board outline clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan en pad och PCB-konturen är mindre än avståndet till PCB-konturen som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan en lödyta och kortkonturen är mindre än minsta kortkonturavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1048"/>
         <source>Check the DRC settings and move the pad away from the board outline if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta plattan bort från PCB-konturen om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och flytta vid behov lödytan bort från kortkonturen.</translation>
     </message>
 </context>
 <context>
@@ -1327,7 +1327,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="747"/>
         <source>pad</source>
-        <translation>pad</translation>
+        <translation>lödyta</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="749"/>
@@ -1363,17 +1363,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="834"/>
         <source>Clearance on %1: %2 ↔ %3 &lt; %4 %5</source>
         <comment>Placeholders: Layer name, object name, object name, Clearance value, unit</comment>
-        <translation>Frigång på %1: %2 ↔ %3 &lt; %4 %5</translation>
+        <translation>För litet avstånd på %1: %2 ↔ %3 &lt; %4 %5</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="839"/>
         <source>The clearance between two copper objects of different nets is smaller than the minimum copper clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan två kopparobjekt i olika nät är mindre än det minsta kopparavstånd som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan två kopparobjekt på olika nät är mindre än minsta kopparavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="843"/>
         <source>Check the DRC settings and move the objects to increase their clearance if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta objekten för att öka avståndet mellan dem vid behov.</translation>
+        <translation>Kontrollera DRC-inställningarna och flytta vid behov objekten längre ifrån varandra.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="865"/>
@@ -1388,17 +1388,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1062"/>
         <source>Clearance copper ↔ hole &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Frigång koppar ↔ hål &lt; %1 %2</translation>
+        <translation>Avstånd mellan koppar och hål &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1065"/>
         <source>The clearance between a non-plated hole and copper objects is smaller than the hole clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan ett icke pläterat hål och kopparföremål är mindre än det hålavstånd som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan ett icke-metalliserat hål och kopparobjekt är mindre än minsta hålavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1068"/>
         <source>Check the DRC settings and move the copper objects away from the hole if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta bort kopparföremålen från hålet om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och flytta vid behov kopparobjekten bort från hålet.</translation>
     </message>
 </context>
 <context>
@@ -1407,46 +1407,46 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1121"/>
         <source>Via in copper keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is net name</comment>
-        <translation>Via i kopparspärrområdet: &apos;%1&apos;</translation>
+        <translation>Via i kopparspärrzon: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1138"/>
         <source>Trace in copper keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is net name</comment>
-        <translation>Spår i kopparskyddszon: &apos;%1&apos;</translation>
+        <translation>Spår i kopparspärrzon: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1152"/>
         <source>Polygon in copper keepout zone</source>
-        <translation>Polygon i kopparskyddszon</translation>
+        <translation>Polygon i kopparspärrzon</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1167"/>
         <source>Polygon in copper keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is device name</comment>
-        <translation>Polygon i kopparskyddszon: &apos;%1&apos;</translation>
+        <translation>Polygon i kopparspärrzon: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1184"/>
         <source>Circle in copper keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is device name</comment>
-        <translation>Cirkel i kopparskyddszon: &apos;%1&apos;</translation>
+        <translation>Cirkel i kopparspärrzon: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1215"/>
         <source>Pad in copper keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is pad- or net name</comment>
-        <translation>Lödyta i kopparspärrområde: &apos;%1&apos;</translation>
+        <translation>Lödyta i kopparspärrzon: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1221"/>
         <source>There is a copper object within a copper keepout zone.</source>
-        <translation>Det finns ett kopparföremål inom en kopparskyddszon.</translation>
+        <translation>Ett kopparobjekt finns i en kopparspärrzon.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1222"/>
         <source>Move the object to outside the keepout zone.</source>
-        <translation>Flytta objektet utanför skyddszonen.</translation>
+        <translation>Flytta objektet ut ur spärrzonen.</translation>
     </message>
 </context>
 <context>
@@ -1454,17 +1454,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="340"/>
         <source>Cutout outside of board area</source>
-        <translation>Utskärning utanför PCB-området</translation>
+        <translation>Urtag utanför kortområdet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="341"/>
         <source>A cutout polygon is outside the board area (either partially or fully), which will lead to invalid production data.</source>
-        <translation>En utskuren polygon är utanför PCB-området (antingen delvis eller helt), vilket kommer att leda till ogiltiga produktionsdata.</translation>
+        <translation>Ett polygonurtag ligger helt eller delvis utanför kortområdet. Då blir tillverkningsunderlaget ogiltigt.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="344"/>
         <source>Make sure all cutouts are fully inside the board area. Cutouts at the board edge need to be part of the board outlines polygon on the &apos;%1&apos; layer, not separate polygons.</source>
-        <translation>Se till att alla urtag är helt inne i PCB-området. Utskärningar vid PCB-kanten måste vara en del av PCB-konturpolygonen på &quot;%1&quot;-lagret, inte separata polygoner.</translation>
+        <translation>Se till att alla urtag ligger helt inom kortområdet. Urtag vid kortkanten måste ingå i kortkonturpolygonen på lagret ”%1”, inte vara separata polygoner.</translation>
     </message>
 </context>
 <context>
@@ -1478,12 +1478,12 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1293"/>
         <source>A device is placed within the courtyard of another device, which might cause troubles during assembly of these parts.</source>
-        <translation>En enhet är placerad inom en annan enhets friområde, vilket kan orsaka problem vid monteringen av dessa delar.</translation>
+        <translation>En enhet är placerad inom en annan enhets friområde. Det kan orsaka problem vid montering.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1296"/>
         <source>Either move the devices to increase their clearance or approve this message if you&apos;re sure they can be assembled without problems.</source>
-        <translation>Antingen flytta enheterna för att öka deras utrymme eller godkänn detta meddelande om du är säker på att de kan monteras utan problem.</translation>
+        <translation>Flytta enheterna längre ifrån varandra, eller godkänn meddelandet om du vet att de kan monteras utan problem.</translation>
     </message>
 </context>
 <context>
@@ -1492,17 +1492,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1345"/>
         <source>Device in keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is device name</comment>
-        <translation>Enhet i skyddszon: &apos;%1&apos;</translation>
+        <translation>Enhet i spärrzon: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1366"/>
         <source>There is a device within a keepout zone.</source>
-        <translation>Det finns en enhet inom en skyddszon.</translation>
+        <translation>En enhet finns i en spärrzon.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1367"/>
         <source>Move the device to outside the keepout zone.</source>
-        <translation>Flytta enheten utanför skyddszonen.</translation>
+        <translation>Flytta enheten ut ur spärrzonen.</translation>
     </message>
 </context>
 <context>
@@ -1515,7 +1515,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1981"/>
         <source>The layer contains copper objects, but it is disabled in the board setup dialog and thus will be ignored in any production data exports. Either increase the layer count to get this layer exported, or remove all objects on this layer (by temporarily enabling this layer to see them).</source>
-        <translation>Skiktet innehåller kopparobjekt, men det är inaktiverat i PCB-inställningsdialogrutan och kommer därför att ignoreras vid export av produktionsdata. Öka antingen lagerantalet för att få det här lagret exporterat, eller ta bort alla objekt på det här lagret (genom att tillfälligt aktivera det här lagret för att se dem).</translation>
+        <translation>Lagret innehåller kopparobjekt men är inaktiverat i dialogrutan för kortinställningar. Därför tas det inte med när tillverkningsunderlag exporteras. Öka antalet lager så att lagret exporteras, eller ta bort alla objekt på lagret. Aktivera lagret tillfälligt om du behöver se objekten.</translation>
     </message>
 </context>
 <context>
@@ -1524,17 +1524,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1265"/>
         <source>Clearance drill ↔ board outline &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Avstånd borrning ↔ PCB-kontur &lt; %1 %2</translation>
+        <translation>Avstånd mellan borrhål och kortkontur &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1268"/>
         <source>The clearance between a drill and the board outline is smaller than the drill clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan en borr och PCB-konturen är mindre än borravståndet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan ett borrhål och kortkonturen är mindre än minsta borrhålsavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1271"/>
         <source>Check the DRC settings and move the drill away from the board outline if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta bort borren från PCB-konturen om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och flytta vid behov borrhålet bort från kortkonturen.</translation>
     </message>
 </context>
 <context>
@@ -1543,17 +1543,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1233"/>
         <source>Clearance drill ↔ drill &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Avstånd borrning ↔ borrning &lt; %1 %2</translation>
+        <translation>Avstånd mellan borrhål &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1236"/>
         <source>The clearance between two drills is smaller than the drill clearance configured in the DRC settings.</source>
-        <translation>Avståndet mellan två borrar är mindre än borrspelet som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Avståndet mellan två borrhål är mindre än minsta borrhålsavståndet i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1239"/>
         <source>Check the DRC settings and move the drills to increase their distance if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta borrarna för att öka avståndet om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och öka vid behov avståndet mellan borrhålen.</translation>
     </message>
 </context>
 <context>
@@ -1571,40 +1571,40 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1411"/>
         <source>Via in exposure keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is net name</comment>
-        <translation>Via i spärrat exponeringsområde: &apos;%1&apos;</translation>
+        <translation>Via i exponeringsspärrzon: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1425"/>
         <source>Polygon in exposure keepout zone</source>
-        <translation>Polygon i exponeringsskyddszon</translation>
+        <translation>Polygon i exponeringsspärrzon</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1439"/>
         <source>Polygon in exposure keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is device name</comment>
-        <translation>Polygon i exponeringsskyddszon: &apos;%1&apos;</translation>
+        <translation>Polygon i exponeringsspärrzon: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1457"/>
         <source>Circle in exposure keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is device name</comment>
-        <translation>Cirkel i exponeringsskyddszon: &apos;%1&apos;</translation>
+        <translation>Cirkel i exponeringsspärrzon: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1490"/>
         <source>Pad in exposure keepout zone: &apos;%1&apos;</source>
         <comment>Placeholder is pad- or net name</comment>
-        <translation>Lödyta i exponeringsskyddszon: &apos;%1&apos;</translation>
+        <translation>Lödyta i exponeringsspärrzon: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1496"/>
         <source>There is a solder resist opening within an exposure keepout zone.</source>
-        <translation>Det finns en lödmotståndsöppning inom en exponeringsskyddszon.</translation>
+        <translation>En öppning i lödmasken finns i en exponeringsspärrzon.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1498"/>
         <source>Move the object to outside the keepout zone.</source>
-        <translation>Flytta objektet utanför skyddszonen.</translation>
+        <translation>Flytta objektet ut ur spärrzonen.</translation>
     </message>
 </context>
 <context>
@@ -1612,7 +1612,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1788"/>
         <source>Hole is a slot with curves</source>
-        <translation>Hålet är ett spår med kurvor</translation>
+        <translation>Hålet är ett välvt spår</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1790"/>
@@ -1627,32 +1627,32 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1799"/>
         <source>Either avoid them or check if your PCB manufacturer supports them.</source>
-        <translation>Antingen undvik dem eller kontrollera om din PCB-tillverkare stöder dem.</translation>
+        <translation>Undvik sådana spår eller kontrollera om din kretskortstillverkare stöder dem.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1801"/>
         <source>Choose the desired Excellon slot mode when generating the production data (G85 vs. G00..G03).</source>
-        <translation>Välj önskat läge för spår i Excellon när produktionsdata genereras (G85 eller G00..G03).</translation>
+        <translation>Välj önskat spårläge för Excellon när tillverkningsunderlaget skapas (G85 eller G00..G03).</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1804"/>
         <source>The drilled slot mode (G85) will not be available when generating production data.</source>
-        <translation>Läget för borrade spår (G85) är inte tillgängligt när produktionsdata genereras.</translation>
+        <translation>Läget för borrade spår (G85) är inte tillgängligt när tillverkningsunderlaget skapas.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1808"/>
         <source>Curved slots are a very unusual thing and may cause troubles with many PCB manufacturers.</source>
-        <translation>Böjda spår är mycket ovanliga och kan orsaka problem för många PCB-tillverkare.</translation>
+        <translation>Böjda spår är mycket ovanliga och kan orsaka problem hos många kretskortstillverkare.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1812"/>
         <source>Multi-segment slots are a rather unusual thing and may cause troubles with some PCB manufacturers.</source>
-        <translation>Spår med flera segment är ovanliga och kan orsaka problem för vissa PCB-tillverkare.</translation>
+        <translation>Spår med flera segment är ovanliga och kan orsaka problem hos vissa kretskortstillverkare.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1816"/>
         <source>Slots may cause troubles with some PCB manufacturers.</source>
-        <translation>Spår kan orsaka problem för vissa PCB-tillverkare.</translation>
+        <translation>Spår kan orsaka problem hos vissa kretskortstillverkare.</translation>
     </message>
 </context>
 <context>
@@ -1665,22 +1665,22 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1843"/>
         <source>Buried via in net &apos;%1&apos;</source>
-        <translation>Begravd via i nätet &apos;%1&apos;</translation>
+        <translation>Nedgrävd via i nätet &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1850"/>
         <source>Either avoid them or check if your PCB manufacturer supports them and adjust the DRC settings accordingly.</source>
-        <translation>Antingen undvik dem eller kontrollera om din PCB-tillverkare stöder dem och justera DRC-inställningarna därefter.</translation>
+        <translation>Antingen undviker du sådana vior eller kontrollerar om din kretskortstillverkare stöder dem och anpassar DRC-inställningarna därefter.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1853"/>
         <source>Blind vias are expensive to manufacture and not every PCB manufacturer is able to create them.</source>
-        <translation>Blinda vior är dyra att tillverka och inte alla PCB-tillverkare kan tillverka dem.</translation>
+        <translation>Blinda vior är dyra att tillverka, och alla kretskortstillverkare kan inte tillverka dem.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1857"/>
         <source>Buried vias are expensive to manufacture and not every PCB manufacturer is able to create them.</source>
-        <translation>Begravda vior är dyra att tillverka och inte alla PCB-tillverkare kan tillverka dem.</translation>
+        <translation>Nedgrävda vior är dyra att tillverka, och alla kretskortstillverkare kan inte tillverka dem.</translation>
     </message>
 </context>
 <context>
@@ -1694,7 +1694,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="217"/>
         <source>The pin of this device is connected to a net in the schematics, but the footprint doesn&apos;t expose a pad for it. Therefore it is impossible to make the electrical connection in the board. Check if another footprint or another device exposes a corresponding pad.</source>
-        <translation>Stiftet på den här enheten är anslutet till ett nät i schemat, men kapslingsavtrycket saknar en lödyta för det. Därför går det inte att göra den elektriska anslutningen på kretskortet. Kontrollera om ett annat kapslingsavtryck eller en annan enhet har en motsvarande lödyta.</translation>
+        <translation>Enhetens stift är anslutet till ett nät i schemat, men kapslingsavtrycket saknar en motsvarande lödyta. Därför går det inte att ansluta det elektriskt på kretskortet. Kontrollera om ett annat kapslingsavtryck eller en annan enhet har en motsvarande lödyta.</translation>
     </message>
 </context>
 <context>
@@ -1702,17 +1702,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="295"/>
         <source>Intersecting board outlines</source>
-        <translation>Skärande konturer av PCB</translation>
+        <translation>Skärande kortkonturer</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="296"/>
         <source>Two board outline polygons are intersecting each other, which will lead to invalid production data.</source>
-        <translation>Två PCB-konturpolygoner skär varandra, vilket kommer att leda till ogiltiga produktionsdata.</translation>
+        <translation>Två polygoner som definierar kortkonturen skär varandra. Det leder till ogiltiga tillverkningsdata.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="299"/>
         <source>Make sure there is exactly one board outline polygon. Cutouts at the board edge need to be part of the board outline polygon, not separate polygons. Cutouts inside the board need to be drawn on the &apos;%1&apos; layer.</source>
-        <translation>Se till att det finns exakt en PCB-konturpolygon. Utskärningar vid PCB-kanten måste vara en del av PCB-konturpolygonen, inte separata polygoner. Utskärningar inuti kretskortet måste ritas på lagret &apos;%1&apos;.</translation>
+        <translation>Se till att det bara finns en polygon för kortkonturen. Urtag vid kortkanten måste ingå i kortkonturpolygonen, inte vara separata polygoner. Urtag inne i kortet ska ritas på lagret &apos;%1&apos;.</translation>
     </message>
 </context>
 <context>
@@ -1721,12 +1721,12 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1731"/>
         <source>Invalid connection of pad &apos;%1&apos; on &apos;%2&apos;</source>
         <comment>Placeholders: Pad- or net name, layer name</comment>
-        <translation>Ogiltig anslutning av pad &apos;%1&apos; på &apos;%2&apos;</translation>
+        <translation>Ogiltig anslutning för lödyta &apos;%1&apos; på &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1737"/>
         <source>The pad origin must be located within the pads copper area, or for THT pads within a hole. Otherwise traces might not beconnected fully. This issue needs to be fixed in the library.</source>
-        <translation>Lödytans origo måste ligga inom dess kopparområde eller, för THT-lödytor, inom ett hål. Annars kanske spåren inte ansluts helt. Problemet måste åtgärdas i biblioteket.</translation>
+        <translation>Lödytans origo måste ligga inom dess kopparområde eller, för genomgående lödytor, inuti hålet. Annars kan spåren bli ofullständigt anslutna. Felet måste åtgärdas i biblioteket.</translation>
     </message>
 </context>
 <context>
@@ -1740,7 +1740,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1873"/>
         <source>The via is only drilled between one layer and is therefore invalid.</source>
-        <translation>Vian är endast borrad genom ett lager och är därför ogiltig.</translation>
+        <translation>Vian går bara genom ett lager och är därför ogiltig.</translation>
     </message>
 </context>
 <context>
@@ -1749,17 +1749,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1511"/>
         <source>Via annular ring of &apos;%1&apos; &lt; %2 %3</source>
         <comment>Placeholders: Net name, minimum annular width, unit</comment>
-        <translation>Ringbredd för via &apos;%1&apos; &lt; %2 %3</translation>
+        <translation>Ringbredd för vian &apos;%1&apos; &lt; %2 %3</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1515"/>
         <source>The via annular ring width (i.e. the copper around the hole) is smaller than the minimum annular width configured in the DRC settings.</source>
-        <translation>Vians ringbredd (kopparn runt hålet) är mindre än den minsta ringbredd som angetts i DRC-inställningarna.</translation>
+        <translation>Ringbredden för vian (kopparn runt hålet) är mindre än den minsta ringbredden i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1519"/>
         <source>Check the DRC settings and increase the via size if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och öka storleken på via vid behov.</translation>
+        <translation>Kontrollera DRC-inställningarna och öka vid behov vians storlek.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1570"/>
@@ -1770,12 +1770,12 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1578"/>
         <source>The through-hole pad annular ring width (i.e. the copper around the hole) is smaller than the minimum annular width configured in the DRC settings.</source>
-        <translation>Ringbredden för den genomgående lödytan (kopparn runt hålet) är mindre än den minsta ringbredd som angetts i DRC-inställningarna.</translation>
+        <translation>Ringbredden för den genomgående lödytan (kopparn runt hålet) är mindre än den minsta ringbredden i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1582"/>
         <source>Check the DRC settings and increase the pad size if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och öka lödytans storlek vid behov.</translation>
+        <translation>Kontrollera DRC-inställningarna och öka vid behov lödytans storlek.</translation>
     </message>
 </context>
 <context>
@@ -1784,17 +1784,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="368"/>
         <source>Board outline inner radius &lt; %1 %2</source>
         <comment>Placeholders: Minimum radius, unit</comment>
-        <translation>PCB-kontur inre radie &lt; %1 %2</translation>
+        <translation>Inre radie för kortkontur &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="371"/>
         <source>The board outline polygon is not manufacturable with the minimum tool diameter configured in the DRC settings due to edges with a smaller radius. Thus the actually produced board outline might contain larger edge radii and too small cutouts might even be missing completely.</source>
-        <translation>PCB-konturpolygonen kan inte tillverkas med den minsta verktygsdiametern konfigurerad i DRC-inställningarna på grund av kanter med en mindre radie. Således kan den faktiskt producerade PCB-konturen innehålla större kantradier och för små utskärningar kan till och med saknas helt.</translation>
+        <translation>Kortkonturpolygonen kan inte tillverkas med den minsta verktygsdiametern i DRC-inställningarna eftersom några kanter har en mindre radie. Den tillverkade kortkonturen kan därför få större hörnradier, och för små urtag kan saknas helt.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="377"/>
         <source>Check the DRC settings and add/increase the radius of inner board edges if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och lägg till/öka radien för de inre PCB-kanterna om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och lägg vid behov till radie eller öka radien på kortets inre kanter.</translation>
     </message>
 </context>
 <context>
@@ -1803,34 +1803,34 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1603"/>
         <source>Via drill diameter of &apos;%1&apos;: %2 &lt; %3 %4</source>
         <comment>Placeholders: Net name, actual diameter, minimum diameter</comment>
-        <translation>Borrdiameter för via &apos;%1&apos;: %2 &lt; %3 %4</translation>
+        <translation>Borrdiameter för vian &apos;%1&apos;: %2 &lt; %3 %4</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1608"/>
         <source>Pad drill diameter of &apos;%1&apos;: %2 &lt; %3 %4</source>
         <comment>Placeholders: Net name, actual diameter, minimum diameter</comment>
-        <translation>Borrdiameter för lödyta &apos;%1&apos;: %2 &lt; %3 %4</translation>
+        <translation>Borrdiameter för lödytan &apos;%1&apos;: %2 &lt; %3 %4</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1613"/>
         <source>NPTH drill diameter: %1 &lt; %2 %3</source>
         <comment>Placeholders: Actual diameter, minimum diameter, unit</comment>
-        <translation>Borrdiameter för opläterat hål: %1 &lt; %2 %3</translation>
+        <translation>Borrdiameter för ometalliserat hål: %1 &lt; %2 %3</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1624"/>
         <source>The drill diameter of the via is smaller than the minimum plated drill diameter configured in the DRC settings.</source>
-        <translation>Viaens borrdiameter är mindre än den minsta pläterade borrdiametern som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Borrdiametern för vian är mindre än den minsta diametern för metalliserade borrhål i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1628"/>
         <source>The drill diameter of the through-hole pad is smaller than the minimum plated drill diameter configured in the DRC settings.</source>
-        <translation>Borrdiametern för den genomgående lödytan är mindre än den minsta pläterade borrdiameter som angetts i DRC-inställningarna.</translation>
+        <translation>Borrdiametern för den genomgående lödytan är mindre än den minsta diametern för metalliserade borrhål i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1632"/>
         <source>The drill diameter of the non-plated hole is smaller than the minimum non-plated drill diameter configured in the DRC settings.</source>
-        <translation>Borrdiametern för det icke pläterade hålet är mindre än den minsta opläterade borrdiametern som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Borrdiametern för det ometalliserade hålet är mindre än den minsta diametern för ometalliserade borrhål i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1636"/>
@@ -1844,28 +1844,28 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1661"/>
         <source>Plated slot width: %1 &lt; %2 %3</source>
         <comment>Placeholders: Actual width, minimum width, unit</comment>
-        <translation>Bredd på pläterat spår: %1 &lt; %2 %3</translation>
+        <translation>Bredd på metalliserat spårhål: %1 &lt; %2 %3</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1665"/>
         <source>NPTH slot width: %1 &lt; %2 %3</source>
         <comment>Placeholders: Actual width, minimum width, unit</comment>
-        <translation>Bredd på opläterat spår: %1 &lt; %2 %3</translation>
+        <translation>Bredd på ometalliserat spårhål: %1 &lt; %2 %3</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1676"/>
         <source>The width of the plated slot is smaller than the minimum plated slot width configured in the DRC settings.</source>
-        <translation>Bredden på det pläterade spåret är mindre än den minsta pläterade spårbredden som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Det metalliserade spårhålet är smalare än den minsta bredden för metalliserade spårhål i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1680"/>
         <source>The width of the non-plated slot is smaller than the minimum non-plated slot width configured in the DRC settings.</source>
-        <translation>Bredden på det icke-pläterade spåret är mindre än den minsta icke-pläterade spårbredden som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Det ometalliserade spårhålet är smalare än den minsta bredden för ometalliserade spårhål i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1684"/>
         <source>Check the DRC settings and increase the slot width if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och öka spårhålets bredd om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och öka vid behov spårhålets bredd.</translation>
     </message>
 </context>
 <context>
@@ -1879,7 +1879,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="569"/>
         <source>The text height is smaller than the minimum height configured in the DRC settings. If the text is smaller than the minimum height specified by the PCB manufacturer, it may not be readable after production.</source>
-        <translation>Texthöjden är mindre än den lägsta höjden som konfigurerats i DRC-inställningarna. Om texten är mindre än den minsta höjd som kretskortets tillverkare har angett, är den eventuellt inte läsbar efter produktion.</translation>
+        <translation>Texthöjden är mindre än minimihöjden i DRC-inställningarna. Om texten är mindre än den minimihöjd som kretskortstillverkaren anger kan den bli oläslig efter tillverkningen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="574"/>
@@ -1909,17 +1909,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="617"/>
         <source>Min. plane width on &apos;%1&apos;: %2 &lt; %3 %4</source>
         <comment>Placeholders: Layer name, actual width, minimum width, unit</comment>
-        <translation>Minsta planbredd på &apos;%1&apos;: %2 &lt; %3 %4</translation>
+        <translation>Minsta bredd för kopparplan på &apos;%1&apos;: %2 &lt; %3 %4</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="621"/>
         <source>The configured minimum width of the plane is smaller than the minimum copper width configured in the DRC settings.</source>
-        <translation>Planets konfigurerade minsta bredd är mindre än den minsta kopparbredden som konfigurerats i DRC-inställningarna.</translation>
+        <translation>Kopparplanets inställda minimibredd är mindre än den minsta kopparbredden i DRC-inställningarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="624"/>
         <source>Check the DRC settings and increase the minimum plane width in its properties if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och öka planets minsta bredd i dess egenskaper vid behov.</translation>
+        <translation>Kontrollera DRC-inställningarna och öka vid behov kopparplanets minimibredd i dess egenskaper.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="637"/>
@@ -1965,7 +1965,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="710"/>
         <source>Circle width of &apos;%1&apos; on &apos;%2&apos;: %3 &lt; %4 %5</source>
         <comment>Placeholders: Device name, layer name, actual width, minimum width, unit</comment>
-        <translation>Cirkelbredd på &apos;%1&apos; på &apos;%2&apos;: %3 &lt; %4 %5</translation>
+        <translation>Cirkelbredd för &apos;%1&apos; på &apos;%2&apos;: %3 &lt; %4 %5</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="718"/>
@@ -1983,17 +1983,17 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="235"/>
         <source>Missing board outline</source>
-        <translation>PCB-kontur saknas</translation>
+        <translation>Kortkontur saknas</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="236"/>
         <source>There&apos;s no board outline defined at all, so the board cannot be manufactured.</source>
-        <translation>Det finns ingen kretskortskontur definierad alls, så kretskortet kan inte tillverkas.</translation>
+        <translation>Det saknas helt en kortkontur, så kortet kan inte tillverkas.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="239"/>
         <source>Add a closed, zero-width polygon on the layer &apos;%1&apos; to draw the board outline.</source>
-        <translation>Lägg till en sluten polygon med noll bredd på lagret &apos;%1&apos; för att rita konturerna för PCB.</translation>
+        <translation>Rita kortkonturen genom att lägga till en sluten polygon med bredden noll på lagret &apos;%1&apos;.</translation>
     </message>
 </context>
 <context>
@@ -2001,7 +2001,7 @@ Se till att det här verktyget är tillgängligt i PATH.</translation>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="140"/>
         <source>Pad</source>
-        <translation>Pad</translation>
+        <translation>Lödyta</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="142"/>
@@ -2028,9 +2028,9 @@ Add traces and/or planes to create the missing connections.
 Note that traces need to be snapped to the origin of footprint pads to make the airwire and this message disappearing.</source>
         <translation>Det saknas en anslutning i nätet, det vill säga alla nätobjekt är inte sammankopplade.
 
-Lägg till spår och/eller plan för att skapa de anslutningar som saknas.
+Lägg till spår och/eller kopparplan för att skapa de anslutningar som saknas.
 
-Observera att spår måste fästas vid kapslingslödytornas origo för att luftledningen och detta meddelande ska försvinna.</translation>
+Spår måste fästas vid origo för kapslingslödytorna för att luftledningen och det här meddelandet ska försvinna.</translation>
     </message>
 </context>
 <context>
@@ -2046,9 +2046,9 @@ Observera att spår måste fästas vid kapslingslödytornas origo för att luftl
         <source>There's a component in the schematics without a corresponding device in the board, so the circuit of the PCB is not complete.
 
 Use the &quot;Place Devices&quot; dock to add the device.</source>
-        <translation>Det finns en komponent i schemat utan en motsvarande enhet i kretskortet, så kretsen för kretskortet är inte komplett.
+        <translation>Det finns en komponent i schemat utan motsvarande enhet på kretskortet, så kretskortets krets är inte komplett.
 
-Använd &quot;Placera enheter&quot;-dockan för att lägga till enheten.</translation>
+Använd panelen ”Placera enheter” för att lägga till enheten.</translation>
     </message>
 </context>
 <context>
@@ -2056,17 +2056,17 @@ Använd &quot;Placera enheter&quot;-dockan för att lägga till enheten.</transl
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="252"/>
         <source>Multiple board outlines</source>
-        <translation>Flera PCB-konturer</translation>
+        <translation>Flera kortkonturer</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="253"/>
         <source>There are multiple, independent board outlines defined.</source>
-        <translation>Det finns flera, oberoende PCB-konturer definierade.</translation>
+        <translation>Flera separata kortkonturer har definierats.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="254"/>
         <source>Either add only a single board outline or make sure the PCB manufacturer can handle production data containing multiple PCBs.</source>
-        <translation>Lägg antingen bara till en enda PCB-kontur eller se till att PCB-tillverkaren kan hantera produktionsdata som innehåller flera PCB.</translation>
+        <translation>Lägg bara till en kortkontur, eller kontrollera att kretskortstillverkaren kan hantera tillverkningsdata med flera kretskort.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="389"/>
@@ -2080,11 +2080,11 @@ Använd &quot;Placera enheter&quot;-dockan för att lägga till enheten.</transl
 1. Unfortunately, there is no standardized way to let PCB manufacturers know that those cutouts need to be plated. The Gerber export just includes those cutouts in the normal board outlines layer (together with the non-plated cutouts), therefore you need to ensure that the manufacturer will recognize them correctly. Some manufacturers automatically detect plated vs. non-plated cutouts by the existence of copper on the top &amp; bottom layers along the cutout path. The DRC will raise a separate warning if this is not the case, but you should check if your manufacturer will follow this convention.
 
 2. The DRC does not yet detect every possible problem with such cutouts, you have to be careful not to accidentally create short-circuits with plated cutouts as the DRC won&apos;t warn you about this.</source>
-        <translation>PCB innehåller pläterade utskärningar med godtycklig form (polygoner eller cirklar). Dessa anses för närvarande EXPERIMENTELLA på grund av de problem som beskrivs nedan. I framtida utgåvor kan de bete sig annorlunda.
+        <translation>Kretskortet innehåller metalliserade urtag med godtycklig form (polygoner eller cirklar). De är för närvarande EXPERIMENTELLA på grund av problemen som beskrivs nedan. De kan fungera annorlunda i framtida versioner.
 
-1. Tyvärr finns det inget standardiserat sätt att låta PCB-tillverkare veta att dessa utskärningar måste pläteras. Gerber-exporten inkluderar bara de utskärningarna i det normala kretskortets konturer (tillsammans med de icke-pläterade utskärningarna), därför måste du se till att tillverkaren känner igen dem korrekt. Vissa tillverkare upptäcker automatiskt pläterade eller icke pläterade utskärningar genom förekomsten av koppar på de övre och nedre lagren längs utskärningsbanan. DRC kommer att skicka en separat varning om så inte är fallet, men du bör kontrollera om din tillverkare kommer att följa denna konvention.
+1. Det finns tyvärr inget standardiserat sätt att tala om för kretskortstillverkaren att urtagen ska metalliseras. Gerber-exporten lägger med dessa urtag i det vanliga lagret för kortkonturer, tillsammans med de ometalliserade urtagen. Du måste därför se till att tillverkaren känner igen dem. Vissa tillverkare skiljer automatiskt mellan metalliserade och ometalliserade urtag genom att kontrollera om det finns koppar på över- och undersidans lager längs urtagets kontur. DRC visar en separat varning om så inte är fallet, men kontrollera att tillverkaren följer den här metoden.
 
-2. DRC upptäcker ännu inte alla möjliga problem med sådana urtag, du måste vara försiktig så att du inte av misstag skapar kortslutningar med pläterade urtag eftersom DRC inte kommer att varna dig om detta.</translation>
+2. DRC upptäcker ännu inte alla problem som sådana urtag kan orsaka. Var försiktig så att du inte skapar kortslutningar med metalliserade urtag, eftersom DRC inte varnar om det.</translation>
     </message>
 </context>
 <context>
@@ -2092,16 +2092,16 @@ Använd &quot;Placera enheter&quot;-dockan för att lägga till enheten.</transl
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="497"/>
         <source>Non-plated cutout intersects with copper</source>
-        <translation>Opläterad utskärning skär med koppar</translation>
+        <translation>Ometalliserat urtag skär koppar</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="501"/>
         <source>Plated- and non-plated cutouts are exported to the same Gerber file because there is no standardized way to send plated cutouts to manufacturers. Some manufacturers just detect plated vs. non-plated cutouts by the existence of copper along their outline.
 
 This cutout is on the &quot;%1&quot; layer but intersects with copper layers along its outline, therefore this detection might fail, possibly leading to wrong manufacturing. It is recommended to remove any copper along the cutouts outline.</source>
-        <translation>Pläterade och icke pläterade utskärningar exporteras till samma Gerber-fil eftersom det inte finns något standardiserat sätt att skicka pläterade utskärningar till tillverkare. Vissa tillverkare upptäcker bara pläterade eller icke-pläterade utskärningar genom förekomsten av koppar längs deras kontur.
+        <translation>Metalliserade och ometalliserade urtag exporteras till samma Gerber-fil eftersom det saknas ett standardiserat sätt att ange metalliserade urtag för tillverkaren. Vissa tillverkare skiljer mellan dem genom att kontrollera om det finns koppar längs urtagets kontur.
 
-Denna utskärning finns på &quot;%1&quot;-lagret men skär kopparlager längs dess kontur, därför kan denna detektering misslyckas, vilket kan leda till felaktig tillverkning. Det rekommenderas att ta bort eventuell koppar längs utskärningarnas kontur.</translation>
+Det här urtaget ligger på lagret ”%1” och skär kopparlager längs konturen. Därför kan tillverkaren missa att urtaget ska metalliseras, vilket kan leda till fel i tillverkningen. Ta helst bort all koppar längs urtagets kontur.</translation>
     </message>
 </context>
 <context>
@@ -2109,17 +2109,17 @@ Denna utskärning finns på &quot;%1&quot;-lagret men skär kopparlager längs d
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="268"/>
         <source>Non-closed board outline</source>
-        <translation>Icke-stängd PCB-kontur</translation>
+        <translation>Öppen kortkontur</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="269"/>
         <source>The board outline polygon is not closed, i.e. the last vertex is not at the same coordinate as the first vertex.</source>
-        <translation>PCB-konturpolygonen är inte sluten, det vill säga att den sista hörnpunkten inte har samma koordinater som den första.</translation>
+        <translation>Kortkonturpolygonen är inte sluten, det vill säga den sista hörnpunkten har inte samma koordinater som den första.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="272"/>
         <source>Replace multiple coincident polygons with a single, connected polygon and append an explicit last vertex to make the polygon closed.</source>
-        <translation>Ersätt flera sammanfallande polygoner med en enda sammanhängande polygon och lägg till en uttrycklig sista hörnpunkt för att sluta polygonen.</translation>
+        <translation>Ersätt flera överlappande polygoner med en enda sammanhängande polygon och lägg till den sista hörnpunkten så att polygonen sluts.</translation>
     </message>
 </context>
 <context>
@@ -2138,7 +2138,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men skär kopparlager längs d
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1324"/>
         <source>Either move the devices to increase their clearance or approve this message if you&apos;re sure they can be assembled without problems (or only one of them gets assembled).</source>
-        <translation>Antingen flyttar du enheterna för att öka deras utrymme eller godkänn det här meddelandet om du är säker på att de kan monteras utan problem (eller bara en av dem sätts ihop).</translation>
+        <translation>Flytta enheterna så att avståndet mellan dem ökar, eller godkänn meddelandet om du vet att de kan monteras utan problem (eller om bara den ena monteras).</translation>
     </message>
 </context>
 <context>
@@ -2147,17 +2147,17 @@ Denna utskärning finns på &quot;%1&quot;-lagret men skär kopparlager längs d
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1892"/>
         <source>Ignored thermal spoke width of plane in &apos;%1&apos;</source>
         <comment>Placeholders: Net name</comment>
-        <translation>Ignorerad termisk ekerbredd på planet i &apos;%1&apos;</translation>
+        <translation>Ignorerad bredd på termiska kopparförbindelser i planet i &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1895"/>
         <source>The thermal spoke width of the plane is set to a value smaller than the planes minimum width, which is not allowed. Therefore the plane filling algorithm ignores the specified spoke width and uses the specified minimum width instead.</source>
-        <translation>Den termiska ekerbredden på planet är inställd på ett värde som är mindre än planets minimibredd, vilket inte är tillåtet. Därför ignorerar planfyllningsalgoritmen den specificerade ekerbredden och använder i stället den specificerade minimibredden.</translation>
+        <translation>Kopparplanets inställda bredd på de termiska kopparförbindelserna är mindre än planet minimibredd, vilket inte är tillåtet. Därför ignorerar fyllningsalgoritmen den inställda bredden och använder i stället planets minimibredd.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1900"/>
         <source>It is recommended to explicitly set the thermal spoke width equal to or higher than the minimum width of the plane.</source>
-        <translation>Det rekommenderas att uttryckligen ställa in den termiska ekerbredden lika med eller högre än planets minsta bredd.</translation>
+        <translation>Ange uttryckligen en bredd på de termiska kopparförbindelserna som är lika med eller större än kopparplanets minimibredd.</translation>
     </message>
 </context>
 <context>
@@ -2165,16 +2165,16 @@ Denna utskärning finns på &quot;%1&quot;-lagret men skär kopparlager längs d
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="446"/>
         <source>Plated cutout not surrounded by copper</source>
-        <translation>Pläterad utskärning ej omgiven av koppar</translation>
+        <translation>Metalliserat urtag saknar koppar runtom</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="450"/>
         <source>Plated- and non-plated cutouts are exported to the same Gerber file because there is no standardized way to send plated cutouts to manufacturers. Some manufacturers just detect plated vs. non-plated cutouts by the existence of copper along their outline.
 
 This cutout is on the &quot;%1&quot; layer but does not have copper on both top &amp; bottom layers along its complete outline, therefore this detection might fail, possibly leading to wrong manufacturing. It is recommended to draw copper along the complete cutout outline.</source>
-        <translation>Pläterade och icke pläterade utskärningar exporteras till samma Gerber-fil eftersom det inte finns något standardiserat sätt att skicka pläterade utskärningar till tillverkare. Vissa tillverkare upptäcker bara pläterade eller icke-pläterade utskärningar genom förekomsten av koppar längs deras kontur.
+        <translation>Metalliserade och ometalliserade urtag exporteras till samma Gerber-fil eftersom det saknas ett standardiserat sätt att ange metalliserade urtag för tillverkaren. Vissa tillverkare skiljer mellan dem genom att kontrollera om det finns koppar längs urtagets kontur.
 
-Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både övre och nedre lagren längs dess fullständiga kontur, därför kan denna upptäckt misslyckas, vilket kan leda till felaktig tillverkning. Det rekommenderas att rita koppar längs hela utskärningskonturen.</translation>
+Det här urtaget ligger på lagret ”%1”, men det finns inte koppar på både över- och undersidans lager längs hela konturen. Därför kan tillverkaren missa att urtaget ska metalliseras, vilket kan leda till fel i tillverkningen. Rita koppar längs hela urtagets kontur.</translation>
     </message>
 </context>
 <context>
@@ -2183,17 +2183,17 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1918"/>
         <source>Clearance silkscreen text ↔ stop mask &lt; %1 %2</source>
         <comment>Placeholders: Clearance value, unit</comment>
-        <translation>Avstånd silkscreentext ↔ lödstoppmask &lt; %1 %2</translation>
+        <translation>Avstånd mellan silkscreentext och lödmasköppning &lt; %1 %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1921"/>
         <source>The clearance between a silkscreen text and a solder resist opening is smaller than the minimum clearance configured in the DRC settings. This could lead to clipped silkscreen during production.</source>
-        <translation>Avståndet mellan en silkscreen-text och en lödmotståndsöppning är mindre än det minsta avståndet som konfigurerats i DRC-inställningarna. Detta kan leda till klippt silkscreen under produktionen.</translation>
+        <translation>Avståndet mellan text i silkscreentrycket och en öppning i lödmasken är mindre än minsta avståndet i DRC-inställningarna. Det kan leda till att silkscreentrycket klipps vid tillverkningen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1926"/>
         <source>Check the DRC settings and move the text away from the solder resist opening if needed.</source>
-        <translation>Kontrollera DRC-inställningarna och flytta bort texten från lödmotståndsöppningen om det behövs.</translation>
+        <translation>Kontrollera DRC-inställningarna och flytta vid behov texten bort från lödmasköppningen.</translation>
     </message>
 </context>
 <context>
@@ -2214,7 +2214,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1999"/>
         <source>The layer contains no copper objects (except the automatically generated through-hole annular rings, if any) so it is useless. This is not critical, but if your intention is to flood it with copper, you need to add a plane manually. Or if you don&apos;t need this layer, you might want to reduce the layer count in the board setup dialog to avoid unnecessary production costs. Also some PCB manufacturers might be confused by empty layers.</source>
-        <translation>Lagret innehåller inga kopparobjekt (förutom eventuella automatiskt skapade kopparringar kring genomgående hål) och är därför oanvänt. Det är inte kritiskt, men om du vill fylla det med koppar måste du lägga till ett kopparplan manuellt. Om du inte behöver lagret kan du minska antalet lager i kortinställningarna för att undvika onödiga produktionskostnader. Vissa korttillverkare kan också bli förvirrade av tomma lager.</translation>
+        <translation>Lagret innehåller inga kopparobjekt (förutom eventuella automatiskt skapade kopparringar runt genomgående hål) och är därför oanvänt. Det är inte kritiskt, men om du vill fylla lagret med koppar måste du lägga till ett kopparplan manuellt. Om du inte behöver lagret kan du minska antalet lager i kortinställningarna för att undvika onödiga tillverkningskostnader. Tomma lager kan också förvirra vissa kretskortstillverkare.</translation>
     </message>
 </context>
 <context>
@@ -2228,7 +2228,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1963"/>
         <source>The via is connected on less than two layers, thus it seems to be useless.</source>
-        <translation>Vian är ansluten till färre än två lager och verkar därför vara överflödig.</translation>
+        <translation>Vian förbinder färre än två lager och verkar därför vara överflödig.</translation>
     </message>
 </context>
 <context>
@@ -2236,12 +2236,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1945"/>
         <source>Useless zone</source>
-        <translation>Verkningslös zon</translation>
+        <translation>Inaktiv zon</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheckmessages.cpp" line="1946"/>
         <source>The zone has no layer or rule enabled so it is useless.</source>
-        <translation>Zonen har inget lager eller regel aktiverat så den är värdelös.</translation>
+        <translation>Zonen saknar aktiverat lager eller regel och fyller därför ingen funktion.</translation>
     </message>
 </context>
 <context>
@@ -2262,7 +2262,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/eagleimport/eagletypeconverter.cpp" line="550"/>
         <source>Dashed/dotted line is not supported, converting to continuous.</source>
-        <translation>Streckad/prickad linje stöds inte, konverteras till kontinuerlig.</translation>
+        <translation>Streckade och prickade linjer stöds inte. Konverterar till en heldragen linje.</translation>
     </message>
 </context>
 <context>
@@ -2315,7 +2315,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="122"/>
         <source>Select All</source>
-        <translation>Välj Alla</translation>
+        <translation>Välj alla</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="123"/>
@@ -2350,12 +2350,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="150"/>
         <source>Go to the previous found object</source>
-        <translation>Gå till det tidigare hittade objektet</translation>
+        <translation>Gå till föregående hittade objekt</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="158"/>
         <source>Find Usages</source>
-        <translation>Sök användningar</translation>
+        <translation>Sök efter användningar</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="159"/>
@@ -2400,7 +2400,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="195"/>
         <source>Scan all workspace libraries to update the cache</source>
-        <translation>Skanna alla arbetsytebibliotek för att uppdatera cachen</translation>
+        <translation>Skanna alla bibliotek på arbetsytan och uppdatera cachen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="203"/>
@@ -2445,12 +2445,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="257"/>
         <source>Project Setup</source>
-        <translation>Kortprojektets inställningar</translation>
+        <translation>Projektinställningar</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="258"/>
         <source>View/modify the project setup</source>
-        <translation>Visa/ändra projektinställningen</translation>
+        <translation>Visa eller ändra projektinställningarna</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="266"/>
@@ -2490,7 +2490,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="295"/>
         <source>View/modify the board setup</source>
-        <translation>Visa/ändra PCB-inställningen</translation>
+        <translation>Visa eller ändra kortinställningarna</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="303"/>
@@ -2500,7 +2500,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="304"/>
         <source>Run only the most important copper checks from the DRC</source>
-        <translation>Kör endast de viktigaste kopparkontrollerna från DRC</translation>
+        <translation>Kör endast de viktigaste kopparkontrollerna i DRC</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="312"/>
@@ -2520,7 +2520,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="341"/>
         <source>Add a new schematic sheet to the project</source>
-        <translation>Lägg till ett nytt schematiskt blad till projektet</translation>
+        <translation>Lägg till ett nytt schemablad i projektet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="349"/>
@@ -2545,17 +2545,17 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="376"/>
         <source>New Board</source>
-        <translation>Nytt PCB</translation>
+        <translation>Nytt kort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="377"/>
         <source>Add a new board to the project</source>
-        <translation>Lägg till en ny PCB till projektet</translation>
+        <translation>Lägg till ett nytt kort i projektet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="385"/>
         <source>Copy Board</source>
-        <translation>Kopiera PCB</translation>
+        <translation>Kopiera kort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="386"/>
@@ -2565,42 +2565,42 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="394"/>
         <source>Remove Board</source>
-        <translation>Ta bort PCB</translation>
+        <translation>Ta bort kort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="395"/>
         <source>Remove the current board from the project</source>
-        <translation>Ta bort den aktuella PCB från projektet</translation>
+        <translation>Ta bort det aktuella kortet från projektet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="403"/>
         <source>Show All Planes</source>
-        <translation>Visa alla plan</translation>
+        <translation>Visa alla kopparplan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="404"/>
         <source>Make the filled areas of all planes visible</source>
-        <translation>Gör de fyllda områdena för alla plan synliga</translation>
+        <translation>Visa fyllningen i alla kopparplan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="412"/>
         <source>Hide All Planes</source>
-        <translation>Göm alla plan</translation>
+        <translation>Dölj alla kopparplan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="413"/>
         <source>Make the filled areas of all planes invisible</source>
-        <translation>Gör de fyllda områdena på alla plan osynliga</translation>
+        <translation>Dölj fyllningen i alla kopparplan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="421"/>
         <source>Rebuild All Planes</source>
-        <translation>Bygg om alla plan</translation>
+        <translation>Bygg om alla kopparplan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="422"/>
         <source>Re-calculate the filled areas of all planes</source>
-        <translation>Beräkna om de fyllda områdena för alla plan</translation>
+        <translation>Beräkna om fyllningen i alla kopparplan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="430"/>
@@ -2615,7 +2615,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="434"/>
         <source>Open file or directory browser</source>
-        <translation>Öppna fil- eller katalogwebbläsare</translation>
+        <translation>Öppna filväljaren eller katalogväljaren</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="442"/>
@@ -2646,12 +2646,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="461"/>
         <source>Add this item</source>
-        <translation>Objekt</translation>
+        <translation>Lägg till det här objektet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="469"/>
         <source>Import/Export</source>
-        <translation>Import/Export</translation>
+        <translation>Importera/exportera</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="472"/>
@@ -2661,7 +2661,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="473"/>
         <source>Add some example projects to the workspace</source>
-        <translation>Lägg till några exempelprojekt till arbetsytan</translation>
+        <translation>Lägg till några exempelprojekt på arbetsytan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="481"/>
@@ -2676,7 +2676,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="490"/>
         <source>Import EAGLE Library</source>
-        <translation>Importera EAGLE Library</translation>
+        <translation>Importera EAGLE-bibliotek</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="491"/>
@@ -2691,7 +2691,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="500"/>
         <source>Import schematic/board from EAGLE *.sch/*.brd files</source>
-        <translation>Importera schema/PCB från EAGLE *.sch/*.brd-filer</translation>
+        <translation>Importera schema och kort från EAGLE-filerna *.sch och *.brd</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="508"/>
@@ -2711,7 +2711,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="518"/>
         <source>Import a Specctra session, e.g. from external autorouters</source>
-        <translation>Importera en Specctra-session, t.ex. från externa autoroutrar</translation>
+        <translation>Importera en Specctra-session, till exempel från externa program för automatisk ledningsdragning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="526"/>
@@ -2731,7 +2731,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="536"/>
         <source>Export graphics as a pixmap</source>
-        <translation>Exportera grafik som en pixmap</translation>
+        <translation>Exportera grafiken som en pixelbild</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="544"/>
@@ -2751,7 +2751,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="554"/>
         <source>Export PCB to Specctra format for external autorouters etc.</source>
-        <translation>Exportera PCB till Specctra-format för externa autoroutrar etc.</translation>
+        <translation>Exportera kretskortet i Specctra-format för externa program för automatisk ledningsdragning med mera.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="562"/>
@@ -2761,7 +2761,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="563"/>
         <source>Export PCB as a STEP file for loading it into MCAD software</source>
-        <translation>Exportera PCB som en STEP-fil för att ladda den i MCAD-programvaran</translation>
+        <translation>Exportera kretskortet som en STEP-fil så att det kan öppnas i ett mekaniskt CAD-program</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="571"/>
@@ -2776,12 +2776,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="589"/>
         <source>Bill Of Materials</source>
-        <translation>Stycklista</translation>
+        <translation>Materialförteckning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="590"/>
         <source>Open the project&apos;s bill of materials (BOM) to see part availability, prices etc.</source>
-        <translation>Öppna projektets stycklista (BOM) för att se komponenternas tillgänglighet, priser med mera.</translation>
+        <translation>Öppna projektets materialförteckning för att se komponenternas tillgänglighet och priser med mera.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="599"/>
@@ -2791,17 +2791,17 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="600"/>
         <source>Generate Gerber/Excellon files for PCB fabrication</source>
-        <translation>Generera Gerber/Excellon-filer för PCB-tillverkning</translation>
+        <translation>Skapa Gerber- och Excellon-filer för kretskortstillverkning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="608"/>
         <source>Generate Pick&amp;&amp;Place Files</source>
-        <translation>Generera Pick&amp;&amp;Place-filer</translation>
+        <translation>Generera komponentplaceringsfiler</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="609"/>
         <source>Generate pick&amp;place files for automated PCB assembly</source>
-        <translation>Generera pick&amp;place-filer för automatiserad PCB-montering</translation>
+        <translation>Skapa komponentplaceringsfiler för automatisk montering av kretskort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="617"/>
@@ -2811,7 +2811,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="618"/>
         <source>Generate netlist file for automated PCB testing</source>
-        <translation>Generera netlist-fil för automatiserad PCB-testning</translation>
+        <translation>Generera en nätlista för automatisk testning av kretskort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="626"/>
@@ -2826,12 +2826,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="635"/>
         <source>Order PCB</source>
-        <translation>Beställ PCB</translation>
+        <translation>Beställ kretskort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="636"/>
         <source>Start ordering the PCB online</source>
-        <translation>Börja beställa PCB online</translation>
+        <translation>Börja beställa kretskort online</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="643"/>
@@ -2861,7 +2861,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="666"/>
         <source>Cut</source>
-        <translation>Klipp</translation>
+        <translation>Klipp ut</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="667"/>
@@ -2976,7 +2976,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="766"/>
         <source>Flip the selected object(s) horizontally to the other board side</source>
-        <translation>Vänd det eller de markerade objekten horisontellt till den andra PCB-sidan</translation>
+        <translation>Vänd de markerade objekten horisontellt till kortets andra sida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="775"/>
@@ -2986,7 +2986,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="776"/>
         <source>Flip the selected object(s) vertically to the other board side</source>
-        <translation>Vänd det eller de markerade objekten vertikalt till den andra PCB-sidan</translation>
+        <translation>Vänd de markerade objekten vertikalt till kortets andra sida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="785"/>
@@ -3006,7 +3006,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="796"/>
         <source>Move the selected object(s) to snap the grid</source>
-        <translation>Flytta de markerade objekten så att de fäster vid rutnätet</translation>
+        <translation>Flytta de markerade objekten så att de justeras mot rutnätet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="804"/>
@@ -3037,7 +3037,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="823"/>
         <source>Change the line/trace/stroke width of the selected object(s)</source>
-        <translation>Ändra linje-, ledningsbane- eller streckbredden för de markerade objekten</translation>
+        <translation>Ändra linje-, spår- eller streckbredden för de markerade objekten</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="832"/>
@@ -3047,7 +3047,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="833"/>
         <source>Reset all texts of the footprint to their initial state</source>
-        <translation>Återställ alla texter i komponentavtrycket till ursprungsläget</translation>
+        <translation>Återställ alla texter i kapslingsavtrycket till ursprungsläget</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="841"/>
@@ -3057,7 +3057,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="842"/>
         <source>View/modify the object properties</source>
-        <translation>Visa/ändra objektegenskaperna</translation>
+        <translation>Visa eller ändra objektegenskaperna</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="850"/>
@@ -3112,12 +3112,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="901"/>
         <source>Flip View</source>
-        <translation>Vändvy</translation>
+        <translation>Byt vy</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="902"/>
         <source>Switch between top view and bottom view</source>
-        <translation>Växla mellan ovan- och undersidesvy</translation>
+        <translation>Växla mellan vy uppifrån och vy underifrån</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="910"/>
@@ -3147,7 +3147,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="939"/>
         <source>Show or hide symbol pin numbers</source>
-        <translation>Visa eller dölj symbolens pinnummer</translation>
+        <translation>Visa eller dölj numren på symbolens stift</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="947"/>
@@ -3162,17 +3162,17 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="956"/>
         <source>Set/Unset Background Image</source>
-        <translation>Ställ in/avaktivera bakgrundsbild</translation>
+        <translation>Aktivera eller inaktivera bakgrundsbilden</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="957"/>
         <source>Use a datasheet drawing as the background for verification</source>
-        <translation>Använd en databladsritning som bakgrund för verifiering</translation>
+        <translation>Använd en ritning från databladet som bakgrund för kontroll</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="965"/>
         <source>Toggle 2D/3D Mode</source>
-        <translation>Växla mellan 2D/3D-läge</translation>
+        <translation>Växla mellan 2D- och 3D-läge</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="966"/>
@@ -3197,7 +3197,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="986"/>
         <source>Draw Line</source>
-        <translation>Dra linje</translation>
+        <translation>Rita linje</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="987"/>
@@ -3297,62 +3297,62 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1076"/>
         <source>Add THT Pad</source>
-        <translation>Lägg till THT-lödö</translation>
+        <translation>Lägg till genomgående lödyta</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1077"/>
         <source>Add plated through-hole copper pads</source>
-        <translation>Lägg till pläterade lödöar med genomgående hål</translation>
+        <translation>Lägg till metalliserade lödytor för genomgående hål</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1085"/>
         <source>Add SMT Pad</source>
-        <translation>Lägg till SMT-lödö</translation>
+        <translation>Lägg till lödyta för ytmontering</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1086"/>
         <source>Add surface mounted (single layer) copper pads</source>
-        <translation>Lägg till ytmonterade lödöar (ett lager)</translation>
+        <translation>Lägg till ytmonterade lödytor (ett lager)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1094"/>
         <source>Add Thermal Pad</source>
-        <translation>Lägg till termisk lödö</translation>
+        <translation>Lägg till termisk lödyta</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1095"/>
         <source>Add special SMT pads used as heat sink</source>
-        <translation>Lägg till särskilda SMT-lödöar för värmeavledning</translation>
+        <translation>Lägg till särskilda SMT-lödytor för värmeavledning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1103"/>
         <source>Add BGA Pad</source>
-        <translation>Lägg till BGA-lödö</translation>
+        <translation>Lägg till BGA-lödyta</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1104"/>
         <source>Add special SMT pads used for ball grid arrays</source>
-        <translation>Lägg till särskilda SMT-lödöar för kulrutnät</translation>
+        <translation>Lägg till särskilda SMT-lödytor för kulmatriser</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1112"/>
         <source>Add Edge Connector Pad</source>
-        <translation>Lägg till lödö för kantkontakt</translation>
+        <translation>Lägg till lödyta för kantkontakt</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1113"/>
         <source>Add special SMT pads used as edge connector</source>
-        <translation>Lägg till särskilda SMT-lödöar för kantkontakter</translation>
+        <translation>Lägg till särskilda SMT-lödytor för kantkontakter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1121"/>
         <source>Add Test Pad</source>
-        <translation>Lägg till testlödö</translation>
+        <translation>Lägg till testlödyta</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1122"/>
         <source>Add special SMT pads used as test points</source>
-        <translation>Lägg till särskilda SMT-lödöar som testpunkter</translation>
+        <translation>Lägg till särskilda SMT-lödytor som testpunkter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1130"/>
@@ -3392,7 +3392,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1158"/>
         <source>Add non-plated holes (NPTH drills)</source>
-        <translation>Lägg till opläterade hål (NPTH)</translation>
+        <translation>Lägg till ometalliserade hål (NPTH)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1166"/>
@@ -3412,7 +3412,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1177"/>
         <source>Draw buses to route several related nets with a single wire</source>
-        <translation>Rita bussar för att dra flera relaterade nät med en enda ledning</translation>
+        <translation>Rita bussar för att leda flera relaterade nät med en enda ledning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1185"/>
@@ -3442,7 +3442,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1204"/>
         <source>Draw copper traces to interconnect devices</source>
-        <translation>Rita kopparbanor för att ansluta enheter</translation>
+        <translation>Rita kopparspår för att koppla ihop enheter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1212"/>
@@ -3452,7 +3452,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1213"/>
         <source>Add plated through-hole vias</source>
-        <translation>Lägg till pläterade genomgående vior</translation>
+        <translation>Lägg till metalliserade genomgående vior</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1221"/>
@@ -3462,7 +3462,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1222"/>
         <source>Draw auto-filled copper areas to interconnect pads and vias</source>
-        <translation>Rita automatiskt fyllda kopparområden för att ansluta lödöar och vior</translation>
+        <translation>Rita automatiskt fyllda kopparområden för att ansluta lödytor och vior</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1230"/>
@@ -3472,7 +3472,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1231"/>
         <source>Automatically generate the outline polygon</source>
-        <translation>Generera konturpolygonen automatiskt</translation>
+        <translation>Skapa konturpolygonen automatiskt</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1239"/>
@@ -3487,12 +3487,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1248"/>
         <source>Renumber Pads</source>
-        <translation>Numrera om lödöar</translation>
+        <translation>Numrera om lödytor</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1249"/>
         <source>Helper tool to interactively change pad numbers</source>
-        <translation>Hjälpverktyg för att ändra lödöarnas nummer interaktivt</translation>
+        <translation>Hjälpverktyg för att ändra lödytornas nummer interaktivt</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1257"/>
@@ -3537,7 +3537,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1288"/>
         <source>Switch to the next higher layer (bottom-&gt;top)</source>
-        <translation>Byt till nästa högre lager (botten-&gt;överst)</translation>
+        <translation>Byt till nästa lager uppåt (undersida→ovansida)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1296"/>
@@ -3547,7 +3547,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1297"/>
         <source>Switch to the next lower layer (top-&gt;bottom)</source>
-        <translation>Byt till nästa lägre lager (överst-&gt;botten)</translation>
+        <translation>Byt till nästa lager nedåt (ovansida→undersida)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1305"/>
@@ -3557,7 +3557,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1306"/>
         <source>Increase the line/trace/stroke/pad width</source>
-        <translation>Öka bredden på linjen, ledningsbanan, strecket eller lödön</translation>
+        <translation>Öka bredden på linjen, spåret, strecket eller lödytan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1314"/>
@@ -3567,7 +3567,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1315"/>
         <source>Decrease the line/trace/stroke/pad width</source>
-        <translation>Minska bredden på linjen, ledningsbanan, strecket eller lödön</translation>
+        <translation>Minska bredden på linjen, spåret, strecket eller lödytan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1323"/>
@@ -3577,7 +3577,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1324"/>
         <source>Increase the via/pad/pin/text size</source>
-        <translation>Öka storleken på via/pad/pin/text</translation>
+        <translation>Öka storleken på via, lödyta, stift eller text</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1332"/>
@@ -3587,7 +3587,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1333"/>
         <source>Decrease the via/pad/pin/text size</source>
-        <translation>Minska storleken på via/pad/pin/text</translation>
+        <translation>Minska storleken på via, lödyta, stift eller text</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1341"/>
@@ -3597,7 +3597,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1342"/>
         <source>Increase the via/pad/hole drill diameter</source>
-        <translation>Öka borrdiametern för via/pad/hål</translation>
+        <translation>Öka borrdiametern för via, lödyta eller hål</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1350"/>
@@ -3607,7 +3607,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1351"/>
         <source>Decrease the via/pad/hole drill diameter</source>
-        <translation>Minska borrdiametern för via/pad/hål</translation>
+        <translation>Minska borrdiametern för via, lödyta eller hål</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1359"/>
@@ -3647,7 +3647,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1387"/>
         <source>Horizontal alignment: Left</source>
-        <translation>Horisontell inriktning: Vänster</translation>
+        <translation>Horisontell justering: vänster</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1395"/>
@@ -3658,7 +3658,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1396"/>
         <source>Horizontal alignment: Center</source>
-        <translation>Horisontell inriktning: Center</translation>
+        <translation>Horisontell justering: mitten</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1404"/>
@@ -3673,17 +3673,17 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1413"/>
         <source>Align Bottom</source>
-        <translation>Justera botten</translation>
+        <translation>Justera nederkant</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1414"/>
         <source>Vertical alignment: Bottom</source>
-        <translation>Vertikal inriktning: Botten</translation>
+        <translation>Vertikal justering: nederkant</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1423"/>
         <source>Vertical alignment: Center</source>
-        <translation>Vertikal inriktning: Center</translation>
+        <translation>Vertikal justering: mitten</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1431"/>
@@ -3693,12 +3693,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1432"/>
         <source>Vertical alignment: Top</source>
-        <translation>Vertikal inriktning: Topp</translation>
+        <translation>Vertikal justering: överkant</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1440"/>
         <source>Horizontal - Vertical</source>
-        <translation>Horisontell - Vertikal</translation>
+        <translation>Horisontell – vertikal</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1441"/>
@@ -3793,7 +3793,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1525"/>
         <source>Shape: Octagon</source>
-        <translation>Form: Octagon</translation>
+        <translation>Form: oktagon</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1533"/>
@@ -3813,12 +3813,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1545"/>
         <source>Inductor</source>
-        <translation>Induktor</translation>
+        <translation>Spole</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1546"/>
         <source>Add standard component: Inductor</source>
-        <translation>Lägg till standardkomponent: Induktor</translation>
+        <translation>Lägg till standardkomponent: spole</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1554"/>
@@ -3863,7 +3863,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1589"/>
         <source>Docks</source>
-        <translation>Dockor</translation>
+        <translation>Paneler</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1602"/>
@@ -3883,7 +3883,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1612"/>
         <source>Go to the DRC messages dock</source>
-        <translation>Gå till DRC:s meddelandedocka</translation>
+        <translation>Gå till panelen med DRC-meddelanden</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1620"/>
@@ -3893,7 +3893,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1621"/>
         <source>Go to the layers dock</source>
-        <translation>Gå till lagerdockan</translation>
+        <translation>Gå till lagerpanelen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1629"/>
@@ -3903,7 +3903,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1630"/>
         <source>Go to the dock for placing devices</source>
-        <translation>Gå till dockan för att placera enheter</translation>
+        <translation>Gå till panelen för placering av enheter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1638"/>
@@ -3938,7 +3938,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1661"/>
         <source>Close the currently opened tab</source>
-        <translation>Stäng den för närvarande öppnade fliken</translation>
+        <translation>Stäng den öppna fliken</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1669"/>
@@ -3978,7 +3978,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1697"/>
         <source>Close the currently opened project</source>
-        <translation>Stäng det för närvarande öppnade projektet</translation>
+        <translation>Stäng det aktuella projektet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1706"/>
@@ -3988,7 +3988,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1707"/>
         <source>Close all currently opened projects</source>
-        <translation>Stäng alla för närvarande öppnade projekt</translation>
+        <translation>Stäng alla öppna projekt</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1715"/>
@@ -3998,7 +3998,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1716"/>
         <source>Close the whole application</source>
-        <translation>Stäng hela applikationen</translation>
+        <translation>Stäng hela programmet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1723"/>
@@ -4013,7 +4013,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1728"/>
         <source>Show information about the application</source>
-        <translation>Visa information om applikationen</translation>
+        <translation>Visa information om programmet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1736"/>
@@ -4028,7 +4028,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1745"/>
         <source>LibrePCB Website</source>
-        <translation>LibrePCB webbplats</translation>
+        <translation>LibrePCB:s webbplats</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1746"/>
@@ -4128,17 +4128,17 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1832"/>
         <source>Remove the selected vertex from the polygon</source>
-        <translation>Ta bort det valda hörnet från polygonen</translation>
+        <translation>Ta bort den markerade hörnpunkten från polygonen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1840"/>
         <source>Select Whole Trace</source>
-        <translation>Markera hela ledningsbanan</translation>
+        <translation>Markera hela spåret</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1841"/>
         <source>Select the whole trace</source>
-        <translation>Markera hela ledningsbanan</translation>
+        <translation>Markera hela spåret</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1849"/>
@@ -4148,7 +4148,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1850"/>
         <source>Measure the total length of all selected trace segments</source>
-        <translation>Mät den totala längden på alla markerade ledningsbanesegment</translation>
+        <translation>Mät den totala längden på alla markerade spårsegment</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1858"/>
@@ -4188,12 +4188,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1894"/>
         <source>Copy MPN to Clipboard</source>
-        <translation>Kopiera MPN till urklipp</translation>
+        <translation>Kopiera tillverkarens artikelnummer</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1895"/>
         <source>Copy this MPN into the clipboard</source>
-        <translation>Kopiera detta MPN till urklippet</translation>
+        <translation>Kopiera tillverkarens artikelnummer till urklipp</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1903"/>
@@ -4203,7 +4203,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1904"/>
         <source>Add more of the components gates to the schematic</source>
-        <translation>Lägg till fler av komponenternas logikportar i schemat</translation>
+        <translation>Lägg till fler logikportar för komponenten i schemat</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1912"/>
@@ -4213,7 +4213,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1913"/>
         <source>Open product details about this part in the web browser</source>
-        <translation>Öppna produktinformation om denna del i webbläsaren</translation>
+        <translation>Visa produktinformation om komponenten i webbläsaren</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1921"/>
@@ -4223,7 +4223,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1922"/>
         <source>Open pricing details about this part in the web browser</source>
-        <translation>Öppna prisinformation om denna del i webbläsaren</translation>
+        <translation>Visa prisinformation om komponenten i webbläsaren</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1931"/>
@@ -4233,7 +4233,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1932"/>
         <source>Various helper tools to generate or modify objects</source>
-        <translation>Olika hjälpverktyg för att generera eller modifiera objekt</translation>
+        <translation>Olika hjälpverktyg för att skapa eller ändra objekt</translation>
     </message>
 </context>
 <context>
@@ -4241,7 +4241,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/utils/editortoolbox.cpp" line="443"/>
         <source>Search datasheet for &apos;%1&apos;</source>
-        <translation>Sök datablad för &apos;%1&apos;</translation>
+        <translation>Sök efter datablad för &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/utils/editortoolbox.cpp" line="529"/>
@@ -4290,7 +4290,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/project/erc/electricalrulecheckmessages.cpp" line="265"/>
         <source>The component signal requires the attached net to be named &apos;%1&apos;, but it is named &apos;%2&apos;. Either rename the net manually or remove this connection.</source>
-        <translation>Komponentsignalen kräver att det anslutna nätet heter &apos;%1&apos;, men det heter &apos;%2&apos;. Byt namn på nätet manuellt eller ta bort den här anslutningen.</translation>
+        <translation>Komponentsignalen kräver att det anslutna nätet heter &apos;%1&apos;, men det heter &apos;%2&apos;. Byt namn på nätet manuellt eller ta bort anslutningen.</translation>
     </message>
 </context>
 <context>
@@ -4337,7 +4337,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/project/erc/electricalrulecheckmessages.cpp" line="368"/>
         <source>Unconnected junction in net: &apos;%1&apos;</source>
-        <translation>Oansluten korsning i nätet: &apos;%1&apos;</translation>
+        <translation>Oansluten förgreningspunkt i nätet: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/erc/electricalrulecheckmessages.cpp" line="390"/>
@@ -4368,7 +4368,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/project/erc/electricalrulecheckmessages.cpp" line="198"/>
         <source>A wire without a net label is connected to the bus, which makes it impossible for this net to leave the bus somewhere else. Add a net label to the wire to explicitly specify the net.</source>
-        <translation>En ledning utan nätetikett är ansluten till bussen, vilket gör det omöjligt för detta nät att lämna bussen någon annanstans. Lägg till en nätetikett på ledningen för att ange nätet uttryckligen.</translation>
+        <translation>En ledning utan nätetikett är ansluten till bussen. Då kan nätet inte dras ut från bussen någon annanstans. Lägg till en nätetikett på ledningen för att ange nätet.</translation>
     </message>
 </context>
 <context>
@@ -4381,7 +4381,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/project/erc/electricalrulecheckmessages.cpp" line="321"/>
         <source>The optional gate &apos;%1&apos; of &apos;%2&apos; is not added to the schematic.</source>
-        <translation>Den valfria logikporten &apos;%1&apos; för &apos;%2&apos; är inte tillagd i schemat.</translation>
+        <translation>Den valfria logikporten &apos;%1&apos; för &apos;%2&apos; har inte lagts till i schemat.</translation>
     </message>
 </context>
 <context>
@@ -4394,7 +4394,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/project/erc/electricalrulecheckmessages.cpp" line="295"/>
         <source>The gate &apos;%1&apos; of &apos;%2&apos; is marked as required, but it is not added to the schematic.</source>
-        <translation>Logikporten &apos;%1&apos; för &apos;%2&apos; är markerad som obligatorisk men är inte tillagd i schemat.</translation>
+        <translation>Logikporten &apos;%1&apos; för &apos;%2&apos; är obligatorisk men har inte lagts till i schemat.</translation>
     </message>
 </context>
 <context>
@@ -4516,12 +4516,12 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/job/gerberx3outputjob.cpp" line="40"/>
         <source>Pick&amp;Place / Glue Mask</source>
-        <translation>Pick&amp;Place / Limmask</translation>
+        <translation>Komponentplacering / limmask</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/job/gerberx3outputjob.h" line="98"/>
         <source>Pick&amp;Place / Glue Mask (Gerber X3)</source>
-        <translation>Pick&amp;Place / Glue Mask (Gerber X3)</translation>
+        <translation>Komponentplacering / limmask (Gerber X3)</translation>
     </message>
 </context>
 <context>
@@ -4529,17 +4529,17 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/job/graphicsoutputjob.cpp" line="195"/>
         <source>Schematic PDF</source>
-        <translation>Schema-PDF</translation>
+        <translation>PDF med schema</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/job/graphicsoutputjob.cpp" line="205"/>
         <source>Board Assembly PDF</source>
-        <translation>PDF med kortmontering</translation>
+        <translation>PDF för kortmontering</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/job/graphicsoutputjob.cpp" line="216"/>
         <source>Board Rendering PDF</source>
-        <translation>PDF med kortrendering</translation>
+        <translation>PDF med kortbild</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/job/graphicsoutputjob.h" line="122"/>
@@ -4569,7 +4569,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/job/graphicsoutputjob.h" line="162"/>
         <source>Board</source>
-        <translation>PCB</translation>
+        <translation>Kretskort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/job/graphicsoutputjob.h" line="281"/>
@@ -4610,7 +4610,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message numerus="yes">
         <location filename="libs/librepcb/editor/utils/imagehelpers.cpp" line="197"/>
         <source>Basename of the new file (max. %n characters):</source>
-        <translation><numerusform>Basnamn för den nya filen (högst %n tecken):</numerusform><numerusform>Basnamn för den nya filen (högst %n tecken):</numerusform></translation>
+        <translation><numerusform>Filnamn utan filtillägg för den nya filen (högst %n tecken):</numerusform><numerusform>Filnamn utan filtillägg för den nya filen (högst %n tecken):</numerusform></translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/utils/imagehelpers.cpp" line="200"/>
@@ -4628,7 +4628,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/job/interactivehtmlbomoutputjob.h" line="111"/>
         <source>Interactive Bill Of Materials</source>
-        <translation>Interaktiv materiallista</translation>
+        <translation>Interaktiv materialförteckning</translation>
     </message>
 </context>
 <context>
@@ -4644,22 +4644,22 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/kicadimport/kicadtypes.cpp" line="1018"/>
         <source>Unsupported pad clearance: &apos;%1&apos;</source>
-        <translation>Avstånd för lödö som inte stöds: &apos;%1&apos;</translation>
+        <translation>Frigång för lödyta stöds inte: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/kicadimport/kicadtypes.cpp" line="1025"/>
         <source>Unsupported pad option: &apos;%1&apos;</source>
-        <translation>Alternativ för lödö som inte stöds: &apos;%1&apos;</translation>
+        <translation>Tillval för lödyta stöds inte: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/kicadimport/kicadtypes.cpp" line="1043"/>
         <source>Unsupported pad primitive: &apos;%1&apos;</source>
-        <translation>Lödöprimitiv som inte stöds: &apos;%1&apos;</translation>
+        <translation>Lödytans grundform stöds inte: &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/kicadimport/kicadtypes.cpp" line="1051"/>
         <source>Unsupported pad child: &apos;%1&apos;</source>
-        <translation>Underordnat lödöobjekt som inte stöds: &apos;%1&apos;</translation>
+        <translation>Underordnat lödyteobjekt stöds inte: &apos;%1&apos;</translation>
     </message>
 </context>
 <context>
@@ -4675,7 +4675,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/kicadimport/kicadtypes.cpp" line="708"/>
         <source>Unsupported symbol gate child: &apos;%1&apos;</source>
-        <translation>Underordnat symbolportsobjekt som inte stöds: &apos;%1&apos;</translation>
+        <translation>Underordnat logikportsobjekt stöds inte: &apos;%1&apos;</translation>
     </message>
 </context>
 <context>
@@ -4742,7 +4742,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/types/layer.cpp" line="167"/>
         <source>Plated Board Cutouts</source>
-        <translation>Pläterade utskärningar i kortet</translation>
+        <translation>Metalliserade urtag i kortet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/types/layer.cpp" line="174"/>
@@ -4953,7 +4953,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/editor/utils/menubuilder.cpp" line="118"/>
         <source>Change &amp;Footprint</source>
-        <translation>Ändra &amp;komponentavtryck</translation>
+        <translation>Ändra &amp;kapslingsavtryck</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/utils/menubuilder.cpp" line="123"/>
@@ -4989,7 +4989,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="56"/>
         <source>The assembly type &apos;Auto-detect&apos; is not recommended as the detection might not be correct in every case. It&apos;s safer to specify the assembly type manually.</source>
-        <translation>Monteringstypen &apos;Auto-detect&apos; rekommenderas inte eftersom detekteringen kanske inte är korrekt i alla fall. Det är säkrare att specificera monteringstypen manuellt.</translation>
+        <translation>Monteringstypen &apos;Automatisk identifiering&apos; rekommenderas inte eftersom identifieringen kan bli fel. Det är säkrare att ange monteringstypen manuellt.</translation>
     </message>
 </context>
 <context>
@@ -5004,7 +5004,7 @@ Denna utskärning finns på &quot;%1&quot;-lagret men har inte koppar på både 
         <source>There are no orderable parts added to the device. It's recommended (but not mandatory) to add the concrete manufacturer part numbers this device is valid for. These MPNs are used by the BOM export to make BOMs of projects much more complete and accurate.
 
 If this device doesn&apos;t represent an orderable part, just ignore this message.</source>
-        <translation>Inga beställningsbara delar har lagts till för enheten. Vi rekommenderar att du lägger till de specifika artikelnummer hos tillverkaren (MPN) som enheten gäller för. Dessa används vid export av stycklistor för att göra projektens stycklistor mer fullständiga och korrekta.
+        <translation>Det finns inga beställningsbara delar kopplade till enheten. Lägg gärna till de specifika artikelnummer från tillverkarna (MPN) som gäller för enheten. De används vid export av materialförteckningen och gör projektets lista mer fullständig och korrekt.
 
 Om enheten inte motsvarar en beställningsbar del kan du ignorera meddelandet.</translation>
     </message>
@@ -5049,7 +5049,7 @@ För generiska kapslingar (t.ex. SOT23) bör lödöarna ändå bara numreras, ut
     <message>
         <location filename="libs/librepcb/core/library/cmp/componentcheckmessages.cpp" line="42"/>
         <source>All component signals must have unique names, otherwise they cannot be distinguished later in the device editor. If your part has several pins which are electrically exactly equal (e.g. multiple GND pins), you should add only one of these pins as a component signal. The assignment to multiple pins should be done in the device editor instead.</source>
-        <translation>Alla komponentsignaler måste ha unika namn, annars kan de inte särskiljas senare i enhetsredigeraren. Om din del har flera stift som är elektriskt exakt lika (t.ex. flera GND-stift), bör du bara lägga till en av dessa stift som en komponentsignal. Tilldelningen till flera stift bör göras i enhetsredigeraren i stället.</translation>
+        <translation>Alla komponentsignaler måste ha unika namn för att kunna skiljas åt i enhetsredigeraren. Om komponenten har flera stift som är elektriskt identiska (t.ex. flera GND-stift) bör du bara lägga till ett av dem som komponentsignal. Tilldela de övriga stiften i stället i enhetsredigeraren.</translation>
     </message>
 </context>
 <context>
@@ -5057,12 +5057,12 @@ För generiska kapslingar (t.ex. SOT23) bör lödöarna ändå bara numreras, ut
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="102"/>
         <source>Small copper clearance on fiducial in &apos;%1&apos;</source>
-        <translation>Litet kopparavstånd vid referenspunkten i &apos;%1&apos;</translation>
+        <translation>För litet kopparavstånd vid referenslödön i &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="104"/>
         <source>The copper clearance of the fiducial pad is less than its stop mask expansion, which is unusual. Typically the copper clearance should be equal to or greater than the stop mask expansion to avoid copper located within the stop mask opening.</source>
-        <translation>Kopparavståndet vid referenslödön är mindre än lödmaskens utvidgning, vilket är ovanligt. Avståndet bör normalt vara minst lika stort som utvidgningen för att undvika koppar i lödmaskens öppning.</translation>
+        <translation>Kopparavståndet vid referenslödön är mindre än lödmaskens utvidgning. Det är ovanligt. Vanligtvis bör kopparavståndet vara minst lika stort som utvidgningen, så att det inte hamnar koppar i lödmasköppningen.</translation>
     </message>
 </context>
 <context>
@@ -5070,12 +5070,12 @@ För generiska kapslingar (t.ex. SOT23) bör lödöarna ändå bara numreras, ut
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="127"/>
         <source>Stop mask not set on fiducial in &apos;%1&apos;</source>
-        <translation>Lödmasken är inte inställd vid referenspunkten i &apos;%1&apos;</translation>
+        <translation>Lödmask saknas vid referenslödön i &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="129"/>
         <source>The stop mask expansion of the fiducial pad is set to automatic, which is unusual. Typically the stop mask expansion of fiducials need to be manually set to a much larger value.</source>
-        <translation>Stoppmaskens utvidgning för referenspaden är inställd på automatisk, vilket är ovanligt. För referensmärken behöver den vanligtvis ställas in manuellt på ett mycket högre värde.</translation>
+        <translation>Lödmaskens utvidgning vid referenslödön är inställd på automatisk beräkning, vilket är ovanligt. Vanligtvis bör utvidgningen vid referenspunkter anges manuellt till ett betydligt större värde.</translation>
     </message>
 </context>
 <context>
@@ -5083,16 +5083,16 @@ För generiska kapslingar (t.ex. SOT23) bör lödöarna ändå bara numreras, ut
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="423"/>
         <source>Origin of &apos;%1&apos; not in center</source>
-        <translation>Ursprunget för &apos;%1&apos; inte i mitten</translation>
+        <translation>Origo för &apos;%1&apos; ligger inte i mitten</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="425"/>
         <source>Generally the origin (0, 0) should be at the coordinate used for pick&amp;place which is typically in the center of the package body. It should even be (more or less) &lt;b&gt;exactly&lt;/b&gt; in the center, not aligned to a grid (off-grid pads are fine).
 
 It looks like this rule is not followed in this footprint. However, for irregular package shapes or other special cases this warning may not be justified. In such cases, just approve it.</source>
-        <translation>Generellt bör ursprunget (0, 0) vara vid den koordinat som används för pick&amp;place som vanligtvis är i mitten av paketets kropp. Det bör till och med vara (mer eller mindre) &lt;b&gt;exakt&lt;/b&gt; i mitten, inte inriktat mot ett rutnät (off-grid pads är bra).
+        <translation>Origo (0, 0) bör normalt ligga på den koordinat som används för komponentplacering, vanligtvis mitt i kapslingskroppen. Det bör ligga (mer eller mindre) &lt;b&gt;exakt&lt;/b&gt; i mitten, inte snäppas till rutnätet (lödöar utanför rutnätet går bra).
 
-Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna förpackningsformer eller andra speciella fall kan denna varning dock inte vara motiverad. I sådana fall är det bara att godkänna det.</translation>
+Den här regeln verkar inte följas i kapslingsavtrycket. För oregelbundna kapslingsformer och andra specialfall kan varningen dock sakna grund. Godkänn den i så fall.</translation>
     </message>
 </context>
 <context>
@@ -5101,12 +5101,12 @@ Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna 
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="151"/>
         <source>No stop mask on %1 hole in &apos;%2&apos;</source>
         <comment>First placeholder is the hole diameter.</comment>
-        <translation>Ingen stoppmask på %1-hålet i &apos;%2&apos;</translation>
+        <translation>Lödmask saknas vid %1-hålet i &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="155"/>
         <source>Non-plated holes should have a stop mask opening to avoid solder resist flowing into the hole. An automatic stop mask opening can be enabled in the hole properties.</source>
-        <translation>Opläterade hål bör ha en lödmasköppning för att undvika att lödmask rinner in i hålet. En automatisk öppning kan aktiveras i hålegenskaperna.</translation>
+        <translation>Ometalliserade hål bör ha en öppning i lödmasken så att lödmask inte rinner in i hålet. Du kan aktivera en automatisk öppning i hålets egenskaper.</translation>
     </message>
 </context>
 <context>
@@ -5142,7 +5142,7 @@ Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna 
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="74"/>
         <source>The referenced file of an image does either not exist in the symbol or is not a valid image file. Try removing and re-adding the image from the symbol.</source>
-        <translation>Den refererade filen för en bild finns antingen inte i symbolen eller är inte en giltig bildfil. Försök att ta bort och lägga till bilden igen från symbolen.</translation>
+        <translation>Bildens refererade fil finns antingen inte i symbolen eller är inte en giltig bildfil. Försök att ta bort bilden från symbolen och lägga till den igen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="78"/>
@@ -5155,12 +5155,12 @@ Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna 
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="201"/>
         <source>Invalid pad connection in &apos;%1&apos;</source>
-        <translation>Ogiltig anslutning för lödö i &apos;%1&apos;</translation>
+        <translation>Ogiltig lödöanslutning i &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="203"/>
         <source>A footprint pad is connected to a package pad which doesn&apos;t exist. Check all pads for proper connections.</source>
-        <translation>En lödö i komponentavtrycket är ansluten till en lödö i kapslingen som inte finns. Kontrollera alla anslutningar mellan lödöarna.</translation>
+        <translation>En lödö i kapslingsavtrycket är ansluten till en lödö i kapslingen som inte finns. Kontrollera anslutningarna för alla lödöar.</translation>
     </message>
 </context>
 <context>
@@ -5191,7 +5191,7 @@ Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna 
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="264"/>
         <source>It is recommended that stroke texts on layer &apos;%1&apos; have a stroke width of at least %2.</source>
-        <translation>Det rekommenderas att strecktexter på lager &apos;%1&apos; har en streckbredd på minst %2.</translation>
+        <translation>Vi rekommenderar en streckbredd på minst %2 för strecktexter på lagret &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="281"/>
@@ -5201,7 +5201,7 @@ Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna 
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="286"/>
         <source>Otherwise it could lead to manufacturing problems in some cases (depending on board settings and/or the capabilities of the PCB manufacturer).</source>
-        <translation>Annars kan det leda till tillverkningsproblem i vissa fall (beroende på PCB-inställningar och/eller PCB-tillverkarens möjligheter).</translation>
+        <translation>Annars kan det i vissa fall uppstå tillverkningsproblem, beroende på kortinställningarna och/eller kretskortstillverkarens kapacitet.</translation>
     </message>
 </context>
 <context>
@@ -5209,7 +5209,7 @@ Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna 
     <message>
         <location filename="libs/librepcb/core/library/librarybaseelementcheckmessages.cpp" line="36"/>
         <source>Author not set</source>
-        <translation>Författare inte angiven</translation>
+        <translation>Författare saknas</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/librarybaseelementcheckmessages.cpp" line="37"/>
@@ -5227,7 +5227,7 @@ Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna 
     <message>
         <location filename="libs/librepcb/core/library/libraryelementcheckmessages.cpp" line="37"/>
         <source>It&apos;s very important to assign every library element to at least one category. Otherwise it will be very hard to find the element in the workspace library, so it&apos;s highly recommended to fix this.</source>
-        <translation>Det är mycket viktigt att tilldela varje bibliotekselement till minst en kategori. Annars blir det väldigt svårt att hitta elementet i arbetsytans bibliotek, så det rekommenderas starkt att fixa detta.</translation>
+        <translation>Det är mycket viktigt att tilldela varje bibliotekselement minst en kategori. Annars blir det svårt att hitta elementet i arbetsytans bibliotek. Se därför till att åtgärda detta.</translation>
     </message>
 </context>
 <context>
@@ -5244,11 +5244,11 @@ Det verkar som om denna regel inte följs i detta fotavtryck. För oregelbundna 
 Generic parts (e.g. a diode): %1
 Specific parts (e.g. a microcontroller): %2
 Passive parts: Using an attribute, e.g. %3</source>
-        <translation>De flesta komponenter bör ha ett standardvärde. Standardvärdet blir komponentens värde när den läggs till i ett schema. Den kan också innehålla platshållare som ersätts senare i schemat. Vanligt använda standardvärden är:
+        <translation>De flesta komponenter bör ha ett standardvärde. Det blir komponentens värde när den läggs till i ett schema. Värdet kan också innehålla platshållare som ersätts senare i schemat. Vanliga standardvärden är:
 
-Generiska delar (t.ex. en diod): %1
-Specifika delar (t.ex. en mikrokontroller): %2
-Passiva delar: Genom att använda ett attribut, t.ex. %3</translation>
+Generiska komponenter (t.ex. en diod): %1
+Specifika komponenter (t.ex. en mikrokontroller): %2
+Passiva komponenter: ett attribut, t.ex. %3</translation>
     </message>
 </context>
 <context>
@@ -5256,12 +5256,12 @@ Passiva delar: Genom att använda ett attribut, t.ex. %3</translation>
     <message>
         <location filename="libs/librepcb/core/library/cmp/componentcheckmessages.cpp" line="78"/>
         <source>No component prefix set</source>
-        <translation>Inget komponentprefix satt</translation>
+        <translation>Inget komponentprefix har angetts</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/cmp/componentcheckmessages.cpp" line="79"/>
         <source>Most components should have a prefix defined. The prefix is used to generate the component&apos;s name when adding it to a schematic. For example the prefix &apos;R&apos; (resistor) leads to component names &apos;R1&apos;, &apos;R2&apos;, &apos;R3&apos; etc.</source>
-        <translation>De flesta komponenter bör ha ett prefix definierat. Prefixet används för att generera komponentens namn när den läggs till i ett schema. Till exempel leder prefixet &apos;R&apos; (motstånd) till komponentnamnen &apos;R1&apos;, &apos;R2&apos;, &apos;R3&apos; etc.</translation>
+        <translation>De flesta komponenter bör ha ett prefix. Det används när komponentens namn skapas i schemat. Prefixet &apos;R&apos; (motstånd) ger till exempel komponentnamnen &apos;R1&apos;, &apos;R2&apos;, &apos;R3&apos; osv.</translation>
     </message>
 </context>
 <context>
@@ -5287,7 +5287,7 @@ Passiva delar: Genom att använda ett attribut, t.ex. %3</translation>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="323"/>
         <source>No footprint defined</source>
-        <translation>Inget komponentavtryck definierat</translation>
+        <translation>Kapslingsavtryck saknas</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="324"/>
@@ -5318,7 +5318,7 @@ Passiva delar: Genom att använda ett attribut, t.ex. %3</translation>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="359"/>
         <source>Most footprints should have a text element for the component&apos;s name, otherwise you won&apos;t see that name on the PCB (e.g. on silkscreen). There are only a few exceptions which don&apos;t need a name (e.g. if the footprint is only a drawing), for those you can ignore this message.</source>
-        <translation>De flesta footprints bör ha ett textelement för komponentens namn, annars ser du inte det namnet på PCB (t.ex. på silkscreen). Det finns bara ett fåtal undantag som inte behöver ett namn (t.ex. om fotavtrycket bara är en ritning), för dem kan du ignorera detta meddelande.</translation>
+        <translation>De flesta kapslingsavtryck bör ha ett textelement med komponentens namn. Annars visas inte namnet på kretskortet, till exempel i screentrycket. Bara ett fåtal kapslingsavtryck behöver inget namn (t.ex. om avtrycket bara är en ritning); i sådana fall kan du ignorera meddelandet.</translation>
     </message>
 </context>
 <context>
@@ -5331,7 +5331,7 @@ Passiva delar: Genom att använda ett attribut, t.ex. %3</translation>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="381"/>
         <source>Most footprints should have a text element for the component&apos;s value, otherwise you won&apos;t see that value on the PCB (e.g. on silkscreen). There are only a few exceptions which don&apos;t need a value (e.g. if the footprint is only a drawing), for those you can ignore this message.</source>
-        <translation>De flesta footprints bör ha ett textelement för komponentens värde, annars ser du inte det värdet på PCB (t.ex. på silkscreen). Det finns bara ett fåtal undantag som inte behöver något värde (t.ex. om fotavtrycket bara är en ritning), för dem kan du ignorera detta meddelande.</translation>
+        <translation>De flesta kapslingsavtryck bör ha ett textelement med komponentens värde. Annars visas inte värdet på kretskortet, till exempel i screentrycket. Bara ett fåtal kapslingsavtryck behöver inget värde (t.ex. om avtrycket bara är en ritning); i sådana fall kan du ignorera meddelandet.</translation>
     </message>
 </context>
 <context>
@@ -5357,7 +5357,7 @@ Passiva delar: Genom att använda ett attribut, t.ex. %3</translation>
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="90"/>
         <source>Most symbols should have a text element for the component&apos;s name, otherwise you won&apos;t see that name in the schematics. There are only a few exceptions (e.g. a schematic frame) which don&apos;t need a name, for those you can ignore this message.</source>
-        <translation>De flesta symboler bör ha ett textelement för komponentens namn, annars ser du inte det namnet i schemat. Det finns bara ett fåtal undantag (t.ex. en schematisk ram) som inte behöver ett namn, för dem kan du ignorera detta meddelande.</translation>
+        <translation>De flesta symboler bör ha ett textelement med komponentens namn. Annars visas inte namnet i schemat. Bara ett fåtal symboler (t.ex. en schemaram) behöver inget namn; i sådana fall kan du ignorera meddelandet.</translation>
     </message>
 </context>
 <context>
@@ -5370,7 +5370,7 @@ Passiva delar: Genom att använda ett attribut, t.ex. %3</translation>
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="104"/>
         <source>Most symbols should have a text element for the component&apos;s value, otherwise you won&apos;t see that value in the schematics. There are only a few exceptions (e.g. a schematic frame) which don&apos;t need a value, for those you can ignore this message.</source>
-        <translation>De flesta symboler bör ha ett textelement för komponentens värde, annars ser du inte det värdet i schemat. Det finns bara ett fåtal undantag (t.ex. en schematisk ram) som inte behöver något värde, för dem kan du ignorera detta meddelande.</translation>
+        <translation>De flesta symboler bör ha ett textelement med komponentens värde. Annars visas inte värdet i schemat. Bara ett fåtal symboler (t.ex. en schemaram) behöver inget värde; i sådana fall kan du ignorera meddelandet.</translation>
     </message>
 </context>
 <context>
@@ -5396,7 +5396,7 @@ Passiva delar: Genom att använda ett attribut, t.ex. %3</translation>
     <message>
         <location filename="libs/librepcb/core/library/cmp/componentcheckmessages.cpp" line="108"/>
         <source>Every symbol variant requires at least one symbol item, otherwise it can&apos;t be added to schematics.</source>
-        <translation>Varje symbolvariant kräver minst ett symbolobjekt, annars kan det inte läggas till i schemat.</translation>
+        <translation>Varje symbolvariant måste innehålla minst ett symbolobjekt. Annars kan symbolvarianten inte läggas till i scheman.</translation>
     </message>
 </context>
 <context>
@@ -5426,11 +5426,11 @@ Passiva delar: Genom att använda ett attribut, t.ex. %3</translation>
 To fix this issue, connect the package pads to their corresponding component signals in the table widget.
 
 If all pads have only a mechanical purpose and thus don&apos;t need to be connected to component signals, this message can be ignored.</source>
-        <translation>Det valda paketet innehåller pads, men ingen av dem är ansluten till komponentsignaler. Så dessa pads har ingen elektrisk funktion och när enheten läggs till ett PCB kan inga spår kopplas till dem.
+        <translation>Det valda paketet innehåller lödöar, men ingen av dem är ansluten till någon komponentsignal. Lödöarna saknar då elektrisk funktion, och det går inte att ansluta spår till dem när komponenten placeras på kretskortet.
 
-För att åtgärda det här problemet ansluter du förpackningsplattorna till deras motsvarande komponentsignaler i tabellwidgeten.
+Åtgärda problemet genom att ansluta kapslingens lödöar till motsvarande komponentsignaler i tabellvyn.
 
-Om alla pads endast har ett mekaniskt syfte och därför inte behöver anslutas till komponentsignaler, kan detta meddelande ignoreras.</translation>
+Om alla lödöar bara har en mekanisk funktion och därför inte behöver anslutas till komponentsignaler kan du ignorera meddelandet.</translation>
     </message>
 </context>
 <context>
@@ -5445,9 +5445,9 @@ Om alla pads endast har ett mekaniskt syfte och därför inte behöver anslutas 
         <source>The chosen symbols contain pins, but none of them are connected to component signals. So when adding this component to a schematic, no wires can be attached to them.
 
 To fix this issue, connect the symbol pins to their corresponding component signals in the symbol variant editor dialog.</source>
-        <translation>De valda symbolerna innehåller stift, men ingen av dem är kopplad till komponentsignaler. Så när du lägger till den här komponenten till ett schema kan inga ledningar fästas på dem.
+        <translation>De valda symbolerna innehåller stift, men inget av dem är anslutet till en komponentsignal. Därför går det inte att ansluta ledningar till stiften när komponenten läggs till i ett schema.
 
-För att åtgärda det här problemet, anslut symbolstiften till deras motsvarande komponentsignaler i dialogrutan för redigering av symbolvarianter.</translation>
+Åtgärda problemet genom att ansluta symbolstiften till motsvarande komponentsignaler i dialogrutan för redigering av symbolvarianter.</translation>
     </message>
 </context>
 <context>
@@ -5462,9 +5462,9 @@ För att åtgärda det här problemet, anslut symbolstiften till deras motsvaran
         <source>The signal name seems to start with an inversion sign, but LibrePCB uses a different sign to indicate inversion.
 
 It&apos;s recommended to prefix inverted signal names with &apos;%1&apos;, regardless of the inversion sign used in the parts datasheet.</source>
-        <translation>Signalnamnet verkar börja med ett inversionstecken, men LibrePCB använder ett annat tecken för att indikera inversion.
+        <translation>Signalnamnet verkar börja med ett inverteringstecken, men LibrePCB använder ett annat tecken för att ange invertering.
 
-Det rekommenderas att prefixet inverterade signalnamn med &apos;%1&apos;, oavsett inverteringstecknet som används i reservdelsdatabladet.</translation>
+Prefixera inverterade signalnamn med &apos;%1&apos;, oavsett vilket inverteringstecken komponentens datablad använder.</translation>
     </message>
 </context>
 <context>
@@ -5479,9 +5479,9 @@ Det rekommenderas att prefixet inverterade signalnamn med &apos;%1&apos;, oavset
         <source>The pin name seems to start with an inversion sign, but LibrePCB uses a different sign to indicate inversion.
 
 It&apos;s recommended to prefix inverted pin names with &apos;%1&apos;, regardless of the inversion sign used in the parts datasheet.</source>
-        <translation>Pinnamnet verkar börja med ett inversionstecken, men LibrePCB använder ett annat tecken för att indikera inversion.
+        <translation>Stiftnamnet verkar börja med ett inverteringstecken, men LibrePCB använder ett annat tecken för att ange invertering.
 
-Det rekommenderas att prefixet inverterade stiftnamn med &quot;%1&quot;, oavsett inversionstecken som används i reservdelsdatabladet.</translation>
+Prefixera inverterade stiftnamn med &apos;%1&apos;, oavsett vilket inverteringstecken komponentens datablad använder.</translation>
     </message>
 </context>
 <context>
@@ -5494,7 +5494,7 @@ Det rekommenderas att prefixet inverterade stiftnamn med &quot;%1&quot;, oavsett
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="451"/>
         <source>The copper area of two pads overlap. This can lead to serious issues with the design rule check and probably leads to a short circuit in the board so this really needs to be fixed.</source>
-        <translation>Kopparområdena på två lödöar överlappar varandra. Det kan orsaka allvarliga problem vid konstruktionsregelkontrollen och sannolikt en kortslutning på kortet. Detta behöver åtgärdas.</translation>
+        <translation>Kopparområdena för två lödöar överlappar. Det kan orsaka allvarliga problem vid designregelkontrollen och sannolikt kortsluta kretskortet. Detta måste åtgärdas.</translation>
     </message>
 </context>
 <context>
@@ -5502,7 +5502,7 @@ Det rekommenderas att prefixet inverterade stiftnamn med &quot;%1&quot;, oavsett
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="158"/>
         <source>There are multiple pins at the same position. This is not allowed because you cannot connect wires to these pins in the schematic editor.</source>
-        <translation>Det finns flera stift i samma position. Detta är inte tillåtet eftersom du inte kan ansluta ledningar till dessa stift i den schematiska editorn.</translation>
+        <translation>Flera stift ligger på samma position. Det är inte tillåtet, eftersom ledningar då inte kan anslutas till stiften i schemaredigeraren.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="183"/>
@@ -5520,7 +5520,7 @@ Det rekommenderas att prefixet inverterade stiftnamn med &quot;%1&quot;, oavsett
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="472"/>
         <source>Pads should have at least %1 annular ring (copper around each pad hole). Note that this value is just a general recommendation, the exact value depends on the capabilities of the PCB manufacturer.</source>
-        <translation>Lödöar bör ha en kopparring på minst %1 runt varje hål. Värdet är en allmän rekommendation. Det exakta värdet beror på korttillverkarens kapacitet.</translation>
+        <translation>Lödöar bör ha en kopparring på minst %1 runt varje hål. Det här är en allmän rekommendation; det exakta värdet beror på kretskortstillverkarens kapacitet.</translation>
     </message>
 </context>
 <context>
@@ -5546,7 +5546,7 @@ Det rekommenderas att prefixet inverterade stiftnamn med &quot;%1&quot;, oavsett
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="529"/>
         <source>All THT pad holes must be fully surrounded by copper, otherwise they could lead to serious issues during the design rule check or manufacturing process.</source>
-        <translation>Alla hål i THT-lödöar måste vara helt omgivna av koppar, annars kan allvarliga problem uppstå vid konstruktionsregelkontrollen eller tillverkningen.</translation>
+        <translation>Hålen i alla genomgående lödöar måste vara helt omgivna av koppar. Annars kan det uppstå allvarliga problem vid designregelkontrollen eller tillverkningen.</translation>
     </message>
 </context>
 <context>
@@ -5554,16 +5554,16 @@ Det rekommenderas att prefixet inverterade stiftnamn med &quot;%1&quot;, oavsett
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="551"/>
         <source>Invalid origin of pad &apos;%1&apos; in &apos;%2&apos;</source>
-        <translation>Ogiltig utgångspunkt för lödön &apos;%1&apos; i &apos;%2&apos;</translation>
+        <translation>Ogiltigt origo för lödön &apos;%1&apos; i &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="553"/>
         <source>The origin of each pad must be located within its copper area, otherwise traces won't be connected properly.
 
 For THT pads, the origin must be located within a drill hole since on some layers the pad might only have a small annular ring instead of the full pad shape.</source>
-        <translation>Utgångspunkten för varje lödö måste ligga inom dess kopparområde, annars ansluts ledningsbanorna inte korrekt.
+        <translation>Origo för varje lödö måste ligga inom dess kopparområde, annars ansluts spåren inte korrekt.
 
-För THT-lödöar måste utgångspunkten ligga i ett borrhål eftersom lödön på vissa lager bara kan ha en liten kopparring i stället för hela lödöns form.</translation>
+För genomgående lödöar måste origo ligga i borrhålet, eftersom lödön på vissa lager kan ha bara en smal kopparring i stället för hela lödöns form.</translation>
     </message>
 </context>
 <context>
@@ -5576,7 +5576,7 @@ För THT-lödöar måste utgångspunkten ligga i ett borrhål eftersom lödön p
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="580"/>
         <source>Pads should have at least %1 clearance to drawings on the legend because these drawings would be cropped during the Gerber export when used as silkscreen.</source>
-        <translation>Lödöar bör ha minst %1 avstånd till ritningar på screentryckslagret eftersom dessa annars beskärs vid Gerber-exporten när lagret används som screentryck.</translation>
+        <translation>Lödöar bör ha minst %1 avstånd till ritade objekt på screentryckslagret, eftersom objekten annars beskärs vid Gerber-export när lagret används som screentryck.</translation>
     </message>
 </context>
 <context>
@@ -5589,7 +5589,7 @@ För THT-lödöar måste utgångspunkten ligga i ett borrhål eftersom lödön p
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="605"/>
         <source>There&apos;s no stop mask opening enabled on the pad, so the copper pad will be covered by solder resist and is thus not functional. This is very unusual, you should double-check if this is really what you want.</source>
-        <translation>Det finns ingen stoppmasköppning aktiverad på dynan, så koppardynan kommer att täckas av lödresist och är därför inte funktionell. Detta är väldigt ovanligt, du bör dubbelkolla om det verkligen är det du vill ha.</translation>
+        <translation>Ingen öppning i lödmasken är aktiverad för lödön, så den täcks av lödmask och blir därmed obrukbar. Det är mycket ovanligt. Kontrollera att det verkligen är avsiktligt.</translation>
     </message>
 </context>
 <context>
@@ -5602,7 +5602,7 @@ För THT-lödöar måste utgångspunkten ligga i ett borrhål eftersom lödön p
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="630"/>
         <source>There is a custom copper clearance enabled on the pad, which is unusual for pads which do not represent a fiducial. Note that the clearance value from the board design rules is applied to all pads anyway, thus manual clearance values are usually not needed. If this pad is a fiducial, make sure to set its function to the corresponding value.</source>
-        <translation>Ett eget kopparavstånd är aktiverat för lödön, vilket är ovanligt för lödöar som inte är referenspunkter. Avståndet från kortets konstruktionsregler tillämpas redan på alla lödöar, så egna värden behövs normalt inte. Om lödön är en referenspunkt ska du ange motsvarande funktion.</translation>
+        <translation>Ett eget kopparavstånd har angetts för lödön. Det är ovanligt för lödöar som inte används som referenspunkter. Kortets designregler anger redan kopparavstånd för alla lödöar, så egna värden behövs vanligtvis inte. Om lödön är en referenspunkt ska du ange motsvarande funktion.</translation>
     </message>
 </context>
 <context>
@@ -5615,7 +5615,7 @@ För THT-lödöar måste utgångspunkten ligga i ett borrhål eftersom lödön p
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="657"/>
         <source>The SMT pad has solder paste enabled, but its function indicates that there&apos;s no lead to be soldered on it (e.g. a fiducial). Usually solder paste is not desired on such special pads which won&apos;t be soldered.</source>
-        <translation>Lödpasta är aktiverad för SMT-lödön, men dess funktion anger att ingen anslutning ska lödas där (t.ex. en referenspunkt). Lödpasta är vanligtvis inte önskvärd på sådana lödöar.</translation>
+        <translation>Lödpasta är aktiverad för SMT-lödön, men dess funktion anger att ingen anslutning ska lödas fast där (t.ex. om den är en referenspunkt). Vanligtvis ska sådana speciallödöar, som inte löds fast, inte ha lödpasta.</translation>
     </message>
 </context>
 <context>
@@ -5628,7 +5628,7 @@ För THT-lödöar måste utgångspunkten ligga i ett borrhål eftersom lödön p
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="682"/>
         <source>The SMT pad has no solder paste enabled, which is unusual since without solder paste the pad cannot be reflow soldered. Only use this if there&apos;s no lead to be soldered on that pad, or if you have drawn a manual solder paste area.</source>
-        <translation>Ingen lödpasta är aktiverad för SMT-lödön, vilket är ovanligt eftersom den då inte kan omsmältningslödas. Använd bara detta om ingen anslutning ska lödas på lödön eller om du har ritat ett manuellt lödpastaområde.</translation>
+        <translation>Ingen lödpasta är aktiverad för SMT-lödön, vilket är ovanligt. Utan lödpasta går det inte att löda fast lödön genom omsmältning. Använd bara detta om ingen anslutning ska lödas fast där eller om du har ritat ett eget lödpastaområde.</translation>
     </message>
 </context>
 <context>
@@ -5656,9 +5656,9 @@ För THT-lödöar måste utgångspunkten ligga i ett borrhål eftersom lödön p
         <source>At least one signal of this component has a forced net set, which is very unusual and can cause serious troubles if not used intentionally.
 
 Please consult the user manual to ensure this is what you want. If you&apos;re unsure, clear the forced net on all component signals.</source>
-        <translation>Minst en signal av denna komponent har en forcerad nätuppsättning, vilket är mycket ovanligt och kan orsaka allvarliga problem om det inte används avsiktligt.
+        <translation>Minst en signal i komponenten har tilldelats ett tvingat nät. Det är mycket ovanligt och kan orsaka allvarliga problem om det inte är avsiktligt.
 
-Se bruksanvisningen för att säkerställa att det är vad du vill ha. Om du är osäker, rensa det forcerade nätet på alla komponentsignaler.</translation>
+Läs användarhandboken för att kontrollera att detta är avsiktligt. Om du är osäker tar du bort det tvingade nätet från alla komponentsignaler.</translation>
     </message>
 </context>
 <context>
@@ -5666,7 +5666,7 @@ Se bruksanvisningen för att säkerställa att det är vad du vill ha. Om du är
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="705"/>
         <source>Suspicious function of pad &apos;%1&apos; in &apos;%2&apos;</source>
-        <translation>Misstänkt funktion av dynan &apos;%1&apos; i &apos;%2&apos;</translation>
+        <translation>Misstänkt funktion för lödön &apos;%1&apos; i &apos;%2&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="707"/>
@@ -5676,12 +5676,12 @@ Se bruksanvisningen för att säkerställa att det är vad du vill ha. Om du är
  - Function is intended for SMT pads but pad is THT
  - Function is electrical but pad is not connected
  - Function is fiducial but pad is connected</source>
-        <translation>Den inställda funktionen stämmer inte med lödöns övriga egenskaper. Möjliga orsaker:
+        <translation>Lödöns angivna funktion stämmer inte med dess övriga egenskaper. Möjliga orsaker:
 
- - Funktionen är avsedd för THT-lödöar men lödön är SMT
- - Funktionen är avsedd för SMT-lödöar men lödön är THT
- - Funktionen är elektrisk men lödön är inte ansluten
- - Funktionen är referenspunkt men lödön är ansluten</translation>
+ - Funktionen är avsedd för genomgående lödöar (THT), men lödön är ytmonterad (SMT)
+ - Funktionen är avsedd för ytmonterade lödöar (SMT), men lödön är genomgående (THT)
+ - Funktionen är elektrisk, men lödön är inte ansluten
+ - Lödön är en referenspunkt, men den är ansluten</translation>
     </message>
 </context>
 <context>
@@ -5689,7 +5689,7 @@ Se bruksanvisningen för att säkerställa att det är vad du vill ha. Om du är
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="139"/>
         <source>Origin not in center</source>
-        <translation>Ursprung inte i mitten</translation>
+        <translation>Origo ligger inte i mitten</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/sym/symbolcheckmessages.cpp" line="140"/>
@@ -5724,7 +5724,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="734"/>
         <source>The THT pad has solder paste enabled, which is very unusual since through-hole components are usually not reflow soldered. Also the solder paste could flow into the pads hole, possibly causing troubles during THT assembly. Double-check if this is really what you want.</source>
-        <translation>Lödpasta är aktiverad för THT-lödön, vilket är ovanligt eftersom hålmonterade komponenter normalt inte omsmältningslöds. Pastan kan också rinna in i lödöns hål och orsaka problem vid THT-montering. Kontrollera att detta är avsiktligt.</translation>
+        <translation>Lödpasta är aktiverad för THT-lödön, vilket är mycket ovanligt eftersom hålmonterade komponenter normalt inte löds genom omsmältning. Pastan kan dessutom rinna in i lödöns hål och orsaka problem vid THT-montering. Kontrollera att detta är avsiktligt.</translation>
     </message>
 </context>
 <context>
@@ -5737,7 +5737,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="760"/>
         <source>The function of the pad is not specified, which could lead to inaccurate or wrong data in exports (e.g. pick&amp;place files). Also the automatic checks can detect more potential issues if the function is specified. Thus it&apos;s recommended to explicitly specify the function of each pad.</source>
-        <translation>Lödöns funktion har inte angetts, vilket kan ge felaktiga data vid export (t.ex. till pick&amp;place-filer). De automatiska kontrollerna kan också upptäcka fler problem om funktionen anges. Ange därför uttryckligen varje lödös funktion.</translation>
+        <translation>Lödöns funktion har inte angetts. Det kan leda till felaktiga exportdata, till exempel i komponentplaceringsfiler. Automatiska kontroller kan också upptäcka fler möjliga problem om funktionen anges. Ange därför uttryckligen en funktion för varje lödö.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/pkg/packagecheckmessages.cpp" line="766"/>
@@ -5811,7 +5811,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/3d/occmodel.cpp" line="500"/>
         <source>Failed to write STEP file.</source>
-        <translation>Det gick inte att skriva STEP-fil.</translation>
+        <translation>Det gick inte att skriva STEP-filen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/3d/occmodel.cpp" line="719"/>
@@ -5824,7 +5824,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/geometry/pad.cpp" line="433"/>
         <source>Not Specified</source>
-        <translation>Ej specificerat</translation>
+        <translation>Inte angivet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/geometry/pad.cpp" line="435"/>
@@ -5900,12 +5900,12 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="102"/>
         <source>Clear</source>
-        <translation>Transparent</translation>
+        <translation>Genomskinlig</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="108"/>
         <source>Green</source>
-        <translation>Grönt</translation>
+        <translation>Grön</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/types/pcbcolor.cpp" line="114"/>
@@ -5943,12 +5943,12 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/job/pickplaceoutputjob.cpp" line="40"/>
         <source>Pick&amp;Place CSV</source>
-        <translation>Pick&amp;Place-CSV</translation>
+        <translation>Komponentplacering (CSV)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/job/pickplaceoutputjob.h" line="102"/>
         <source>Pick&amp;Place</source>
-        <translation>Pick&amp;Place</translation>
+        <translation>Komponentplacering</translation>
     </message>
 </context>
 <context>
@@ -5965,7 +5965,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_renumberpads.cpp" line="80"/>
         <source>Return</source>
-        <translation>Återgå</translation>
+        <translation>Retur</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/utils/editortoolbox.cpp" line="174"/>
@@ -5998,7 +5998,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/types/ratio.h" line="372"/>
         <source>Value must be 0..1!</source>
-        <translation>Värdet måste vara 0..1!</translation>
+        <translation>Värdet måste ligga mellan 0 och 1!</translation>
     </message>
 </context>
 <context>
@@ -6029,7 +6029,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/serialization/serializablekeyvaluemap.h" line="98"/>
         <source>No default %1 defined.</source>
-        <translation>Ingen standard %1 definierad.</translation>
+        <translation>Standardvärde för %1 saknas.</translation>
     </message>
 </context>
 <context>
@@ -6055,7 +6055,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/types/signalrole.h" line="93"/>
         <source>Power</source>
-        <translation>Effekt</translation>
+        <translation>Matning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/types/signalrole.h" line="99"/>
@@ -6119,7 +6119,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/font/strokefontpool.cpp" line="72"/>
         <source>The font &quot;%1&quot; does not exist in the font pool.</source>
-        <translation>Teckensnittet &quot;%1&quot; finns inte i teckensnittspoolen.</translation>
+        <translation>Teckensnittet &quot;%1&quot; finns inte i teckensnittssamlingen.</translation>
     </message>
 </context>
 <context>
@@ -6183,7 +6183,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/types/uuid.cpp" line="120"/>
         <source>String is not a valid UUID: &quot;%1&quot;</source>
-        <translation>Strängen är inte ett giltigt UUID: &quot;%1&quot;</translation>
+        <translation>Ogiltig UUID-sträng: &quot;%1&quot;</translation>
     </message>
 </context>
 <context>
@@ -6232,22 +6232,22 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/fileio/asynccopyoperation.cpp" line="80"/>
         <source>Removing temporary directory...</source>
-        <translation>Tar bort tillfällig katalog...</translation>
+        <translation>Tar bort den tillfälliga katalogen...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/fileio/asynccopyoperation.cpp" line="86"/>
         <source>Looking for files to copy...</source>
-        <translation>Letar efter filer att kopiera...</translation>
+        <translation>Söker efter filer att kopiera...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/fileio/asynccopyoperation.cpp" line="100"/>
         <source>Copy file %1 of %2...</source>
-        <translation>Kopiera filen %1 av %2...</translation>
+        <translation>Kopierar fil %1 av %2...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/fileio/asynccopyoperation.cpp" line="107"/>
         <source>Renaming temporary directory...</source>
-        <translation>Byter namn på tillfällig katalog...</translation>
+        <translation>Byter namn på den tillfälliga katalogen...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/fileio/asynccopyoperation.cpp" line="111"/>
@@ -6257,7 +6257,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/fileio/asynccopyoperation.cpp" line="121"/>
         <source>Failed to copy files:</source>
-        <translation>Det gick inte att kopiera filer:</translation>
+        <translation>Det gick inte att kopiera filerna:</translation>
     </message>
 </context>
 <context>
@@ -6350,12 +6350,12 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/project/board/items/bi_via.cpp" line="112"/>
         <source>Could not change the vias start/end layers because there are still traces connected on other layers.</source>
-        <translation>Det gick inte att ändra vians start- och slutlager eftersom det fortfarande finns spår anslutna på andra lager.</translation>
+        <translation>Det gick inte att ändra start- och slutlager för viorna eftersom spår fortfarande är anslutna på andra lager.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/items/bi_via.cpp" line="201"/>
         <source>Failed to connect trace to via because it&apos;s a blind- or buried via which doesn&apos;t include the corresponding layer.</source>
-        <translation>Det gick inte att koppla spår till via eftersom det är en blind- eller begravd via som inte innehåller motsvarande lager.</translation>
+        <translation>Det gick inte att ansluta spåret till vian eftersom den är blind eller nedgrävd och inte går genom det aktuella lagret.</translation>
     </message>
 </context>
 <context>
@@ -6369,7 +6369,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="347"/>
         <source>Finished with %1 message(s)!</source>
         <comment>Count of messages</comment>
-        <translation><numerusform>Slutfört med %1 meddelande!</numerusform><numerusform>Slutfört med %1 meddelanden!</numerusform></translation>
+        <translation><numerusform>Slutfört med %1 meddelande!</numerusform><numerusform>Klart! Antal meddelanden: %1.</numerusform></translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="358"/>
@@ -6409,7 +6409,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1205"/>
         <source>Check copper widths...</source>
-        <translation>Kontrollera kopparbredder...</translation>
+        <translation>Kontrollerar kopparbredder...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1222"/>
@@ -6419,7 +6419,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1306"/>
         <source>Check NPTH drill diameters...</source>
-        <translation>Kontrollera NPTH-borrdiametrar...</translation>
+        <translation>Kontrollerar borrdiametrar för ometalliserade hål (NPTH)...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1342"/>
@@ -6429,12 +6429,12 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1371"/>
         <source>Check PTH drill diameters...</source>
-        <translation>Kontrollera PTH-borrdiametrar...</translation>
+        <translation>Kontrollerar borrdiametrar för metalliserade hål (PTH)...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1428"/>
         <source>Check PTH slot widths...</source>
-        <translation>Kontrollerar bredder på pläterade spår (PTH)...</translation>
+        <translation>Kontrollerar bredder på metalliserade spårhål (PTH)...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1474"/>
@@ -6454,22 +6454,22 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1769"/>
         <source>Check for useless or disallowed vias...</source>
-        <translation>Kontrollerar om det finns verkningslösa eller otillåtna vior...</translation>
+        <translation>Kontrollerar om det finns överflödiga eller otillåtna vior...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1801"/>
         <source>Check for invalid planes...</source>
-        <translation>Sök efter ogiltiga plan...</translation>
+        <translation>Kontrollerar om det finns ogiltiga kopparplan...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1816"/>
         <source>Check for disallowed NPTH slots...</source>
-        <translation>Kontrollerar om det finns otillåtna opläterade spår (NPTH)...</translation>
+        <translation>Kontrollerar om det finns otillåtna ometalliserade spårhål (NPTH)...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1849"/>
         <source>Check for disallowed PTH slots...</source>
-        <translation>Kontrollerar om det finns otillåtna pläterade spår (PTH)...</translation>
+        <translation>Kontrollerar om det finns otillåtna metalliserade spårhål (PTH)...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1889"/>
@@ -6479,12 +6479,12 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1934"/>
         <source>Check device clearances...</source>
-        <translation>Kontrollera enhetsavstånd...</translation>
+        <translation>Kontrollerar avstånd mellan enheter...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="1990"/>
         <source>Check board outline...</source>
-        <translation>Kontrollera PCB-konturen...</translation>
+        <translation>Kontrollerar kortkonturen...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="2119"/>
@@ -6494,22 +6494,22 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="2248"/>
         <source>Check used layers...</source>
-        <translation>Kontrollera använda lager...</translation>
+        <translation>Kontrollerar använda lager...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="2311"/>
         <source>Check for unplaced components...</source>
-        <translation>Kontrollera om det finns oplacerade komponenter...</translation>
+        <translation>Kontrollerar om det finns oplacerade komponenter...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="2322"/>
         <source>Check for missing connections...</source>
-        <translation>Kontrollera om anslutningar saknas...</translation>
+        <translation>Kontrollerar om det saknas anslutningar...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="2368"/>
         <source>Check for impossible connections...</source>
-        <translation>Kolla efter omöjliga anslutningar...</translation>
+        <translation>Kontrollerar om det finns omöjliga anslutningar...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="2386"/>
@@ -6586,12 +6586,12 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/network/filedownload.cpp" line="114"/>
         <source>Checksum verification of downloaded file failed!</source>
-        <translation>Kontrollsummaverifiering av nedladdad fil misslyckades!</translation>
+        <translation>Det gick inte att verifiera kontrollsumman för den nedladdade filen!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/network/filedownload.cpp" line="125"/>
         <source>Write file...</source>
-        <translation>Skriv fil...</translation>
+        <translation>Skriver fil...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/network/filedownload.cpp" line="128"/>
@@ -6606,7 +6606,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/network/filedownload.cpp" line="149"/>
         <source>Extract ZIP...</source>
-        <translation>Extrahera ZIP...</translation>
+        <translation>Packar upp ZIP-arkivet...</translation>
     </message>
 </context>
 <context>
@@ -6652,12 +6652,12 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/serialization/fileformatmigrationv01.cpp" line="564"/>
         <source>Plane area calculations have been adjusted, manual review and running the DRC is recommended.</source>
-        <translation>Beräkningarna av kopparplanens ytor har justerats. Vi rekommenderar manuell granskning och körning av DRC.</translation>
+        <translation>Kopparplanens areaberäkningar har justerats. Vi rekommenderar en manuell granskning och att DRC körs.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/serialization/fileformatmigrationv01.cpp" line="571"/>
         <source>Vias within planes with connect style &apos;None&apos; are now fully connected to the planes since the connect style is no longer respected for vias. You might want to remove traces now which are no longer needed to connect these vias.</source>
-        <translation>Vior inom kopparplan med anslutningsstilen &apos;Ingen&apos; är nu helt anslutna till planen eftersom anslutningsstilen inte längre gäller för vior. Du kan nu ta bort ledningsbanor som inte längre behövs för att ansluta dessa vior.</translation>
+        <translation>Vior i kopparplan med anslutningssättet &apos;Ingen&apos; ansluts nu helt till planen, eftersom anslutningssättet inte längre påverkar vior. Du kan ta bort spår som inte längre behövs för att ansluta viorna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/serialization/fileformatmigrationv01.cpp" line="581"/>
@@ -6711,7 +6711,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/library/library.cpp" line="135"/>
         <source>A library directory name must have the suffix &apos;.lplib&apos;.</source>
-        <translation>Ett bibliotekskatalognamn måste ha suffixet &apos;.lplib&apos;.</translation>
+        <translation>Bibliotekskatalogens namn måste sluta med suffixet &apos;.lplib&apos;.</translation>
     </message>
 </context>
 <context>
@@ -6812,7 +6812,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/core/network/networkrequestbase.cpp" line="296"/>
         <source>Redirection loop detected.</source>
-        <translation>Omdirigeringsslinga upptäckt.</translation>
+        <translation>En omdirigeringsslinga har upptäckts.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/network/networkrequestbase.cpp" line="299"/>
@@ -6822,7 +6822,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/core/network/networkrequestbase.cpp" line="305"/>
         <source>Redirect to %1...</source>
-        <translation>Omdirigera till %1...</translation>
+        <translation>Omdirigerar till %1...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/network/networkrequestbase.cpp" line="357"/>
@@ -6879,7 +6879,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/core/fileio/outputdirectorywriter.cpp" line="158"/>
         <source>Make sure to specify unique output file paths, e.g. by using placeholders like &apos;%1&apos; or &apos;%2&apos;.</source>
-        <translation>Se till att ange unika sökvägar till utdatafilen, t.ex. genom att använda platshållare som &quot;%1&quot; eller &quot;%2&quot;.</translation>
+        <translation>Se till att ange unika sökvägar för utdatafilerna, till exempel genom att använda platshållare som &quot;%1&quot; eller &quot;%2&quot;.</translation>
     </message>
 </context>
 <context>
@@ -6887,7 +6887,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/core/project/outputjobrunner.cpp" line="261"/>
         <source>Unknown output job type &apos;%1&apos;.</source>
-        <translation>Okänd utdatajobbstyp &apos;%1&apos;.</translation>
+        <translation>Okänd typ av utdatajobb &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/outputjobrunner.cpp" line="262"/>
@@ -6897,12 +6897,12 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/core/project/outputjobrunner.cpp" line="268"/>
         <source>No output files were generated, check the job configuration.</source>
-        <translation>Inga utdatafiler genererades, kontrollera jobbkonfigurationen.</translation>
+        <translation>Inga utdatafiler genererades. Kontrollera jobbkonfigurationen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/outputjobrunner.cpp" line="412"/>
         <source>No technologies selected, thus the output files won&apos;t contain any entries.</source>
-        <translation>Ingen teknik har valts, så utdatafilerna kommer inte att innehålla några poster.</translation>
+        <translation>Ingen tillverkningsteknik har valts, så utdatafilerna kommer inte att innehålla några poster.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/outputjobrunner.cpp" line="736"/>
@@ -6925,7 +6925,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/core/project/project.cpp" line="71"/>
         <source>The suffix of the project file must be &quot;lpp&quot;!</source>
-        <translation>Projektfilens suffix måste vara &quot;lpp&quot;!</translation>
+        <translation>Projektfilens filändelse måste vara &quot;lpp&quot;!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/project.cpp" line="245"/>
@@ -6963,12 +6963,12 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/core/project/projectloader.cpp" line="160"/>
         <source>Note: This is a temporary file since the project has not been saved to disk yet. When you save the project, the final log file will be persisted in the projects &apos;%1&apos; directory.</source>
-        <translation>Obs: Detta är en temporär fil eftersom projektet inte har sparats på disk ännu. När du sparar projektet kommer den slutliga loggfilen att finnas kvar i projektets &apos;%1&apos;-katalog.</translation>
+        <translation>Obs: Det här är en tillfällig fil eftersom projektet ännu inte har sparats på disk. När projektet sparas bevaras den slutliga loggfilen i projektets &apos;%1&apos;-katalog.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/projectloader.cpp" line="167"/>
         <source>Attention: After saving the project, the file format migration cannot be reverted. Check if everything looks good before saving the project.</source>
-        <translation>Observera: Efter att ha sparat projektet kan filformatmigreringen inte återställas. Kontrollera om allt ser bra ut innan du sparar projektet.</translation>
+        <translation>Observera: När projektet har sparats går filformatmigreringen inte att ångra. Kontrollera att allt ser bra ut innan du sparar projektet.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/projectloader.cpp" line="175"/>
@@ -6978,7 +6978,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/core/project/projectloader.cpp" line="185"/>
         <source>No messages emitted.</source>
-        <translation>Inga meddelanden sänds ut.</translation>
+        <translation>Inga meddelanden genererades.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/projectloader.cpp" line="202"/>
@@ -6988,7 +6988,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/core/project/projectloader.cpp" line="203"/>
         <source>Occurrences</source>
-        <translation>Händelser</translation>
+        <translation>Förekomster</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/projectloader.cpp" line="204"/>
@@ -7011,8 +7011,8 @@ Du behöver minst LibrePCB %1 för att öppna det.
 You need at least LibrePCB %1 to open it.
 
 %2</source>
-        <translation>Detta projekt skapades med en nyare applikationsversion.
-Du behöver minst LibrePCB %1 för att öppna den.
+        <translation>Det här projektet skapades med en nyare programversion.
+Du behöver minst LibrePCB %1 för att öppna det.
 
 %2</translation>
     </message>
@@ -7048,7 +7048,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/core/3d/stepexport.cpp" line="110"/>
         <source>Exporting PCB...</source>
-        <translation>Exporterar PCB...</translation>
+        <translation>Exporterar kretskort...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/3d/stepexport.cpp" line="152"/>
@@ -7063,7 +7063,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/core/3d/stepexport.cpp" line="185"/>
         <source>The export completed, but there were %1 errors!</source>
-        <translation>Exporten slutfördes med %1 fel!</translation>
+        <translation>Exporten slutfördes, men med %1 fel!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/3d/stepexport.cpp" line="187"/>
@@ -7109,7 +7109,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/core/workspace/uitheme.cpp" line="73"/>
         <source>Light</source>
-        <translation>Ljus</translation>
+        <translation>Ljust</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/uitheme.cpp" line="140"/>
@@ -7214,7 +7214,7 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/eagleimport/eagleprojectimport.cpp" line="247"/>
         <source>Skipped modules because they are not supported yet!</source>
-        <translation>Hoppade över moduler eftersom de inte stöds ännu!</translation>
+        <translation>Hoppar över moduler eftersom de inte stöds ännu!</translation>
     </message>
     <message numerus="yes">
         <location filename="libs/librepcb/eagleimport/eagleprojectimport.cpp" line="262"/>
@@ -7224,12 +7224,12 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/eagleimport/eagleprojectimport.cpp" line="267"/>
         <source>Imported a board. Please run the DRC in the board editor and fix remaining issues manually.</source>
-        <translation>Importerade ett PCB. Kör DRC i PCB-redigeraren och åtgärda återstående problem manuellt.</translation>
+        <translation>Ett kretskort importerades. Kör DRC i kortredigeraren och åtgärda återstående problem manuellt.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/eagleimport/eagleprojectimport.cpp" line="271"/>
         <source>Import failed:</source>
-        <translation>Import misslyckades:</translation>
+        <translation>Importen misslyckades:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/eagleimport/eagleprojectimport.cpp" line="472"/>
@@ -7274,12 +7274,12 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/eagleimport/eagleprojectimport.cpp" line="1325"/>
         <source>Flat trace end is not supported, converting to round.</source>
-        <translation>Platt ände på ledningsbanan stöds inte och konverteras till rund.</translation>
+        <translation>Platt ände på spåret stöds inte och konverteras till rundad.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/eagleimport/eagleprojectimport.cpp" line="1329"/>
         <source>Curved trace is not supported, converting to straight.</source>
-        <translation>Böjda ledningsbanor stöds inte och konverteras till raka.</translation>
+        <translation>Böjda spår stöds inte och konverteras till raka.</translation>
     </message>
 </context>
 <context>
@@ -7386,12 +7386,12 @@ Du behöver minst LibrePCB %1 för att öppna den.
     <message>
         <location filename="libs/librepcb/editor/modelview/apiendpointlistmodellegacy.cpp" line="235"/>
         <source>Parts Info</source>
-        <translation>Delinformation</translation>
+        <translation>Komponentinformation</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/modelview/apiendpointlistmodellegacy.cpp" line="237"/>
         <source>Order PCB</source>
-        <translation>Beställ PCB</translation>
+        <translation>Beställ kretskort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/modelview/apiendpointlistmodellegacy.cpp" line="245"/>
@@ -17508,7 +17508,7 @@ Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</transla
     <message>
         <location filename="libs/librepcb/ui/library/messagebanners.slint" line="16"/>
         <source>If you are 100%% sure that this library element is not referenced from any other library elements or projects yet, you may click &amp; hold this button to remove the write protection. In case it is already used, this can end up in a fiasco! If in doubt, create a duplicate.</source>
-        <translation>Om du är 100%% säker på att inga andra bibliotekselement eller projekt refererar till detta bibliotekselement kan du klicka och hålla ned knappen för att ta bort skrivskyddet. Om elementet redan används kan det få allvarliga följder! Skapa en dubblett om du är osäker.</translation>
+        <translation>Om du är 100 %% säker på att inga andra bibliotekselement eller projekt refererar till detta bibliotekselement kan du klicka och hålla ned knappen för att ta bort skrivskyddet. Om elementet redan används kan det få allvarliga följder! Skapa en dubblett om du är osäker.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/messagebanners.slint" line="34"/>
