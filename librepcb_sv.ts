@@ -338,7 +338,7 @@
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="318"/>
         <source>Package Outlines Top</source>
-        <translation>Paketkonturer, ovansida</translation>
+        <translation>Ingen (ingen text)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="324"/>
@@ -16264,7 +16264,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/library/sym/symbolpinpropertiesdialog.ui" line="14"/>
         <source>Pin Properties</source>
-        <translation>Stiftegenskaper</translation>
+        <translation>Egenskaper för stift</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/sym/symbolpinpropertiesdialog.ui" line="25"/>
@@ -16571,14 +16571,14 @@ Vill du spara dem innan du stänger den?</translation>
         <source>Preferred Languages:
 (Highest priority at top)</source>
         <translation>Föredragna språk:
-(Högst prioriterat överst)</translation>
+(Högsta prioritet överst)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="587"/>
         <source>Preferred Norms:
 (Highest priority at top)</source>
         <translation>Föredragna normer:
-(Högst prioriterat överst)</translation>
+(Högsta prioritet överst)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="622"/>
@@ -16761,12 +16761,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="508"/>
         <source>Discard Changes?</source>
-        <translation>Kassera ändringar?</translation>
+        <translation>Förkasta ändringar?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="509"/>
         <source>You made changes to some settings which will be lost when closing the dialog. Are you sure to discard them?</source>
-        <translation>Du har gjort ändringar i vissa inställningar som kommer att gå förlorade när du stänger dialogrutan. Är du säker på att kassera dem?</translation>
+        <translation>Du har ändrat vissa inställningar som går förlorade när du stänger dialogrutan. Vill du verkligen förkasta ändringarna?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="537"/>
@@ -16791,12 +16791,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="681"/>
         <source>Reset all permanently dismissed messages (something like &quot;do not show again&quot;) to make them appear again.</source>
-        <translation>Återställ alla permanent stängda meddelanden (något i stil med &quot;visas inte igen&quot;) för att få dem att visas igen.</translation>
+        <translation>Återställ alla meddelanden som du permanent har dolt (t.ex. med alternativet ”visa inte igen”) så att de visas på nytt.</translation>
     </message>
     <message numerus="yes">
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="684"/>
         <source>Currently there are %1 dismissed message(s).</source>
-        <translation><numerusform>Det finns för närvarande %1 dolt meddelande.</numerusform><numerusform>Det finns för närvarande %1 dolda meddelanden.</numerusform></translation>
+        <translation><numerusform>Det finns för närvarande %1 dolt meddelande.</numerusform><numerusform>Antal dolda meddelanden: %1.</numerusform></translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="693"/>
@@ -16829,7 +16829,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/editor/dialogs/zonepropertiesdialog.ui" line="48"/>
         <source>Raise a DRC error if there are any copper objects (e.g. traces or vias) in this zone. Only planes are allowed to flood this zone without raising an error.</source>
-        <translation>Visa ett DRC-fel om det finns kopparobjekt (t.ex. spår eller vior) i denna zon. Endast kopparplan får fylla zonen utan att orsaka ett fel.</translation>
+        <translation>Visa ett DRC-fel om det finns kopparobjekt (t.ex. spår eller viahål) i zonen. Endast kopparplan får fylla zonen utan att utlösa ett fel.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/zonepropertiesdialog.ui" line="51"/>
@@ -16839,7 +16839,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/editor/dialogs/zonepropertiesdialog.ui" line="58"/>
         <source>Prevent copper planes from flooding this zone.</source>
-        <translation>Förhindra kopparplan från att fylla denna zon.</translation>
+        <translation>Förhindra att kopparplan fyller zonen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/zonepropertiesdialog.ui" line="61"/>
@@ -16849,17 +16849,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/editor/dialogs/zonepropertiesdialog.ui" line="68"/>
         <source>Raise a DRC error if there is any solder resist opening (possibly exposing copper) in this zone.</source>
-        <translation>Visa ett DRC-fel om det finns en öppning i lödmasken (som eventuellt frilägger koppar) i denna zon.</translation>
+        <translation>Visa ett DRC-fel om det finns en öppning i lödmasken som kan frilägga koppar i zonen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/zonepropertiesdialog.ui" line="71"/>
         <source>No exposure</source>
-        <translation>Ingen exponering</translation>
+        <translation>Ingen blottad koppar</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/zonepropertiesdialog.ui" line="78"/>
         <source>Raise a DRC error if there are any devices placed in this zone.</source>
-        <translation>Visa ett DRC-fel om det finns några enheter placerade i denna zon.</translation>
+        <translation>Visa ett DRC-fel om det finns några placerade enheter i zonen.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/zonepropertiesdialog.ui" line="81"/>
@@ -16927,13 +16927,13 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/kicadimport/kicadlibraryimport.cpp" line="566"/>
         <source>Parsing libraries...</source>
-        <translation>Parsar bibliotek...</translation>
+        <translation>Tolkar biblioteken...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/kicadimport/kicadlibraryimport.cpp" line="686"/>
         <location filename="libs/librepcb/kicadimport/kicadlibraryimport.cpp" line="976"/>
         <source>Aborted.</source>
-        <translation>Avbruten.</translation>
+        <translation>Avbröts.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/kicadimport/kicadlibraryimport.cpp" line="689"/>
@@ -17027,7 +17027,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
         <location filename="share/applications/org.librepcb.LibrePCB.desktop.i18n" line="2"/>
         <source>PCB Designer</source>
         <comment>GenericName key of *.desktop file</comment>
-        <translation>Konstruktör för kretskort</translation>
+        <translation>Kretskortsdesign</translation>
     </message>
 </context>
 <context>
@@ -17043,7 +17043,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/aboutpanel.slint" line="126"/>
         <source>View Source Code</source>
-        <translation>Se källkoden</translation>
+        <translation>Visa källkoden</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/aboutpanel.slint" line="127"/>
@@ -17058,27 +17058,27 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/aboutpanel.slint" line="167"/>
         <source>(please copy this into bug reports)</source>
-        <translation>(vänligen kopiera detta till felrapporter)</translation>
+        <translation>(kopiera detta till felrapporter)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/aboutpanel.slint" line="197"/>
         <source>Credits</source>
-        <translation>Krediter</translation>
+        <translation>Medverkande</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/aboutpanel.slint" line="205"/>
         <source>LibrePCB relies on many contributors, sponsors, open-source software components and artwork.</source>
-        <translation>LibrePCB förlitar sig på många bidragsgivare, sponsorer, mjukvarukomponenter med öppen källkod och konstverk.</translation>
+        <translation>LibrePCB bygger på insatser från många bidragsgivare och sponsorer samt på programvarukomponenter med öppen källkod och grafik.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/aboutpanel.slint" line="206"/>
         <source>Many thanks to all the people supporting LibrePCB either directly or indirectly!</source>
-        <translation>Stort tack till alla som stödjer LibrePCB antingen direkt eller indirekt!</translation>
+        <translation>Stort tack till alla som på ett eller annat sätt stöttar LibrePCB!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/aboutpanel.slint" line="220"/>
         <source>For the list of current sponsors, see %1.</source>
-        <translation>För listan över nuvarande sponsorer, se %1.</translation>
+        <translation>Se %1 för en lista över aktuella sponsorer.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/aboutpanel.slint" line="255"/>
@@ -17093,7 +17093,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/aboutpanel.slint" line="71"/>
         <source>LibrePCB is a free &amp; open source community project. It is operated by %1 with the support of many other contributors.</source>
-        <translation>LibrePCB är ett fritt gemenskapsprojekt med öppen källkod. Det drivs av %1 med stöd av många andra bidragsgivare.</translation>
+        <translation>LibrePCB är ett fritt projekt med öppen källkod som drivs av %1 med stöd från många andra bidragsgivare.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/aboutpanel.slint" line="72"/>
@@ -17137,12 +17137,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/pkg/addfootprintpadtoolbar.slint" line="165"/>
         <source>Mark this pad as a press-fit pad</source>
-        <translation>Markera denna lödö som en pressfit-lödö</translation>
+        <translation>Markera den här lödön för presspassning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/addfootprintpadtoolbar.slint" line="50"/>
         <source>Board Side</source>
-        <translation>Kortsida</translation>
+        <translation>Kortets sida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/addfootprintpadtoolbar.slint" line="68"/>
@@ -17170,7 +17170,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/pkg/addfootprintstroketexttoolbar.slint" line="40"/>
         <source>Enter text here...</source>
-        <translation>Skriv in text här...</translation>
+        <translation>Ange text här...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/addfootprintstroketexttoolbar.slint" line="51"/>
@@ -17188,7 +17188,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/addholetoolbar.slint" line="17"/>
         <source>Via Drill Diameter</source>
-        <translation>Vians borrdiameter</translation>
+        <translation>Borrdiameter för viahål</translation>
     </message>
 </context>
 <context>
@@ -17196,7 +17196,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/schematic/addlabeltoolbar.slint" line="28"/>
         <source>Mirror</source>
-        <translation>Spegel</translation>
+        <translation>Spegla</translation>
     </message>
 </context>
 <context>
@@ -17219,7 +17219,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/addpadtoolbar.slint" line="164"/>
         <source>Mark this pad as a press-fit pad</source>
-        <translation>Markera denna lödö som en pressfit-lödö</translation>
+        <translation>Markera den här lödön för presspassning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/addpadtoolbar.slint" line="49"/>
@@ -17257,7 +17257,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/addstroketexttoolbar.slint" line="37"/>
         <source>Enter text here...</source>
-        <translation>Skriv in text här...</translation>
+        <translation>Ange text här...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/addstroketexttoolbar.slint" line="48"/>
@@ -17275,12 +17275,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/sym/addsymbolpintoolbar.slint" line="26"/>
         <source>Pin Name</source>
-        <translation>Stiftnamn</translation>
+        <translation>Stiftets namn</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/sym/addsymbolpintoolbar.slint" line="36"/>
         <source>Pin Length</source>
-        <translation>Stiftlängd</translation>
+        <translation>Stiftets längd</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/sym/addsymbolpintoolbar.slint" line="76"/>
@@ -17293,7 +17293,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/sym/addsymboltexttoolbar.slint" line="39"/>
         <source>Enter text here...</source>
-        <translation>Skriv in text här...</translation>
+        <translation>Ange text här...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/sym/addsymboltexttoolbar.slint" line="50"/>
@@ -17306,7 +17306,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/schematic/addtexttoolbar.slint" line="36"/>
         <source>Enter text here...</source>
-        <translation>Skriv in text här...</translation>
+        <translation>Ange text här...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/schematic/addtexttoolbar.slint" line="47"/>
@@ -17319,7 +17319,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/addviatoolbar.slint" line="33"/>
         <source>Via Drill Diameter</source>
-        <translation>Vians borrdiameter</translation>
+        <translation>Borrdiameter för viahål</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/addviatoolbar.slint" line="69"/>
@@ -17329,7 +17329,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/addviatoolbar.slint" line="70"/>
         <source>Saves the entered value in the board design rules as default value</source>
-        <translation>Sparar det angivna värdet som standardvärde i kortets konstruktionsregler</translation>
+        <translation>Sparar det angivna värdet som standard i kortets konstruktionsregler</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/addviatoolbar.slint" line="79"/>
@@ -17339,12 +17339,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/addviatoolbar.slint" line="80"/>
         <source>Saves the entered value as default value for the current net class</source>
-        <translation>Sparar det angivna värdet som standardvärde för den aktuella nätklassen</translation>
+        <translation>Sparar det angivna värdet som standard för den aktuella nätklassen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/addviatoolbar.slint" line="93"/>
         <source>Via Outer Diameter</source>
-        <translation>Vians ytterdiameter</translation>
+        <translation>Viahålets ytterdiameter</translation>
     </message>
 </context>
 <context>
@@ -17397,7 +17397,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/board2dtab.slint" line="192"/>
         <source>Empty Schematics</source>
-        <translation>Tomt schema</translation>
+        <translation>Tomma scheman</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/board2dtab.slint" line="198"/>
@@ -17442,17 +17442,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/board2dtab.slint" line="352"/>
         <source>Choose the desired device (which defines the package to use).</source>
-        <translation>Välj önskad enhet (som definierar paketet som ska användas).</translation>
+        <translation>Välj önskad enhet (som anger vilket paket som ska användas).</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/board2dtab.slint" line="358"/>
         <source>Choose the desired footprint variant if there are multiple.</source>
-        <translation>Välj önskad variant av komponentavtrycket om det finns flera.</translation>
+        <translation>Välj önskad variant av landmönstret om det finns flera.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/board2dtab.slint" line="364"/>
         <source>Confirm with the button and place the device interactively with the cursor.</source>
-        <translation>Bekräfta med knappen och placera enheten interaktivt med markören.</translation>
+        <translation>Bekräfta med knappen och placera enheten med pekaren.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/board2dtab.slint" line="371"/>
@@ -17477,7 +17477,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/board2dtab.slint" line="696"/>
         <source>Unplaced: %1</source>
-        <translation>Oplacerad: %1</translation>
+        <translation>Oplacerade: %1</translation>
     </message>
 </context>
 <context>
@@ -17572,7 +17572,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/messagebanners.slint" line="164"/>
         <source>This library element contains serious errors. Please review them in the rule check panel.</source>
-        <translation>Detta bibliotekselement innehåller allvarliga fel. Granska dem i regelkontrollpanelen.</translation>
+        <translation>Det här bibliotekselementet innehåller allvarliga fel. Granska dem i panelen för regelkontroll.</translation>
     </message>
 </context>
 <context>
@@ -17580,7 +17580,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/lib/chooselibrarydialog.slint" line="65"/>
         <source>The workspace contains no local libraries. To allow selecting a library, create a local library in the library manager first.</source>
-        <translation>Arbetsytan innehåller inga lokala bibliotek. Skapa först ett lokalt bibliotek i bibliotekshanteraren för att kunna välja ett.</translation>
+        <translation>Arbetsytan innehåller inga lokala bibliotek. Skapa först ett lokalt bibliotek i bibliotekshanteraren om du vill kunna välja ett.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/lib/chooselibrarydialog.slint" line="70"/>
@@ -17659,7 +17659,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/dev/devicedependencycards.slint" line="204"/>
         <source>Failed to load component</source>
-        <translation>Det gick inte att ladda komponenten</translation>
+        <translation>Det gick inte att läsa in komponenten</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/dev/devicedependencycards.slint" line="205"/>
@@ -17737,7 +17737,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="304"/>
         <source>When added to a schematic, display the name of the net connected to this pin (if any)</source>
-        <translation>Visa namnet på nätet som är anslutet till stiftet (om något) när det läggs till i ett schema</translation>
+        <translation>Visa namnet på det nät som är anslutet till stiftet när det läggs till i ett schema (om något)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="328"/>
@@ -17770,7 +17770,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componenttab.slint" line="281"/>
         <source>The VALUE the component gets when added to the schematics.</source>
-        <translation>Det VÄRDE komponenten får när den läggs till i schemat.</translation>
+        <translation>Komponentens VÄRDE när den läggs till i schemat.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componenttab.slint" line="292"/>
@@ -17803,7 +17803,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentsignallistview.slint" line="173"/>
         <source>If checked, an ERC error is raised when this signal is left unconnected in the schematics</source>
-        <translation>Om detta är markerat visas ett ERC-fel när signalen lämnas oansluten i schemat</translation>
+        <translation>Om detta är markerat utlöses ett ERC-fel om signalen lämnas oansluten i schemat</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentsignallistview.slint" line="199"/>
@@ -17826,7 +17826,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componenttab.slint" line="447"/>
         <source>Now review &amp; correct the list of signals, if needed (often it is not needed, then just proceed).</source>
-        <translation>Granska och korrigera nu listan med signaler, om det behövs (ofta behövs det inte, då är det bara att fortsätta).</translation>
+        <translation>Granska och korrigera signallistan vid behov. Ofta behövs inga ändringar, så fortsätt i så fall bara.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componenttab.slint" line="448"/>
@@ -17841,12 +17841,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componenttab.slint" line="455"/>
         <source>For example, if an IC has two or more GND pads which are internally connected, only one GND signal should be added here.</source>
-        <translation>Om en IC till exempel har två eller fler internt anslutna GND-lödöar ska bara en GND-signal läggas till här.</translation>
+        <translation>Om en IC till exempel har minst två internt anslutna GND-lödöar ska du bara lägga till en GND-signal här.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componenttab.slint" line="456"/>
         <source>Note that once the component is finished, it is *not* possible anymore to add or remove signals.</source>
-        <translation>Observera att när komponenten är klar är det *inte* längre möjligt att lägga till eller ta bort signaler.</translation>
+        <translation>När komponenten är färdig går det inte längre att lägga till eller ta bort signaler.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componenttab.slint" line="459"/>
@@ -17889,7 +17889,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componenttab.slint" line="595"/>
         <source>Variants &amp; Gates</source>
-        <translation>Varianter &amp; logikportar</translation>
+        <translation>Varianter och logikportar</translation>
     </message>
 </context>
 <context>
@@ -17897,12 +17897,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="380"/>
         <source>Now define the names of the electrical signals of the component in the table below. Usually you can just keep the names from the symbol pins.</source>
-        <translation>Definiera namnen på komponentens elektriska signaler i tabellen nedan. Vanligtvis kan du behålla namnen från symbolstiften.</translation>
+        <translation>Ange namnen på komponentens elektriska signaler i tabellen nedan. Ofta kan du behålla namnen från symbolens stift.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="381"/>
         <source>Note that unconnected or inter-connected pins (i.e. duplicate signal names) are not allowed in this step, but you can rework them on the following pages.</source>
-        <translation>Observera att oanslutna eller sammankopplade stift (dvs. dubbla signalnamn) inte är tillåtna i detta steg, men du kan omarbeta dem på följande sidor.</translation>
+        <translation>I det här steget får stiften inte vara oanslutna eller sammankopplade, det vill säga ha dubbla signalnamn. Du kan ändra detta på följande sidor.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="398"/>
@@ -17927,7 +17927,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="666"/>
         <source>This variant contains no gate!</source>
-        <translation>Varianten innehåller ingen port!</translation>
+        <translation>Varianten saknar logikport!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="670"/>
@@ -17937,12 +17937,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="671"/>
         <source>Most components consist of only one gate, but for example a 4-channel ADC could be built up with four single-channel ADC gates.</source>
-        <translation>De flesta komponenter består av en enda logikport, men en fyrkanalig ADC kan till exempel byggas upp av fyra enkanaliga ADC-portar.</translation>
+        <translation>De flesta komponenter består av en enda logikport. En fyrkanalig ADC kan till exempel byggas upp av fyra logikportar med en kanal vardera.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="672"/>
         <source>Those gates are all part of the same component, but can be placed individually in the schematics.</source>
-        <translation>Logikportarna ingår i samma komponent men kan placeras var för sig i schemat.</translation>
+        <translation>Logikportarna ingår alla i samma komponent men kan placeras var för sig i scheman.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/cmp/componentvariantlistview.slint" line="682"/>
@@ -17974,17 +17974,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/api/constants.slint" line="4"/>
         <source>THT (all leads)</source>
-        <translation>THT (alla anslutningar)</translation>
+        <translation>THT (alla anslutningsben)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/api/constants.slint" line="5"/>
         <source>SMT (all leads)</source>
-        <translation>SMT (alla anslutningar)</translation>
+        <translation>SMT (alla anslutningsben)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/api/constants.slint" line="6"/>
         <source>THT+SMT (mixed leads)</source>
-        <translation>THT+SMT (blandade anslutningar)</translation>
+        <translation>THT+SMT (blandade anslutningsben)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/api/constants.slint" line="7"/>
@@ -17994,7 +17994,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/api/constants.slint" line="8"/>
         <source>None (excluded from BOM/PnP)</source>
-        <translation>Inga (exkluderade från BOM/PnP)</translation>
+        <translation>Ingen (utesluts från BOM/PnP)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/api/constants.slint" line="9"/>
@@ -18080,7 +18080,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/createlibrarytab.slint" line="67"/>
         <source>To import KiCad or Eagle libraries, create a new library called e.g. &apos;KiCad Import&apos; or &apos;Eagle Import&apos;. Then open the new library and start the import wizard via &apos;File -&gt; Import&apos;.</source>
-        <translation>För att importera KiCad- eller Eagle-bibliotek, skapa ett nytt bibliotek som heter t.ex. &apos;KiCad Import&apos; eller &apos;Eagle Import&apos;. Öppna sedan det nya biblioteket och starta importguiden via &apos;Arkiv -&gt; Importera&apos;.</translation>
+        <translation>Om du vill importera KiCad- eller Eagle-bibliotek skapar du ett nytt bibliotek, till exempel ”KiCad-import” eller ”Eagle-import”. Öppna sedan biblioteket och starta importguiden via Arkiv → Importera.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/createlibrarytab.slint" line="85"/>
@@ -18133,7 +18133,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/metadatawidgets.slint" line="99"/>
         <source>Check this if this library element should no longer be used.</source>
-        <translation>Markera detta om detta bibliotekselement inte längre ska användas.</translation>
+        <translation>Markera om bibliotekselementet inte längre bör användas.</translation>
     </message>
 </context>
 <context>
@@ -18162,7 +18162,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/dev/devicetab.slint" line="344"/>
         <source>Optionally, specify concrete part numbers of this device. These can then be used to generate a bill of materials (BOM) from a project.</source>
-        <translation>Ange eventuellt konkreta artikelnummer för denna enhet. Dessa kan sedan användas för att generera en stycklista (BOM) från ett projekt.</translation>
+        <translation>Ange eventuellt specifika artikelnummer för enheten. De kan sedan användas för att skapa en stycklista (BOM) från projektet.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/dev/devicetab.slint" line="427"/>
@@ -18252,7 +18252,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/dev/devicepinoutpanel.slint" line="226"/>
         <source>Reset all pads to &apos;unconnected&apos; state</source>
-        <translation>Återställ alla lödöar till oanslutet läge</translation>
+        <translation>Återställ alla lödöar till läget ”oansluten”</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/dev/devicepinoutpanel.slint" line="239"/>
@@ -18267,7 +18267,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/dev/devicepinoutpanel.slint" line="374"/>
         <source>The package contains no pads, thus the pinout is empty.</source>
-        <translation>Kapslingen innehåller inga lödöar, så stifttilldelningen är tom.</translation>
+        <translation>Paketet innehåller inga lödöar, så stifttilldelningen är tom.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/dev/devicepinoutpanel.slint" line="378"/>
@@ -18372,7 +18372,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/downloadlibrarytab.slint" line="193"/>
         <source>Download Library</source>
-        <translation>Ladda ner bibliotek</translation>
+        <translation>Hämta bibliotek</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/downloadlibrarytab.slint" line="201"/>
@@ -18382,7 +18382,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/downloadlibrarytab.slint" line="56"/>
         <source>Download &amp; install a library by URL</source>
-        <translation>Ladda ner och installera ett bibliotek via URL</translation>
+        <translation>Hämta och installera ett bibliotek via webbadress</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/downloadlibrarytab.slint" line="66"/>
@@ -18405,17 +18405,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/pkg/drawfootprintpolygontoolbar.slint" line="100"/>
         <source>Fill the polygon with its outline color (only when closed)</source>
-        <translation>Fyll polygonen med dess konturfärg (endast när den är stängd)</translation>
+        <translation>Fyll polygonen med konturfärgen (endast när den är sluten)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/drawfootprintpolygontoolbar.slint" line="111"/>
         <source>Grab Area</source>
-        <translation>Greppområde</translation>
+        <translation>Greppyta</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/drawfootprintpolygontoolbar.slint" line="112"/>
         <source>Allow grabbing the footprint within the polygon&apos;s area</source>
-        <translation>Tillåt att komponentavtrycket greppas inom polygonens område</translation>
+        <translation>Tillåt att komponentavtrycket flyttas genom att klicka inom polygonens område</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/drawfootprintpolygontoolbar.slint" line="41"/>
@@ -18473,7 +18473,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="43"/>
         <source>Exposures</source>
-        <translation>Exponeringar</translation>
+        <translation>Lödmasköppningar</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/drawfootprintzonetoolbar.slint" line="44"/>
@@ -18525,12 +18525,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/sym/drawsymbolpolygontoolbar.slint" line="110"/>
         <source>Grab Area</source>
-        <translation>Greppområde</translation>
+        <translation>Greppyta</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/sym/drawsymbolpolygontoolbar.slint" line="111"/>
         <source>Allow grabbing the symbol within the polygon&apos;s area</source>
-        <translation>Tillåt att symbolen markeras inom polygonens område</translation>
+        <translation>Tillåt att symbolen flyttas genom att klicka inom polygonens område</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/sym/drawsymbolpolygontoolbar.slint" line="40"/>
@@ -18550,7 +18550,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/sym/drawsymbolpolygontoolbar.slint" line="99"/>
         <source>Fill the polygon with its outline color (only when closed)</source>
-        <translation>Fyll polygonen med dess konturfärg (endast när den är stängd)</translation>
+        <translation>Fyll polygonen med konturfärgen (endast när den är sluten)</translation>
     </message>
 </context>
 <context>
@@ -18558,7 +18558,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="157"/>
         <source>Via Outer Diameter</source>
-        <translation>Vians ytterdiameter</translation>
+        <translation>Viahålets ytterdiameter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="193"/>
@@ -18568,7 +18568,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="194"/>
         <source>Show a circle around the cursor sized to the current net&apos;s copper clearance while drawing</source>
-        <translation>Visa en cirkel runt markören med det aktuella nätets kopparavstånd medan du ritar</translation>
+        <translation>Visa en cirkel runt pekaren med det aktuella nätets kopparavstånd när du ritar</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="37"/>
@@ -18585,7 +18585,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="74"/>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="134"/>
         <source>Saves the entered value in the board design rules as default value</source>
-        <translation>Sparar det angivna värdet som standardvärde i kretskortets konstruktionsregler</translation>
+        <translation>Sparar det angivna värdet som standard i kretskortets konstruktionsregler</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="83"/>
@@ -18597,12 +18597,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="84"/>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="144"/>
         <source>Saves the entered value as default value for the current net class</source>
-        <translation>Sparar det angivna värdet som standardvärde för den aktuella nettoklassen</translation>
+        <translation>Sparar det angivna värdet som standard för den aktuella nätklassen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/drawtracetoolbar.slint" line="97"/>
         <source>Via Drill Diameter</source>
-        <translation>Vians borrdiameter</translation>
+        <translation>Borrdiameter för viahål</translation>
     </message>
 </context>
 <context>
@@ -18651,7 +18651,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/messagebanners.slint" line="142"/>
         <source>This library element has been duplicated. Mark it as deprecated?</source>
-        <translation>Detta bibliotekselement har duplicerats. Vill du markera det som utfasat?</translation>
+        <translation>Det här bibliotekselementet har duplicerats. Vill du markera det som utfasat?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/messagebanners.slint" line="149"/>
@@ -18674,7 +18674,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/messagebanners.slint" line="182"/>
         <source>The files have been modified on disk. It is recommended to close and reopen this tab to see the modifications.</source>
-        <translation>Filerna har modifierats på disken. Det rekommenderas att stänga och öppna den här fliken igen för att se ändringarna.</translation>
+        <translation>Filerna har ändrats på disken. Stäng och öppna fliken igen för att se ändringarna.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/messagebanners.slint" line="190"/>
@@ -18689,7 +18689,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/messagebanners.slint" line="198"/>
         <source>Discard modifications (if any) and reload the modified files from disk</source>
-        <translation>Kasta eventuella ändringar och läs in de ändrade filerna från disken igen</translation>
+        <translation>Kasta eventuella ändringar och läs in filerna från disken igen</translation>
     </message>
 </context>
 <context>
@@ -18718,17 +18718,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/graphicslayerspanel.slint" line="149"/>
         <source>Top Layers</source>
-        <translation>Lager på ovansidan</translation>
+        <translation>Lager på kortets ovansida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/graphicslayerspanel.slint" line="160"/>
         <source>Bottom Layers</source>
-        <translation>Lager på undersidan</translation>
+        <translation>Lager på kortets undersida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/graphicslayerspanel.slint" line="171"/>
         <source>Top + Bottom Layers</source>
-        <translation>Lager på ovan- och undersidan</translation>
+        <translation>Lager på kortets ovan- och undersida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/graphicslayerspanel.slint" line="182"/>
@@ -18738,7 +18738,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/graphicslayerspanel.slint" line="193"/>
         <source>Hide All</source>
-        <translation>Göm alla</translation>
+        <translation>Dölj alla</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/graphicslayerspanel.slint" line="204"/>
@@ -18756,7 +18756,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/widgets/alignmentselector.slint" line="46"/>
         <source>Align Center</source>
-        <translation>Rikta in mitten</translation>
+        <translation>Centrera</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/widgets/alignmentselector.slint" line="47"/>
@@ -18769,7 +18769,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/api/helpers.slint" line="212"/>
         <source>Electrical Rule Check</source>
-        <translation>Kontroll av elektriska regler</translation>
+        <translation>Elektrisk regelkontroll</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/api/helpers.slint" line="214"/>
@@ -18789,7 +18789,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/api/helpers.slint" line="220"/>
         <source>Package Category Check</source>
-        <translation>Kontroll av kapslingskategori</translation>
+        <translation>Kontroll av paketkategori</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/api/helpers.slint" line="222"/>
@@ -18822,7 +18822,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/homepanel.slint" line="226"/>
         <source>Quick Access</source>
-        <translation>Snabb åtkomst</translation>
+        <translation>Snabbåtkomst</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/homepanel.slint" line="246"/>
@@ -18835,7 +18835,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/hometab.slint" line="135"/>
         <source>Support the LibrePCB project with a donation to keep the development and maintenance ongoing ‒ Thank you!</source>
-        <translation>Stöd LibrePCB-projektet med en donation så att utvecklingen och underhållet kan fortsätta ‒ tack!</translation>
+        <translation>Stöd LibrePCB-projektet med en donation så att utvecklingen och underhållet kan fortsätta – tack!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/hometab.slint" line="38"/>
@@ -18855,7 +18855,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/hometab.slint" line="81"/>
         <source>User Manual &amp; Getting Started Guide</source>
-        <translation>Användarhandbok och kom igång-guide</translation>
+        <translation>Användarhandbok och introduktionsguide</translation>
     </message>
 </context>
 <context>
@@ -18930,7 +18930,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/librariespanel.slint" line="665"/>
         <source>Some libraries marked for uninstallation are currently not available for installation, thus their deletion will be non-reversible!</source>
-        <translation>Vissa bibliotek som är markerade för avinstallation är för närvarande inte tillgängliga för installation, så deras radering kommer inte att kunna återställas!</translation>
+        <translation>Vissa bibliotek som markerats för avinstallation kan inte installeras just nu. Därför går det inte att ångra borttagningen!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/librariespanel.slint" line="665"/>
@@ -18940,7 +18940,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/librariespanel.slint" line="681"/>
         <source>Apply</source>
-        <translation>Tillämpa</translation>
+        <translation>Verkställ</translation>
     </message>
     <message numerus="yes">
         <location filename="libs/librepcb/ui/library/librariespanel.slint" line="681"/>
@@ -18983,12 +18983,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/librariespanel.slint" line="432"/>
         <source>No remote part libraries are currently installed. To get parts like resistors, LEDs, microcontrollers etc., choose some libraries to be downloaded from the internet.</source>
-        <translation>Inga externa komponentbibliotek är installerade. Välj bibliotek att hämta från internet för att få tillgång till delar som motstånd, lysdioder och mikrokontroller.</translation>
+        <translation>Inga externa komponentbibliotek är installerade. Välj bibliotek att hämta från internet för att få tillgång till komponenter som motstånd, lysdioder och mikrokontroller.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/librariespanel.slint" line="444"/>
         <source>No local libraries exist in this workspace. In order to create your own parts, add a new local library first with the button above.</source>
-        <translation>Det finns inga lokala bibliotek i den här arbetsytan. För att skapa dina egna delar, lägg till ett nytt lokalt bibliotek först med knappen ovan.</translation>
+        <translation>Det finns inga lokala bibliotek i arbetsytan. Om du vill skapa egna bibliotekselement lägger du först till ett lokalt bibliotek med knappen ovan.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/librariespanel.slint" line="455"/>
@@ -19039,7 +19039,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/lib/librarytab.slint" line="337"/>
         <source>Import %1 Libraries</source>
-        <translation>Importera %1-bibliotek</translation>
+        <translation>Importera %1 bibliotek</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/lib/librarytab.slint" line="350"/>
@@ -19093,7 +19093,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/lib/librarytab.slint" line="204"/>
         <source>Check this if this library should no longer be used.</source>
-        <translation>Markera detta om det här biblioteket inte längre ska användas.</translation>
+        <translation>Markera om biblioteket inte längre ska användas.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/lib/librarytab.slint" line="254"/>
@@ -19223,7 +19223,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/lib/librarytab.slint" line="476"/>
         <source>Copy library element(s) to another library while keeping all UUIDs, e.g. for overriding a read-only element</source>
-        <translation>Kopiera bibliotekselement till ett annat bibliotek samtidigt som du behåller alla UUID, t.ex. för att åsidosätta ett skrivskyddat element</translation>
+        <translation>Kopiera bibliotekselement till ett annat bibliotek och behåll alla UUID:n, till exempel för att åsidosätta ett skrivskyddat element</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/lib/librarytab.slint" line="483"/>
@@ -19256,7 +19256,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/librariespanel.slint" line="47"/>
         <source>Are you really sure to remove &apos;%1&apos;?</source>
-        <translation>Är du verkligen säker på att ta bort &apos;%1&apos;?</translation>
+        <translation>Vill du verkligen ta bort %1?</translation>
     </message>
 </context>
 <context>
@@ -19339,7 +19339,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/mainmenubar.slint" line="1173"/>
         <source>Close the currently opened package</source>
-        <translation>Stäng det för närvarande öppnade paketet</translation>
+        <translation>Stäng det öppna paketet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/mainmenubar.slint" line="1183"/>
@@ -19349,7 +19349,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/mainmenubar.slint" line="1184"/>
         <source>Discard all modifications and reload the currently opened package from disk</source>
-        <translation>Kasta alla ändringar och ladda om det öppna paketet från disken</translation>
+        <translation>Kasta alla ändringar och läs in det öppna paketet från disken igen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/mainmenubar.slint" line="1214"/>
@@ -19459,7 +19459,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/mainmenubar.slint" line="213"/>
         <source>Manually download an existing library from the Internet</source>
-        <translation>Ladda ner ett befintligt bibliotek manuellt från Internet</translation>
+        <translation>Hämta ett befintligt bibliotek manuellt från internet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/mainmenubar.slint" line="351"/>
@@ -19663,17 +19663,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="231"/>
         <source>Finished the PCB design? Let it manufacture by one of our fabrication partners - easy, safe and fast!</source>
-        <translation>Är du klar med kortkonstruktionen? Låt en av våra tillverkningspartner tillverka kortet snabbt och säkert!</translation>
+        <translation>Är du klar med kretskortsdesignen? Låt en av våra tillverkningspartner tillverka kortet – enkelt, tryggt och snabbt!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="239"/>
         <source>Electrical Rule Check</source>
-        <translation>Kontroll av elektriska regler</translation>
+        <translation>Elektrisk regelkontroll</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="249"/>
         <source>Design Rule Check</source>
-        <translation>Designregelkontroll</translation>
+        <translation>Konstruktionsregelkontroll</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="289"/>
@@ -19693,7 +19693,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="361"/>
         <source>This tool helps you to quickly and easily get your designed PCB manufactured. The project directory will be exported to a *.lppz archive and uploaded to the API server configured in your workspace settings. Afterwards you can continue the order process in the web browser, e.g. to choose the preferred manufacturing partner. Just try it!</source>
-        <translation>Detta verktyg hjälper dig att snabbt och enkelt få ditt designade kretskort tillverkat. Projektkatalogen kommer att exporteras till ett *.lppz-arkiv och laddas upp till API-servern som konfigurerats i dina arbetsytainställningar. Efteråt kan du fortsätta beställningsprocessen i webbläsaren, t.ex. att välja den föredragna tillverkningspartnern. Bara prova!</translation>
+        <translation>Det här verktyget hjälper dig att beställa tillverkning av ditt kretskort snabbt och enkelt. Projektmappen exporteras till ett *.lppz-arkiv och skickas till API-servern som har angetts i arbetsytans inställningar. Sedan kan du fortsätta beställningen i webbläsaren, till exempel genom att välja tillverkare. Prova!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="366"/>
@@ -19716,7 +19716,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="41"/>
         <source>Running...</source>
-        <translation>Kör...</translation>
+        <translation>Pågår...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="43"/>
@@ -19741,7 +19741,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="91"/>
         <source>No board selected</source>
-        <translation>Inget PCB valt</translation>
+        <translation>Inget kretskort har valts</translation>
     </message>
 </context>
 <context>
@@ -19811,7 +19811,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/dev/devicedependencycards.slint" line="225"/>
         <source>Failed to load package</source>
-        <translation>Det gick inte att ladda paketet</translation>
+        <translation>Det gick inte att läsa in paketet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/dev/devicedependencycards.slint" line="226"/>
@@ -19924,7 +19924,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagepadlistview.slint" line="184"/>
         <source>This package contains no pads (yet).</source>
-        <translation>Paketet innehåller inga lödytor ännu.</translation>
+        <translation>Paketet innehåller inga lödöar ännu.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagepadlistview.slint" line="88"/>
@@ -19937,17 +19937,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="268"/>
         <source>Add all (potentially solderable) package pads which are electrically independent, no matter if they actually have an electrical function in a particular part.</source>
-        <translation>Lägg till alla (potentiellt lödbara) lödytor i paketet som är elektriskt oberoende, oavsett om de har en elektrisk funktion i den aktuella delen.</translation>
+        <translation>Lägg till alla elektriskt oberoende lödöar i paketet som kan lödas, oavsett om de har någon elektrisk funktion i den aktuella komponenten.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="269"/>
         <source>For example, a thermal pad should be listed here, even though it may not have an electrical function.</source>
-        <translation>En termisk lödö bör till exempel listas här även om den saknar elektrisk funktion.</translation>
+        <translation>En värmeavledande lödö bör till exempel läggas till här även om den saknar elektrisk funktion.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="270"/>
         <source>Once the package is finished, it is *not* possible anymore to add or remove pads.</source>
-        <translation>När kapslingen är klar går det *inte* längre att lägga till eller ta bort lödöar.</translation>
+        <translation>När paketet är färdigt går det *inte* längre att lägga till eller ta bort lödöar.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="276"/>
@@ -19962,7 +19962,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="292"/>
         <source>Pad name (may contain ranges like \&quot;1..5\&quot;)</source>
-        <translation>Lödytenamn (kan innehålla intervall som \\&quot;1..5\\&quot;)</translation>
+        <translation>Lödöns namn (kan innehålla intervall som \&quot;1..5\&quot;)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="340"/>
@@ -20088,7 +20088,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/metadatawidgets.slint" line="427"/>
         <source>PCB Design Rules:</source>
-        <translation>Konstruktionsregler för PCB:</translation>
+        <translation>Konstruktionsregler för kretskort:</translation>
     </message>
 </context>
 <context>
@@ -20129,17 +20129,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="286"/>
         <source>All components from the schematics have been added to the board. To add more components to the board, add them to the schematics first which will make them appearing here for placement.</source>
-        <translation>Alla komponenter från schemat har lagts till kretskortet. För att lägga till fler komponenter till PCB, lägg till dem i schemat först, vilket gör att de visas här för placering.</translation>
+        <translation>Alla komponenter från schemat har lagts till på kretskortet. Om du vill lägga till fler komponenter på kortet måste du först lägga till dem i schemat. Då visas de här så att du kan placera dem.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="321"/>
         <source>No device or package found</source>
-        <translation>Ingen enhet eller paket hittades</translation>
+        <translation>Ingen enhet eller kapsling hittades</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="336"/>
         <source>No compatible device was found for the selected component. Please install a library providing a suitable device or create a new device on your own in a local library.</source>
-        <translation>Ingen kompatibel enhet hittades för den valda komponenten. Installera ett bibliotek som tillhandahåller en lämplig enhet eller skapa en ny enhet på egen hand i ett lokalt bibliotek.</translation>
+        <translation>Ingen kompatibel enhet hittades för den valda komponenten. Installera ett bibliotek med en lämplig enhet eller skapa en egen i ett lokalt bibliotek.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="345"/>
@@ -20164,7 +20164,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="425"/>
         <source>Interactively place the component with the selected device &amp; footprint on the board</source>
-        <translation>Placera komponenten interaktivt med vald enhet och valt kapslingsmönster på kretskortet</translation>
+        <translation>Placera komponenten interaktivt på kretskortet med den valda enheten och det valda landmönstret</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="436"/>
@@ -20174,7 +20174,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="437"/>
         <source>Automatically add all components of the same kind to the board, using the currently selected device &amp; footprint</source>
-        <translation>Lägg automatiskt till alla komponenter av samma typ på kretskortet med den valda enheten och det valda kapslingsmönstret</translation>
+        <translation>Lägg automatiskt till alla komponenter av samma typ på kretskortet med den valda enheten och det valda landmönstret</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="445"/>
@@ -20184,7 +20184,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="446"/>
         <source>Automatically add all components to the board, guessing their device &amp; footprint (not recommended)</source>
-        <translation>Lägg automatiskt till alla komponenter på kretskortet genom att gissa enhet och kapslingsmönster (rekommenderas inte)</translation>
+        <translation>Lägg automatiskt till alla komponenter på kretskortet genom att gissa enhet och landmönster (rekommenderas inte)</translation>
     </message>
 </context>
 <context>
@@ -20228,7 +20228,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/library/projectlibrarytab.slint" line="266"/>
         <source>Waiting for rescan...</source>
-        <translation>Väntar på omsökning...</translation>
+        <translation>Väntar på ny genomsökning...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/library/projectlibrarytab.slint" line="268"/>
@@ -20281,7 +20281,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/library/projectlibrarytab.slint" line="560"/>
         <source>Attention: Some elements will be downgraded due to a current limitation of the project library updater! Update your workspace libraries first to avoid this.</source>
-        <translation>Observera: Vissa element kommer att nedgraderas på grund av en aktuell begränsning av projektbiblioteksuppdateringen! Uppdatera dina arbetsytabibliotek först för att undvika detta.</translation>
+        <translation>Observera: Vissa element kommer att nedgraderas på grund av en begränsning i den aktuella projektbiblioteksuppdateringen! Uppdatera först biblioteken i arbetsytan för att undvika detta.</translation>
     </message>
 </context>
 <context>
@@ -20294,7 +20294,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/homepanel.slint" line="70"/>
         <source>Pin to Quick Access</source>
-        <translation>Fäst till snabbåtkomst</translation>
+        <translation>Fäst i snabbåtkomst</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/homepanel.slint" line="70"/>
@@ -20304,7 +20304,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/homepanel.slint" line="78"/>
         <source>Pin/unpin the project to the quick access</source>
-        <translation>Fäst eller lossa projektet i snabbåtkomsten</translation>
+        <translation>Fäst eller lossa projektet i snabbåtkomstlistan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/homepanel.slint" line="89"/>
@@ -20386,7 +20386,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rulecheckpanel.slint" line="184"/>
         <source>Trigger the checks again to refresh the messages.</source>
-        <translation>Aktivera kontrollerna igen för att uppdatera meddelandena.</translation>
+        <translation>Kör kontrollerna igen för att uppdatera meddelandena.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rulecheckpanel.slint" line="214"/>
@@ -20406,7 +20406,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rulecheckpanel.slint" line="271"/>
         <source>These settings are stored in the currently opened package and don&apos;t affect other packages.</source>
-        <translation>Dessa inställningar lagras i det för närvarande öppnade paketet och påverkar inte andra paket.</translation>
+        <translation>Dessa inställningar lagras i det öppna paketet och påverkar inte andra paket.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rulecheckpanel.slint" line="282"/>
@@ -20421,7 +20421,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rulecheckpanel.slint" line="293"/>
         <source>Reduce it for packages with very small pitch</source>
-        <translation>Minska värdet för paket med mycket litet delningsmått</translation>
+        <translation>Minska värdet för paket med mycket litet rastermått</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rulecheckpanel.slint" line="317"/>
@@ -20467,7 +20467,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/schematic/schematictab.slint" line="166"/>
         <source>In order to add components to this schematic, you first need to install some part libraries or create parts by yourself in your own library.</source>
-        <translation>För att lägga till komponenter i schemat måste du först installera komponentbibliotek eller skapa egna delar i ditt bibliotek.</translation>
+        <translation>Om du vill lägga till komponenter i schemat måste du först installera komponentbibliotek eller skapa komponenter i ett eget bibliotek.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/schematic/schematictab.slint" line="172"/>
@@ -20477,7 +20477,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/schematic/schematictab.slint" line="186"/>
         <source>Learn how to create parts by yourself</source>
-        <translation>Lär dig skapa egna delar</translation>
+        <translation>Lär dig att skapa egna komponenter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/schematic/schematictab.slint" line="205"/>
@@ -20576,7 +20576,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
         <source>scroll up/down on hover</source>
-        <translation>rulla upp eller ned när pekaren hålls över</translation>
+        <translation>rulla upp eller ned när pekaren hålls över rutnätet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/statusbar.slint" line="334"/>
@@ -20594,7 +20594,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/sym/symboltab.slint" line="388"/>
         <source>It is recommended to start drawing a new symbol by adding all pins. Especially for larger symbols, the fastest way to do so is to import them from a datasheet or any other documentation of the part.</source>
-        <translation>Det rekommenderas att börja rita en ny symbol genom att lägga till alla stift. Speciellt för större symboler är det snabbaste sättet att importera dem från ett datablad eller någon annan dokumentation av delen.</translation>
+        <translation>Vi rekommenderar att du börjar rita en ny symbol genom att lägga till alla stift. För större symboler går det snabbast att importera stiften från ett datablad eller annan dokumentation för komponenten.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/sym/symboltab.slint" line="394"/>
@@ -20643,7 +20643,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/widgets/toolbutton.slint" line="103"/>
         <source>right-click for menu</source>
-        <translation>högerklicka för meny</translation>
+        <translation>högerklicka för att visa menyn</translation>
     </message>
 </context>
 <context>
@@ -20690,7 +20690,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/widgets/alignmentselector.slint" line="84"/>
         <source>Align Bottom</source>
-        <translation>Justera nederkant</translation>
+        <translation>Justera mot nederkanten</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/widgets/alignmentselector.slint" line="85"/>
@@ -20700,7 +20700,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/widgets/alignmentselector.slint" line="86"/>
         <source>Align Top</source>
-        <translation>Justera överkant</translation>
+        <translation>Justera mot överkanten</translation>
     </message>
 </context>
 <context>
@@ -20721,7 +20721,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/windowsection.slint" line="309"/>
         <source>Close Section</source>
-        <translation>Stäng sektion</translation>
+        <translation>Stäng avsnitt</translation>
     </message>
 </context>
 <context>
@@ -20744,7 +20744,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/homepanel.slint" line="180"/>
         <source>Pin/unpin the project to the quick access</source>
-        <translation>Fäst eller lossa projektet i snabbåtkomsten</translation>
+        <translation>Fäst eller lossa projektet i snabbåtkomstlistan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/homepanel.slint" line="193"/>
