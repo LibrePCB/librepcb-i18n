@@ -6369,7 +6369,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="347"/>
         <source>Finished with %1 message(s)!</source>
         <comment>Count of messages</comment>
-        <translation><numerusform>Slutfört med %1 meddelande!</numerusform><numerusform>Klart! Antal meddelanden: %1.</numerusform></translation>
+        <translation><numerusform>Klart med %1 meddelande!</numerusform><numerusform>Klart med %1 meddelanden!</numerusform></translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/board/drc/boarddesignrulecheck.cpp" line="358"/>
@@ -8070,7 +8070,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message numerus="yes">
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1838"/>
         <source>Total length of %n trace segment(s): %2 mm / %3 in</source>
-        <translation><numerusform>Total längd för %n ledarsegment: %2 mm / %3 tum</numerusform><numerusform>Total längd för %n ledarsegment: %2 mm / %3 tum</numerusform></translation>
+        <translation><numerusform>Sammanlagd längd för %n ledningsbanesegment: %2 mm / %3 tum</numerusform><numerusform>Sammanlagd längd för %n ledningsbanesegment: %2 mm / %3 tum</numerusform></translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1846"/>
@@ -13289,7 +13289,7 @@ Vill du verkligen stänga det?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/kicadlibraryimportwizard/kicadlibraryimportwizardpage_setoptions.ui" line="172"/>
         <source>&lt;b&gt;Attention:&lt;/b&gt; The import cannot be undone (except by manually removing the imported elements)!</source>
-        <translation>&lt;b&gt;OBS:&lt;/b&gt; Importen går inte att ångra utan att de importerade elementen tas bort manuellt!</translation>
+        <translation>&lt;b&gt;Varning:&lt;/b&gt; Importen kan inte ångras (de importerade elementen måste i så fall tas bort manuellt)!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/kicadlibraryimportwizard/kicadlibraryimportwizardpage_setoptions.cpp" line="60"/>
@@ -13353,7 +13353,7 @@ Vill du verkligen stänga det?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/librariesmodel.cpp" line="76"/>
         <source>Looking for library updates...</source>
-        <translation>Letar efter biblioteksuppdateringar...</translation>
+        <translation>Söker efter biblioteksuppdateringar...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/librariesmodel.cpp" line="263"/>
@@ -13460,7 +13460,7 @@ Vill du spara dem innan du stänger det?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/libraryeditortab.cpp" line="200"/>
         <source>User name not set</source>
-        <translation>Användarnamn inte angivet</translation>
+        <translation>Användarnamn saknas</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/libraryeditortab.cpp" line="201"/>
@@ -13525,7 +13525,7 @@ Vill du spara dem innan du stänger det?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/lib/librarytab.cpp" line="739"/>
         <source>Invalid Parent</source>
-        <translation>Ogiltig förälder</translation>
+        <translation>Ogiltig överordnad kategori</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/lib/librarytab.cpp" line="1049"/>
@@ -13540,31 +13540,31 @@ Vill du spara dem innan du stänger det?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/lib/librarytab.cpp" line="1067"/>
         <source>Note: This operation cannot be easily undone, except by opening the destination library and moving the library elements back the same way.</source>
-        <translation>Obs: Denna operation kan inte enkelt ångras, förutom genom att öppna destinationsbiblioteket och flytta tillbaka bibliotekselementen på samma sätt.</translation>
+        <translation>Obs: Åtgärden är svår att ångra. Du måste öppna målbiblioteket och flytta tillbaka bibliotekselementen på samma sätt.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/lib/librarytab.cpp" line="1073"/>
         <source>Important: This operation copies the selected library elements while retaining their UUIDs, so they must not be modified to represent a different part afterwards. The main purpose of this operation is to override library elements from a read-only library with minor adjustments, which is only possible in local, writable libraries.</source>
-        <translation>Viktigt: Denna operation kopierar de valda bibliotekselementen samtidigt som deras UUID behålls, så de får inte modifieras för att representera en annan del efteråt. Huvudsyftet med denna operation är att åsidosätta bibliotekselement från ett skrivskyddat bibliotek med mindre justeringar, vilket endast är möjligt i lokala, skrivbara bibliotek.</translation>
+        <translation>Viktigt: De valda bibliotekselementen kopieras med sina UUID:er. Ändra dem därför inte så att de representerar en annan artikel. Den här funktionen är främst avsedd för att göra mindre ändringar i bibliotekselement från ett skrivskyddat bibliotek. Det går bara i lokala bibliotek som du kan ändra.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/lib/librarytab.cpp" line="1083"/>
         <source>Move %1 Elements</source>
-        <translation>Flytta %1-element</translation>
+        <translation>Flytta %1 element</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/lib/librarytab.cpp" line="1133"/>
         <source>WARNING: Library elements must normally NOT be removed because this will break other elements which depend on this one! They should be just marked as deprecated instead.
 
 Are you still sure to delete the following library elements?</source>
-        <translation>VARNING: Bibliotekselement får normalt INTE tas bort eftersom detta kommer att bryta andra element som är beroende av detta! De bör bara markeras som utfasade i stället.
+        <translation>VARNING: Bibliotekselement bör normalt INTE tas bort, eftersom det kan göra att andra element som är beroende av dem slutar fungera! Markera dem i stället som utfasade.
 
-Är du fortfarande säker på att ta bort följande bibliotekselement?</translation>
+Vill du ändå ta bort följande bibliotekselement?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/lib/librarytab.cpp" line="1146"/>
         <source>This cannot be undone!</source>
-        <translation>Detta kan inte ångras!</translation>
+        <translation>Det går inte att ångra!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/lib/librarytab.cpp" line="1150"/>
@@ -13577,12 +13577,12 @@ Are you still sure to delete the following library elements?</source>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/lppzoutputjobwidget.ui" line="14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation>Formulär</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/lppzoutputjobwidget.ui" line="40"/>
         <source>Store a snapshot of the whole project as a *.lppz archive.</source>
-        <translation>Lagra en ögonblicksbild av hela projektet som ett *.lppz-arkiv.</translation>
+        <translation>Spara en ögonblicksbild av hela projektet som ett *.lppz-arkiv.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/lppzoutputjobwidget.ui" line="57"/>
@@ -13600,18 +13600,18 @@ Are you still sure to delete the following library elements?</source>
     <message>
         <location filename="libs/librepcb/editor/mainwindow.cpp" line="102"/>
         <source>Restore autosave backup?</source>
-        <translation>Återställa automatisk säkerhetskopia?</translation>
+        <translation>Återställ autosäkerhetskopian?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/mainwindow.cpp" line="103"/>
         <source>It seems that the application crashed the last time you opened this library element. Do you want to restore the last autosave backup?</source>
-        <translation>Det verkar som att programmet kraschade när du senast öppnade bibliotekselementet. Vill du återställa den senaste automatiska säkerhetskopian?</translation>
+        <translation>Det verkar som att programmet kraschade när du senast öppnade bibliotekselementet. Vill du återställa den senaste autosäkerhetskopian?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/mainwindow.cpp" line="123"/>
         <source>Copy</source>
         <comment>The noun (a copy of), not the verb (to copy)</comment>
-        <translation>Kopiera</translation>
+        <translation>Kopia</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/mainwindow.cpp" line="973"/>
@@ -13679,7 +13679,7 @@ Det kan återställas i dialogrutan för arbetsytans inställningar.</translatio
     <message>
         <location filename="libs/librepcb/editor/dialogs/movealigndialog.ui" line="32"/>
         <source>Reference Position (Top Left)</source>
-        <translation>Referensposition (överst till vänster)</translation>
+        <translation>Referensposition (övre vänstra hörnet)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/movealigndialog.ui" line="38"/>
@@ -13719,7 +13719,7 @@ Det kan återställas i dialogrutan för arbetsytans inställningar.</translatio
     <message>
         <location filename="libs/librepcb/editor/dialogs/movealigndialog.ui" line="131"/>
         <source>Pitch</source>
-        <translation>Avstånd</translation>
+        <translation>Delning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/movealigndialog.ui" line="155"/>
@@ -13747,7 +13747,7 @@ Det kan återställas i dialogrutan för arbetsytans inställningar.</translatio
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/netlistoutputjobwidget.ui" line="14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation>Formulär</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/netlistoutputjobwidget.ui" line="40"/>
@@ -13767,7 +13767,7 @@ Det kan återställas i dialogrutan för arbetsytans inställningar.</translatio
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/netlistoutputjobwidget.ui" line="84"/>
         <source>Boards:</source>
-        <translation>PCB:er:</translation>
+        <translation>Kort:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/netlistoutputjobwidget.ui" line="98"/>
@@ -13823,7 +13823,7 @@ Det kan återställas i dialogrutan för arbetsytans inställningar.</translatio
     <message>
         <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_eagleimport.ui" line="134"/>
         <source>Note that due to conceptual differences between EDA tools, migrations won&apos;t be perfect and you should review the result carefully. Whenever possible, creating a new project from scratch is preferred.</source>
-        <translation>Observera att på grund av konceptuella skillnader mellan EDA-verktyg kommer migreringarna inte att vara perfekta och du bör granska resultatet noggrant. När det är möjligt är det att föredra att skapa ett nytt projekt från början.</translation>
+        <translation>Observera att migreringen inte blir helt perfekt på grund av skillnader i arbetssätt mellan EDA-verktyg. Granska därför resultatet noga. Skapa helst ett nytt projekt från grunden när det går.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_eagleimport.cpp" line="69"/>
@@ -13853,7 +13853,7 @@ Det kan återställas i dialogrutan för arbetsytans inställningar.</translatio
     <message>
         <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_eagleimport.cpp" line="209"/>
         <source>Invalid file path(s).</source>
-        <translation>Ogiltig sökväg eller ogiltiga sökvägar.</translation>
+        <translation>En eller flera sökvägar är ogiltiga.</translation>
     </message>
     <message numerus="yes">
         <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_eagleimport.cpp" line="238"/>
@@ -13959,7 +13959,7 @@ För mer information om licensiering, klicka på den här ikonen.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="84"/>
         <source>None</source>
-        <translation>Inga</translation>
+        <translation>Ingen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="86"/>
@@ -14065,7 +14065,7 @@ För mer information om licensiering, klicka på den här ikonen.</translation>
     <message>
         <location filename="libs/librepcb/editor/library/org/organizationpcbdesignrulesmodel.cpp" line="201"/>
         <source>PCB Design Rules Name</source>
-        <translation>Namn på konstruktionsregler för PCB</translation>
+        <translation>Namn på PCB-designreglerna</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/org/organizationpcbdesignrulesmodel.cpp" line="202"/>
@@ -14096,7 +14096,7 @@ För mer information om licensiering, klicka på den här ikonen.</translation>
     <message>
         <location filename="libs/librepcb/editor/library/org/organizationtab.cpp" line="253"/>
         <source>Portable Network Graphics (*.png)</source>
-        <translation>Bärbar nätverksgrafik (*.png)</translation>
+        <translation>PNG-bild (*.png)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/org/organizationtab.cpp" line="259"/>
@@ -14126,7 +14126,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobhomewidget.cpp" line="58"/>
         <source>Output jobs allow you to generate any production data, documentation or other output files in a unified, reproducible way. Since their configuration is stored in the project, the complete output can even be generated headless with the &lt;a href=&quot;%1&quot;&gt;LibrePCB CLI&lt;/a&gt;.</source>
-        <translation>Utdatajobb låter dig generera produktionsdata, dokumentation eller andra utdatafiler på ett enhetligt, reproducerbart sätt. Eftersom deras konfiguration lagras i projektet, kan hela utdata till och med genereras huvudlöst med &lt;a href=&quot;%1&quot;&gt;LibrePCB CLI&lt;/a&gt;.</translation>
+        <translation>Med utdatajobb kan du skapa produktionsdata, dokumentation och andra utdatafiler på ett enhetligt och reproducerbart sätt. Eftersom inställningarna lagras i projektet kan du till och med skapa alla utdata utan grafiskt gränssnitt med &lt;a href=&quot;%1&quot;&gt;LibrePCB CLI&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobhomewidget.cpp" line="65"/>
@@ -14141,7 +14141,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobhomewidget.cpp" line="72"/>
         <source>Previously generated files which are not generated anymore will automatically be deleted!</source>
-        <translation>Tidigare genererade filer som inte genereras längre kommer automatiskt att raderas!</translation>
+        <translation>Filer som genererats tidigare men inte längre behövs tas automatiskt bort!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobhomewidget.cpp" line="75"/>
@@ -14207,12 +14207,12 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.ui" line="152"/>
         <source>Move selected job down</source>
-        <translation>Flytta valt jobb nedåt</translation>
+        <translation>Flytta det valda jobbet nedåt</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.ui" line="172"/>
         <source>Remove selected job</source>
-        <translation>Ta bort valt jobb</translation>
+        <translation>Ta bort det valda jobbet</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.ui" line="255"/>
@@ -14237,12 +14237,12 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="261"/>
         <source>New since LibrePCB 2.0: The fabrication output dialog has been removed in favor of the more powerful output jobs feature.</source>
-        <translation>Nytt sedan LibrePCB 2.0: Dialogrutan för tillverkningsutdata har tagits bort till förmån för de mer kraftfulla utdatajobben.</translation>
+        <translation>Nytt sedan LibrePCB 2.0: Dialogrutan för tillverkningsutdata har ersatts av den mer flexibla funktionen utdatajobb.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="265"/>
         <source>The project does not have a fabrication output job configured yet. At the bottom left of this dialog you can add one of the two pre-configured Gerber/Excellon output jobs and adjust it according your needs.</source>
-        <translation>Projektet har inte konfigurerat ett tillverkningsutdatajobb ännu. Längst ner till vänster i den här dialogrutan kan du lägga till ett av de två förkonfigurerade Gerber/Excellon-utdatajobben och justera det efter dina behov.</translation>
+        <translation>Projektet har ännu inget jobb för tillverkningsdata. Längst ner till vänster i dialogrutan kan du lägga till ett av de två förkonfigurerade jobben för Gerber/Excellon och anpassa det efter dina behov.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="271"/>
@@ -14252,7 +14252,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="276"/>
         <source>Since this project does not have any output jobs at all yet, you may even add a complete set of output jobs instead with the link at the bottom left. Just try it out!</source>
-        <translation>Eftersom det här projektet inte har några utdatajobb alls ännu, kan du till och med lägga till en komplett uppsättning utdatajobb i stället med länken längst ner till vänster. Bara prova!</translation>
+        <translation>Eftersom projektet ännu inte har några utdatajobb kan du i stället lägga till en komplett uppsättning via länken längst ner till vänster. Prova!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="281"/>
@@ -14262,12 +14262,12 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="290"/>
         <source>Discard Changes?</source>
-        <translation>Kassera ändringar?</translation>
+        <translation>Förkasta ändringar?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="291"/>
         <source>You made changes to output jobs which will be lost when closing the dialog. Are you sure to discard them?</source>
-        <translation>Du har gjort ändringar i utdatajobb som kommer att gå förlorade när du stänger dialogrutan. Är du säker på att kassera dem?</translation>
+        <translation>Du har ändrat utdatajobb som går förlorade när du stänger dialogrutan. Vill du kasta ändringarna?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="351"/>
@@ -14302,12 +14302,12 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="372"/>
         <source>Generic Default Settings (*.gbr)</source>
-        <translation>Generiska standardinställningar (*.gbr)</translation>
+        <translation>Allmänna standardinställningar (*.gbr)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="375"/>
         <source>Generic Default Settings (Protel Style)</source>
-        <translation>Generiska standardinställningar (Protel Style)</translation>
+        <translation>Allmänna standardinställningar (Protel-stil)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="427"/>
@@ -14327,7 +14327,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="520"/>
         <source>Are you sure to remove the following files?</source>
-        <translation>Är du säker på att ta bort följande filer?</translation>
+        <translation>Vill du verkligen ta bort följande filer?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="529"/>
@@ -14353,7 +14353,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="719"/>
         <source>Unknown job type. You may need a more recent LibrePCB version to modify this job.</source>
-        <translation>Okänd jobbtyp. Du kan behöva en nyare LibrePCB-version för att ändra det här jobbet.</translation>
+        <translation>Okänd jobbtyp. Du kan behöva en nyare version av LibrePCB för att ändra jobbet.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/outputjobsdialog.cpp" line="765"/>
@@ -14414,7 +14414,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/packagechooserdialog.cpp" line="206"/>
         <source>Could not load packages</source>
-        <translation>Det gick inte att ladda paket</translation>
+        <translation>Det gick inte att läsa in paketen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/packagechooserdialog.cpp" line="213"/>
@@ -14429,7 +14429,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/packagechooserdialog.cpp" line="257"/>
         <source>Invalid Selection</source>
-        <translation>Ogiltigt urval</translation>
+        <translation>Ogiltigt val</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/packagechooserdialog.cpp" line="258"/>
@@ -14599,7 +14599,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_renumberpads.cpp" line="76"/>
         <source>(press %1 for single-selection, %2 to change numbering mode, %3 to finish)</source>
-        <translation>(tryck på %1 för enstaka val, %2 för att ändra numreringsläge, %3 för att avsluta)</translation>
+        <translation>(tryck på %1 för att välja en lödö i taget, %2 för att ändra numreringsläge, %3 för att avsluta)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_renumberpads.cpp" line="81"/>
@@ -14682,7 +14682,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_select.cpp" line="1400"/>
         <source>No content (e.g. pads or documentation polygons) found to generate the package outline from. Please add at least the pads before invoking this command.</source>
-        <translation>Inget innehåll (t.ex. lödöar eller dokumentationspolygoner) hittades att skapa kapslingskonturen från. Lägg till åtminstone lödöarna innan du kör kommandot.</translation>
+        <translation>Hittade inget innehåll (t.ex. lödöar eller dokumentationspolygoner) som kan användas för att skapa kapslingskonturen. Lägg till åtminstone lödöarna innan du kör kommandot.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_select.cpp" line="1418"/>
@@ -14702,7 +14702,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/fsm/packageeditorstate_select.cpp" line="1527"/>
         <source>The courtyard can only be generated if there&apos;s a package outline polygon or circle, so that needs to be added first.</source>
-        <translation>Friområdet kan bara genereras om det finns en polygon eller cirkel som anger paketets kontur. Lägg därför till en sådan först.</translation>
+        <translation>Friområdet kan bara skapas om det finns en polygon eller cirkel som anger kapslingens kontur. Lägg därför till en sådan först.</translation>
     </message>
 </context>
 <context>
@@ -14725,7 +14725,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="294"/>
         <source>Failed to minify the provided STEP file, will keep the original as-is.</source>
-        <translation>Det gick inte att förminska den angivna STEP-filen. Originalet behålls oförändrat.</translation>
+        <translation>Det gick inte att minska filstorleken på den angivna STEP-filen. Originalfilen behålls oförändrad.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="297"/>
@@ -14818,7 +14818,7 @@ Vill du spara dem innan du stänger den?</translation>
         <location filename="libs/librepcb/editor/project/partinformationprovider.cpp" line="47"/>
         <source>Preview</source>
         <extracomment>Part lifecycle status. Please keep it very very short!</extracomment>
-        <translation>Förhandsgranska</translation>
+        <translation>Förhandsvisning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/partinformationprovider.cpp" line="49"/>
@@ -14884,7 +14884,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/partinformationtooltip.cpp" line="139"/>
         <source>This information is kindly provided by %1 through the LibrePCB&amp;nbsp;API, see details &lt;a href=&quot;%2&quot; style=&quot;color:black;&quot;&gt;here&lt;/a&gt;.</source>
-        <translation>Informationen tillhandahålls av %1 via LibrePCB&amp;nbsp;API, se detaljer &lt;a href=&quot;%2&quot; style=&quot;color:black;&quot;&gt;här&lt;/a&gt;.</translation>
+        <translation>Informationen tillhandahålls av %1 via LibrePCB&amp;nbsp;API. Se detaljer &lt;a href=&quot;%2&quot; style=&quot;color:black;&quot;&gt;här&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/partinformationtooltip.cpp" line="144"/>
@@ -14941,12 +14941,12 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/pickplaceoutputjobwidget.ui" line="14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation>Formulär</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/pickplaceoutputjobwidget.ui" line="40"/>
         <source>CSV pick&amp;place position file export for boards.</source>
-        <translation>Export av positionsfil för pick&amp;place i CSV-format för kretskort.</translation>
+        <translation>CSV-export av komponent&amp;placeringar på kretskort.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/pickplaceoutputjobwidget.ui" line="57"/>
@@ -14984,17 +14984,17 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/pickplaceoutputjobwidget.ui" line="211"/>
         <source>Output Top:</source>
-        <translation>Utdata, ovansida:</translation>
+        <translation>Utdata för ovansidan:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/pickplaceoutputjobwidget.ui" line="221"/>
         <source>Output Bottom:</source>
-        <translation>Utdata, undersida:</translation>
+        <translation>Utdata för undersidan:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/pickplaceoutputjobwidget.ui" line="231"/>
         <source>Output Combined:</source>
-        <translation>Sammanlagda utdata:</translation>
+        <translation>Kombinerad utdata:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/pickplaceoutputjobwidget.ui" line="247"/>
@@ -15009,7 +15009,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/pickplaceoutputjobwidget.ui" line="261"/>
         <source>Technologies:</source>
-        <translation>Teknik:</translation>
+        <translation>Tekniker:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/pickplaceoutputjobwidget.ui" line="270"/>
@@ -15158,7 +15158,7 @@ Vill du spara dem innan du stänger projektet?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="582"/>
         <source>New Sheet</source>
-        <translation>Nytt ark</translation>
+        <translation>Nytt blad</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="583"/>
@@ -15184,7 +15184,7 @@ Vill du spara dem innan du stänger projektet?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="651"/>
         <source>Board %1</source>
-        <translation>PCB %1</translation>
+        <translation>Kretskort %1</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="653"/>
@@ -15194,12 +15194,12 @@ Vill du spara dem innan du stänger projektet?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="664"/>
         <source>Copy Board</source>
-        <translation>Kopiera PCB</translation>
+        <translation>Kopiera kretskort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="664"/>
         <source>Add New Board</source>
-        <translation>Lägg till ny PCB</translation>
+        <translation>Lägg till nytt kretskort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="665"/>
@@ -15209,7 +15209,7 @@ Vill du spara dem innan du stänger projektet?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="694"/>
         <source>Remove board</source>
-        <translation>Ta bort PCB</translation>
+        <translation>Ta bort kretskort</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="695"/>
@@ -15222,7 +15222,7 @@ Vill du spara dem innan du stänger projektet?</translation>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/projectjsonoutputjobwidget.ui" line="14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation>Formulär</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/outputjobsdialog/projectjsonoutputjobwidget.ui" line="40"/>
@@ -15278,14 +15278,14 @@ p, li { white-space: pre-wrap; }
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Noto Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Denna dialogruta låter dig uppdatera alla projektbibliotekselement till den senaste versionen som finns i arbetsytans bibliotek.&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Så om du modifierade några bibliotekselement i arbetsytan, tillämpar denna uppdatering dessa ändringar även på projektet.&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;I den här dialogrutan kan du uppdatera alla projektbibliotekselement till den senaste versionen i arbetsytans bibliotek.&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Om du har ändrat bibliotekselement i arbetsytan överför uppdateraren även ändringarna till projektet.&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; Observera att denna uppdateringsfunktion för närvarande är mycket begränsad: &lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; - Projektet måste stängas under uppdateringsprocessen (projektet kommer att stängas automatiskt).&lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; - Partiella uppdateringar är inte möjliga. Antingen kommer alla eller inga bibliotekselement att uppdateras.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; - Brytande ändringar i bibliotekselement kan göra att uppdateringen misslyckas (dvs inga element kommer att uppdateras).&lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; - Uppdateringen kan inte ångras. Det rekommenderas att först skapa en säkerhetskopia av projektet!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Observera: Uppdateraren har för närvarande mycket begränsad funktionalitet:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;  - Projektet måste vara stängt medan det uppdateras (det stängs automatiskt).&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;  - Det går inte att uppdatera delar av biblioteket. Antingen uppdateras alla bibliotekselement eller inga.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;  - Ändringar i bibliotekselement som bryter bakåtkompatibiliteten kan göra att uppdateringen misslyckas (då uppdateras inga element).&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;  - Det går inte att ångra uppdateringen. Skapa därför en säkerhetskopia av projektet först!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/projectlibraryupdater/projectlibraryupdater.ui" line="60"/>
@@ -15340,7 +15340,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/workspace/projectlibraryupdater/projectlibraryupdater.cpp" line="142"/>
         <source>[SUCCESS] All library elements updated.</source>
-        <translation>[FRAMGÅNG] Alla bibliotekselement uppdaterade.</translation>
+        <translation>[LYCKADES] Alla bibliotekselement har uppdaterats.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/projectlibraryupdater/projectlibraryupdater.cpp" line="180"/>
@@ -15427,7 +15427,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/projectsetupdialog.ui" line="288"/>
         <source>Type name...</source>
-        <translation>Skriv namn...</translation>
+        <translation>Ange namn...</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/projectsetupdialog.ui" line="305"/>
@@ -15704,7 +15704,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_drawpolygon.cpp" line="200"/>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_drawpolygon.cpp" line="246"/>
         <source>Draw schematic polygon</source>
-        <translation>Rita schematisk polygon</translation>
+        <translation>Rita polygon i schemat</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_drawpolygon.cpp" line="216"/>
@@ -15731,7 +15731,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_drawwire.cpp" line="306"/>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_drawwire.cpp" line="647"/>
         <source>Could not apply the forced net name because &apos;%1&apos; is not a valid net name.</source>
-        <translation>Det gick inte att använda det tvingade nätnamnet eftersom &apos;%1&apos; inte är ett giltigt nätnamn.</translation>
+        <translation>Det gick inte att använda det angivna nätnamnet eftersom &apos;%1&apos; inte är ett giltigt nätnamn.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_drawwire.cpp" line="433"/>
@@ -15901,7 +15901,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
         <location filename="libs/librepcb/editor/dialogs/stroketextpropertiesdialog.ui" line="97"/>
         <location filename="libs/librepcb/editor/dialogs/stroketextpropertiesdialog.ui" line="118"/>
         <source>Auto</source>
-        <translation>Auto</translation>
+        <translation>Automatiskt</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/dialogs/stroketextpropertiesdialog.ui" line="106"/>
@@ -15964,7 +15964,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/library/sym/symbolchooserdialog.cpp" line="227"/>
         <source>Could not load symbols</source>
-        <translation>Det gick inte att ladda symboler</translation>
+        <translation>Det gick inte att läsa in symbolerna</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/sym/symbolchooserdialog.cpp" line="235"/>
@@ -15974,12 +15974,12 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/library/sym/symbolchooserdialog.cpp" line="253"/>
         <source>Could not load symbol</source>
-        <translation>Det gick inte att ladda symbolen</translation>
+        <translation>Det gick inte att läsa in symbolen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/sym/symbolchooserdialog.cpp" line="260"/>
         <source>Invalid Selection</source>
-        <translation>Ogiltigt urval</translation>
+        <translation>Ogiltigt val</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/library/sym/symbolchooserdialog.cpp" line="261"/>
@@ -16181,7 +16181,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.ui" line="206"/>
         <source>Mirror:</source>
-        <translation>Spegel:</translation>
+        <translation>Spegelvändning:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.ui" line="229"/>
@@ -16216,12 +16216,12 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="136"/>
         <source>Gate</source>
-        <translation>Port</translation>
+        <translation>Symbol</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="137"/>
         <source>Gate &apos;%1&apos;</source>
-        <translation>Logikport &apos;%1&apos;</translation>
+        <translation>Symbol &apos;%1&apos;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="181"/>
@@ -16246,12 +16246,12 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="229"/>
         <source>There is already a component with the name &apos;%1&apos; in the schematic. Do you want to swap their names?</source>
-        <translation>Det finns redan en komponent med namnet &apos;%1&apos; i schemat. Vill du byta deras namn?</translation>
+        <translation>Det finns redan en komponent med namnet &apos;%1&apos; i schemat. Vill du byta plats på deras namn?</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="235"/>
         <source>Name already in use</source>
-        <translation>Namn används redan</translation>
+        <translation>Namnet används redan</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="282"/>
@@ -16559,7 +16559,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="546"/>
         <source>Boards:</source>
-        <translation>PCB:er:</translation>
+        <translation>Kretskort:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="570"/>
@@ -16571,14 +16571,14 @@ Vill du spara dem innan du stänger den?</translation>
         <source>Preferred Languages:
 (Highest priority at top)</source>
         <translation>Föredragna språk:
-(Högsta prioritet överst)</translation>
+(Högst prioriterat överst)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="587"/>
         <source>Preferred Norms:
 (Highest priority at top)</source>
         <translation>Föredragna normer:
-(Högsta prioritet överst)</translation>
+(Högst prioriterat överst)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="622"/>
@@ -16608,7 +16608,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="799"/>
         <source>Internet Access</source>
-        <translation>Tillgång till Internet</translation>
+        <translation>Internetåtkomst</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="805"/>
@@ -16618,9 +16618,9 @@ Vill du spara dem innan du stänger den?</translation>
 To completely disable Internet access, just remove all entries.&lt;/p&gt;
 &lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;body&gt;
-&lt;p&gt;API-slutpunkter används för att komma åt onlinetjänster, till exempel för att ladda ner bibliotek från Internet.&lt;/p&gt;
-&lt;p&gt;Du kan lägga till vilken server som helst till denna lista som implementerar LibrePCB API. Den officiella LibrePCB-servern är &lt;a href=&quot;https://api.librepcb.org&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#007af4;&quot;&gt;https://api.librepcb.org&lt;/span&gt;&lt;/a&gt;.
-För att helt inaktivera internetåtkomst, ta bara bort alla poster.&lt;/p&gt;
+&lt;p&gt;API-slutpunkter används för att komma åt onlinetjänster, till exempel för att hämta bibliotek från internet.&lt;/p&gt;
+&lt;p&gt;Du kan lägga till valfri server som implementerar LibrePCB-API:et i listan. Den officiella LibrePCB-servern är &lt;a href=&quot;https://api.librepcb.org&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#007af4;&quot;&gt;https://api.librepcb.org&lt;/span&gt;&lt;/a&gt;.
+Ta bort alla poster om du vill inaktivera internetåtkomsten helt.&lt;/p&gt;
 &lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
@@ -16631,7 +16631,7 @@ För att helt inaktivera internetåtkomst, ta bara bort alla poster.&lt;/p&gt;
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="854"/>
         <source>&lt;p&gt;Allow the editors to automatically display live information about parts (lifecycle status, stock availability, price, ...) by requesting it from the configured API endpoints.&lt;/p&gt;&lt;p&gt;This may generate many API requests, especially while adding components to schematics.&lt;/p&gt;&lt;p&gt;If this feature is disabled, no such API requests are made (and no live information is displayed) without explicit user interaction.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Tillåt redigerarna att automatiskt visa aktuell information om delar (livscykelstatus, lagertillgänglighet, pris osv.) genom att hämta den från de konfigurerade API-slutpunkterna.&lt;/p&gt;&lt;p&gt;Detta kan generera många API-anrop, särskilt när komponenter läggs till i scheman.&lt;/p&gt;&lt;p&gt;Om funktionen är avstängd görs inga sådana anrop och ingen aktuell information visas utan att användaren uttryckligen begär det.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Tillåt redigerarna att automatiskt visa aktuell information om delar (livscykelstatus, lagertillgänglighet, pris osv.) genom att hämta den från de konfigurerade API-slutpunkterna.&lt;/p&gt;&lt;p&gt;Detta kan leda till många API-anrop, särskilt när komponenter läggs till i scheman.&lt;/p&gt;&lt;p&gt;Om funktionen är inaktiverad görs inga sådana anrop och ingen aktuell information visas om inte användaren uttryckligen begär det.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="857"/>
@@ -16657,7 +16657,7 @@ För att helt inaktivera internetåtkomst, ta bara bort alla poster.&lt;/p&gt;
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="162"/>
         <source>Click here to add a locale</source>
-        <translation>Klicka här för att lägga till ett språkområde</translation>
+        <translation>Klicka här för att lägga till en språkvariant</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="186"/>
@@ -16706,13 +16706,13 @@ För att helt inaktivera internetåtkomst, ta bara bort alla poster.&lt;/p&gt;
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="383"/>
         <source>None</source>
         <comment>Grid style</comment>
-        <translation>Inga</translation>
+        <translation>Ingen</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="385"/>
         <source>Dots</source>
         <comment>Grid style</comment>
-        <translation>Prickar</translation>
+        <translation>Punkter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="387"/>
@@ -16754,9 +16754,9 @@ För att helt inaktivera internetåtkomst, ta bara bort alla poster.&lt;/p&gt;
         <source>Are you sure to reset all settings to their default values?
 
 Attention: This will be applied immediately and cannot be undone!</source>
-        <translation>Är du säker på att du återställer alla inställningar till standardvärdena?
+        <translation>Är du säker på att du vill återställa alla inställningar till standardvärdena?
 
-Observera: Detta kommer att tillämpas omedelbart och kan inte ångras!</translation>
+Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="508"/>
