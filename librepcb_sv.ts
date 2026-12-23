@@ -101,7 +101,7 @@
     <message>
         <location filename="libs/librepcb/core/library/cmp/cmpsigpindisplaytype.h" line="95"/>
         <source>None (no text)</source>
-        <translation>Ingen text</translation>
+        <translation>Ingen (text saknas)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/library/cmp/cmpsigpindisplaytype.h" line="101"/>
@@ -338,7 +338,7 @@
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="318"/>
         <source>Package Outlines Top</source>
-        <translation>Ingen (ingen text)</translation>
+        <translation>Paketkonturer, ovansida</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/workspace/colorrole.cpp" line="324"/>
@@ -711,7 +711,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="308"/>
         <source>Tesselate the loaded STEP model to check if LibrePCB is able to render it. Reports failure (exit code = 1) if no content is detected.</source>
-        <translation>Tesselera den laddade STEP-modellen för att kontrollera om LibrePCB kan rendera den. Rapporterar fel (utgångskod = 1) om inget innehåll upptäcks.</translation>
+        <translation>Tessellera den laddade STEP-modellen för att kontrollera om LibrePCB kan rendera den. Rapporterar fel (utgångskod = 1) om inget innehåll upptäcks.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="313"/>
@@ -17447,7 +17447,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/board/board2dtab.slint" line="358"/>
         <source>Choose the desired footprint variant if there are multiple.</source>
-        <translation>Välj önskad variant av landmönstret om det finns flera.</translation>
+        <translation>Välj önskad variant av komponentavtrycket om det finns flera.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/board/board2dtab.slint" line="364"/>
@@ -20164,7 +20164,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="425"/>
         <source>Interactively place the component with the selected device &amp; footprint on the board</source>
-        <translation>Placera komponenten interaktivt på kretskortet med den valda enheten och det valda landmönstret</translation>
+        <translation>Placera komponenten interaktivt på kretskortet med den valda enheten och det valda komponentavtrycket</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="436"/>
@@ -20174,7 +20174,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="437"/>
         <source>Automatically add all components of the same kind to the board, using the currently selected device &amp; footprint</source>
-        <translation>Lägg automatiskt till alla komponenter av samma typ på kretskortet med den valda enheten och det valda landmönstret</translation>
+        <translation>Lägg automatiskt till alla komponenter av samma typ på kretskortet med den valda enheten och det valda komponentavtrycket</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="445"/>
@@ -20184,7 +20184,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/placedevicespanel.slint" line="446"/>
         <source>Automatically add all components to the board, guessing their device &amp; footprint (not recommended)</source>
-        <translation>Lägg automatiskt till alla komponenter på kretskortet genom att gissa enhet och landmönster (rekommenderas inte)</translation>
+        <translation>Lägg automatiskt till alla komponenter på kretskortet genom att gissa enhet och komponentavtryck (rekommenderas inte)</translation>
     </message>
 </context>
 <context>
