@@ -12456,143 +12456,143 @@ Attention: Curved slots are not supported in G85 mode (will raise an error).</so
 <context>
     <name>librepcb::editor::GuiApplication</name>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="193"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="207"/>
         <source>Older Application Version Used</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="194"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="208"/>
         <source>This workspace was already used with a newer version of LibrePCB. This is fine, just note that any changes in libraries and workspace settings won&apos;t be available in newer versions of LibrePCB.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="207"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="221"/>
         <source>No Libraries Installed</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="208"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="222"/>
         <source>This workspace does not contain any libraries, which are essential to create and modify projects. You should open the libraries panel to add some libraries.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="211"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="225"/>
         <source>Open Library Manager</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="228"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="242"/>
         <source>Application is Not Installed</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="229"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="243"/>
         <source>This application executable does not seem to be integrated into your desktop environment. If desired, install it now to allow opening LibrePCB projects through the file manager. Click the button for details, or do it from the preferences dialog at any time.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="233"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="247"/>
         <source>Install Desktop Integration</source>
         <translation>Installa l&apos;integrazione della scrivania </translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="256"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="270"/>
         <source>Light System Theme Detected</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="257"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="271"/>
         <source>LibrePCB now provides a light theme in addition to the dark theme. It has been activated automatically due to your operating system settings. If you like, you can switch back to the dark theme.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="260"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="274"/>
         <source>Use Dark Theme</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="274"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="288"/>
         <source>Scanning Libraries</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="275"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="289"/>
         <source>The internal libraries database is being updated. This may take a few minutes and in the mean time you might see outdated information about libraries.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="291"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="305"/>
         <source>Scanning Libraries Failed</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="292"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="306"/>
         <source>Clear Cache</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="381"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="425"/>
         <source>Workspace changed</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="382"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="426"/>
         <source>The chosen workspace will be used after restarting the application.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="410"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="454"/>
         <source>This downloads some example projects from the internet and copies them into the workspace to help you evaluating LibrePCB with real projects.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="414"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="458"/>
         <source>Once you don&apos;t need them anymore, just delete the examples directory to get rid of them.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="417"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="461"/>
         <source>Add Example Projects</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="458"/>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="592"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="502"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="636"/>
         <source>Restore autosave backup?</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="459"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="503"/>
         <source>It seems that the application crashed the last time you opened this library. Do you want to restore the last autosave backup?</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="497"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="541"/>
         <source>Failed to open library</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="545"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="589"/>
         <source>Could not create project</source>
         <translation>Impossibile creare il progetto</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="559"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="603"/>
         <source>Open Project</source>
         <translation>Apri Progetto</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="560"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="604"/>
         <source>LibrePCB project files (%1)</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="593"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="637"/>
         <source>It seems that the application crashed the last time you opened this project. Do you want to restore the last autosave backup?</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="668"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="712"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
@@ -13517,9 +13517,9 @@ Are you still sure to delete the following library elements?</source>
         <translation>Copia</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/mainwindow.cpp" line="973"/>
-        <location filename="libs/librepcb/editor/mainwindow.cpp" line="1241"/>
-        <location filename="libs/librepcb/editor/mainwindow.cpp" line="1269"/>
+        <location filename="libs/librepcb/editor/mainwindow.cpp" line="977"/>
+        <location filename="libs/librepcb/editor/mainwindow.cpp" line="1245"/>
+        <location filename="libs/librepcb/editor/mainwindow.cpp" line="1273"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
@@ -15474,6 +15474,54 @@ Afterwards the project library can be updated.</source>
     </message>
 </context>
 <context>
+    <name>librepcb::editor::RpcClientsModel</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="277"/>
+        <source>An external application, which identifies itself as &apos;%1&apos;, wants to connect to LibrePCB for the first time. Only accept this if you trust that application and the request was triggered by yourself.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="286"/>
+        <source>read</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="289"/>
+        <source>write</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="292"/>
+        <source>admin</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="298"/>
+        <source>Client requests %1 access to all projects.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="299"/>
+        <source>Client requests %1 access to the project &apos;%2&apos;.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="302"/>
+        <source>Client requests %1 access to all libraries.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="303"/>
+        <source>Client requests %1 access to the library &apos;%2&apos;.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="306"/>
+        <source>Client requests %1 access to remote libraries.</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
     <name>librepcb::editor::SchematicEditor</name>
     <message>
         <location filename="libs/librepcb/editor/project/schematic/schematiceditor.cpp" line="67"/>
@@ -16357,140 +16405,155 @@ Do you want to save them before closing it?</source>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="139"/>
-        <source>Desktop Integration:</source>
+        <source>Remote Control:</source>
         <translation type="unfinished"/>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="146"/>
+        <source>Desktop Integration:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="153"/>
         <source>Dismissed Messages:</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="178"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="185"/>
         <source>Seconds (0 = disable autosave)</source>
         <translation>Secondi (0 = disabilita il salvataggio automatico)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="187"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="194"/>
         <source>Use OpenGL Hardware Acceleration</source>
         <translation>Usa Accelerazione Hardware OpenGL </translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="201"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="209"/>
+        <source>EXPERIMENTAL: Enable Remote Procedure Call (RPC) Interface</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="228"/>
+        <source>Allows external applications (e.g. AI agents) to control LibrePCB.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="247"/>
         <source>Install...</source>
         <translation>Installa ...</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="208"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="254"/>
         <source>Uninstall...</source>
         <translation>Disinstalla ...</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="233"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="279"/>
         <source>Adds LibrePCB to the start menu and registers the *.lpp file extension.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="246"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="292"/>
         <source>Appearance</source>
         <translation>Aspetto</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="285"/>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="402"/>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="527"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="331"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="448"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="573"/>
         <source>Duplicate</source>
         <translation>Duplica</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="304"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="350"/>
         <source>Schematics:</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="311"/>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="364"/>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="477"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="357"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="410"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="523"/>
         <source>Modify (only for user-defined color schemes)</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="347"/>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="422"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="393"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="468"/>
         <source>Grid:</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="357"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="403"/>
         <source>Theme:</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="388"/>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="463"/>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="491"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="434"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="509"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="537"/>
         <source>Remove (only for user-defined color schemes)</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="510"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="556"/>
         <source>3D Views:</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="546"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="592"/>
         <source>Boards:</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="570"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="616"/>
         <source>Library</source>
         <translation>Libreria</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="579"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="625"/>
         <source>Preferred Languages:
 (Highest priority at top)</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="587"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="633"/>
         <source>Preferred Norms:
 (Highest priority at top)</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="622"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="668"/>
         <source>External Applications</source>
         <translation>Applicazioni esterne</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="675"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="721"/>
         <source>Custom command(s):</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="707"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="753"/>
         <source>You can add multiple commands to make the same settings working on multiple computers. LibrePCB will iterate through the list of commands until one of them succeeds. If none succeeds, the system&apos;s default application will be used.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="723"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="769"/>
         <source>Keyboard Shortcuts</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="788"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="834"/>
         <source>Type to filter...</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="799"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="845"/>
         <source>Internet Access</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="805"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="851"/>
         <source>&lt;html&gt;&lt;body&gt;
 &lt;p&gt;API endpoints are used to access online services, for example to download libraries from the Internet.&lt;/p&gt;
 &lt;p&gt;You can add any server to this list which implements the LibrePCB API. The official LibrePCB server is &lt;a href=&quot;https://api.librepcb.org&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#007af4;&quot;&gt;https://api.librepcb.org&lt;/span&gt;&lt;/a&gt;.
@@ -16499,17 +16562,17 @@ To completely disable Internet access, just remove all entries.&lt;/p&gt;
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="831"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="877"/>
         <source>Automatic Library Updates:</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="854"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="900"/>
         <source>&lt;p&gt;Allow the editors to automatically display live information about parts (lifecycle status, stock availability, price, ...) by requesting it from the configured API endpoints.&lt;/p&gt;&lt;p&gt;This may generate many API requests, especially while adding components to schematics.&lt;/p&gt;&lt;p&gt;If this feature is disabled, no such API requests are made (and no live information is displayed) without explicit user interaction.&lt;/p&gt;</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="857"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="903"/>
         <source>Auto-Fetch Live Part Information</source>
         <translation type="unfinished"/>
     </message>
@@ -16525,7 +16588,7 @@ To completely disable Internet access, just remove all entries.&lt;/p&gt;
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="149"/>
-        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="853"/>
+        <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.cpp" line="859"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
@@ -18786,6 +18849,24 @@ Attenzione: questo verrà applicato immediatamente e non può essere annullato!<
     </message>
 </context>
 <context>
+    <name>ui::LevelSelector</name>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="63"/>
+        <source>Read</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="75"/>
+        <source>Write</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="87"/>
+        <source>Admin</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
     <name>ui::LibrariesPanel</name>
     <message>
         <location filename="libs/librepcb/ui/library/librariespanel.slint" line="554"/>
@@ -20234,6 +20315,100 @@ Attenzione: questo verrà applicato immediatamente e non può essere annullato!<
     </message>
 </context>
 <context>
+    <name>ui::RequestPanel</name>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="162"/>
+        <source>Deny</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="171"/>
+        <source>Accept</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>ui::RpcClientItem</name>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="238"/>
+        <source>New Connection Request</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="254"/>
+        <source>Remove</source>
+        <translation>Elimina</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="256"/>
+        <source>Disconnect the client and remove its permissions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="275"/>
+        <source>Projects</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="284"/>
+        <source>Libraries</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="293"/>
+        <source>Remote Libraries</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="305"/>
+        <source>Permissions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="313"/>
+        <source>Allow requesting more permissions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="314"/>
+        <source>Allow the client to ask for more permissions when needed</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="323"/>
+        <source>Reset directory permissions (%1)</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="324"/>
+        <source>Remove the permissions granted for specific projects and libraries</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>ui::RpcClientsPopup</name>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="373"/>
+        <source>RPC Clients</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="382"/>
+        <source>Previous Client</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="402"/>
+        <source>Next Client</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="428"/>
+        <source>The remote procedure call (RPC) server allows external applications to control LibrePCB. This feature is enabled in the workspace settings, but no clients are connected yet.</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
     <name>ui::RuleCheckListItem</name>
     <message>
         <location filename="libs/librepcb/ui/rulecheckpanel.slint" line="104"/>
@@ -20444,18 +20619,23 @@ Attenzione: questo verrà applicato immediatamente e non può essere annullato!<
 <context>
     <name>ui::StatusBar</name>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="307"/>
         <source>Grid Interval</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="298"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="307"/>
         <source>scroll up/down on hover</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/statusbar.slint" line="334"/>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="343"/>
         <source>Grid Style</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/statusbar.slint" line="439"/>
+        <source>RPC Clients</source>
         <translation type="unfinished"/>
     </message>
 </context>
