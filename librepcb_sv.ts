@@ -555,7 +555,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="155"/>
         <source>Override the output base directory of jobs. If not set, the standard output directory from the project is used.</source>
-        <translation>Åsidosätt baskatalogen för jobbens utdata. Om ingen katalog anges används projektets ordinarie utdatalkatalog.</translation>
+        <translation>Åsidosätt baskatalogen för jobbens utdata. Om ingen katalog anges används projektets ordinarie utdatamapp.</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="157"/>
@@ -701,7 +701,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="295"/>
         <source>Export the contained footprint(s) to a graphical file. Supported file extensions: %1</source>
-        <translation>Exportera de ingående fotavtrycken till en bildfil. Filnamnstillägg som stöds: %1</translation>
+        <translation>Exportera de ingående kapslingsavtrycken till en bildfil. Filnamnstillägg som stöds: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="303"/>
@@ -1156,7 +1156,7 @@
     <message>
         <location filename="libs/librepcb/editor/workspace/desktopintegration.cpp" line="131"/>
         <source>To avoid troubles, only proceed if there are no other (installed) LibrePCB applications on this computer.</source>
-        <translation>Fortsätt bara om det inte finns några andra LibrePCB-program (installerade) på datorn, så undviker du problem.</translation>
+        <translation>Fortsätt bara om det inte finns några andra installerade LibrePCB-program på datorn, så undviker du problem.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/desktopintegration.cpp" line="144"/>
@@ -3668,7 +3668,7 @@ Det här urtaget ligger på lagret ”%1”, men det finns inte koppar på både
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1405"/>
         <source>Horizontal alignment: Right</source>
-        <translation>Horisontell inriktning: Höger</translation>
+        <translation>Horisontell justering: höger</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="1413"/>
@@ -6688,7 +6688,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="372"/>
         <source>Failed to export image &apos;%1&apos; due to unknown file extension. Supported extensions: %2</source>
-        <translation>Det gick inte att exportera bilden &apos;%1&apos; på grund av en okänd filändelse. Filändelser som stöds: %2</translation>
+        <translation>Det gick inte att exportera bilden ’%1’ på grund av ett okänt filnamnstillägg. Filnamnstillägg som stöds: %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="379"/>
@@ -6925,7 +6925,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/core/project/project.cpp" line="71"/>
         <source>The suffix of the project file must be &quot;lpp&quot;!</source>
-        <translation>Projektfilens filändelse måste vara &quot;lpp&quot;!</translation>
+        <translation>Projektfilens filnamnstillägg måste vara ”lpp”!</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/project/project.cpp" line="245"/>
