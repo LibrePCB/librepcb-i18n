@@ -15596,47 +15596,47 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="277"/>
         <source>An external application, which identifies itself as &apos;%1&apos;, wants to connect to LibrePCB for the first time. Only accept this if you trust that application and the request was triggered by yourself.</source>
-        <translation type="unfinished"/>
+        <translation>Ett externt program som identifierar sig som ”%1” vill ansluta till LibrePCB för första gången. Godkänn endast om du litar på programmet och själv startade begäran.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="286"/>
         <source>read</source>
-        <translation type="unfinished"/>
+        <translation>läsa</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="289"/>
         <source>write</source>
-        <translation type="unfinished"/>
+        <translation>skriva</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="292"/>
         <source>admin</source>
-        <translation type="unfinished"/>
+        <translation>administrera</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="298"/>
         <source>Client requests %1 access to all projects.</source>
-        <translation type="unfinished"/>
+        <translation>Klienten begär behörigheten %1 för alla projekt.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="299"/>
         <source>Client requests %1 access to the project &apos;%2&apos;.</source>
-        <translation type="unfinished"/>
+        <translation>Klienten begär behörigheten %1 för projektet ”%2”.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="302"/>
         <source>Client requests %1 access to all libraries.</source>
-        <translation type="unfinished"/>
+        <translation>Klienten begär behörigheten %1 för alla bibliotek.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="303"/>
         <source>Client requests %1 access to the library &apos;%2&apos;.</source>
-        <translation type="unfinished"/>
+        <translation>Klienten begär behörigheten %1 för biblioteket ”%2”.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="306"/>
         <source>Client requests %1 access to remote libraries.</source>
-        <translation type="unfinished"/>
+        <translation>Klienten begär behörigheten %1 för fjärrbibliotek.</translation>
     </message>
 </context>
 <context>
@@ -16525,7 +16525,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="139"/>
         <source>Remote Control:</source>
-        <translation type="unfinished"/>
+        <translation>Fjärrstyrning:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="146"/>
@@ -16550,12 +16550,12 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="209"/>
         <source>EXPERIMENTAL: Enable Remote Procedure Call (RPC) Interface</source>
-        <translation type="unfinished"/>
+        <translation>EXPERIMENTELLT: Aktivera gränssnittet för fjärrproceduranrop (RPC)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="228"/>
         <source>Allows external applications (e.g. AI agents) to control LibrePCB.</source>
-        <translation type="unfinished"/>
+        <translation>Låter externa program (till exempel AI-agenter) styra LibrePCB.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="247"/>
@@ -18978,17 +18978,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="63"/>
         <source>Read</source>
-        <translation type="unfinished"/>
+        <translation>Läs</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="75"/>
         <source>Write</source>
-        <translation type="unfinished"/>
+        <translation>Skriv</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="87"/>
         <source>Admin</source>
-        <translation type="unfinished"/>
+        <translation>Administrera</translation>
     </message>
 </context>
 <context>
@@ -19802,7 +19802,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="43"/>
         <source>Successful</source>
-        <translation>Lyckades</translation>
+        <translation>Lyckat</translation>
     </message>
     <message numerus="yes">
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="45"/>
@@ -20444,7 +20444,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="162"/>
         <source>Deny</source>
-        <translation type="unfinished"/>
+        <translation>Neka</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="171"/>
@@ -20457,7 +20457,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="238"/>
         <source>New Connection Request</source>
-        <translation type="unfinished"/>
+        <translation>Ny anslutningsbegäran</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="254"/>
@@ -20467,12 +20467,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="256"/>
         <source>Disconnect the client and remove its permissions</source>
-        <translation type="unfinished"/>
+        <translation>Koppla från klienten och ta bort dess behörigheter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="275"/>
         <source>Projects</source>
-        <translation type="unfinished"/>
+        <translation>Projekt</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="284"/>
@@ -20487,27 +20487,27 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="305"/>
         <source>Permissions</source>
-        <translation type="unfinished"/>
+        <translation>Behörigheter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="313"/>
         <source>Allow requesting more permissions</source>
-        <translation type="unfinished"/>
+        <translation>Tillåt begäran om fler behörigheter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="314"/>
         <source>Allow the client to ask for more permissions when needed</source>
-        <translation type="unfinished"/>
+        <translation>Låt klienten begära fler behörigheter vid behov</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="323"/>
         <source>Reset directory permissions (%1)</source>
-        <translation type="unfinished"/>
+        <translation>Återställ katalogbehörigheter (%1)</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="324"/>
         <source>Remove the permissions granted for specific projects and libraries</source>
-        <translation type="unfinished"/>
+        <translation>Ta bort behörigheter som beviljats för specifika projekt och bibliotek</translation>
     </message>
 </context>
 <context>
@@ -20515,22 +20515,22 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="373"/>
         <source>RPC Clients</source>
-        <translation type="unfinished"/>
+        <translation>RPC-klienter</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="382"/>
         <source>Previous Client</source>
-        <translation type="unfinished"/>
+        <translation>Föregående klient</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="402"/>
         <source>Next Client</source>
-        <translation type="unfinished"/>
+        <translation>Nästa klient</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="428"/>
         <source>The remote procedure call (RPC) server allows external applications to control LibrePCB. This feature is enabled in the workspace settings, but no clients are connected yet.</source>
-        <translation type="unfinished"/>
+        <translation>Servern för fjärrproceduranrop (RPC) låter externa program styra LibrePCB. Funktionen är aktiverad i arbetsytans inställningar, men inga klienter är anslutna ännu.</translation>
     </message>
 </context>
 <context>
@@ -20761,7 +20761,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/statusbar.slint" line="439"/>
         <source>RPC Clients</source>
-        <translation type="unfinished"/>
+        <translation>RPC-klienter</translation>
     </message>
 </context>
 <context>
