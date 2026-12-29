@@ -15704,17 +15704,17 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="286"/>
         <source>read</source>
-        <translation>läsa</translation>
+        <translation>läsning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="289"/>
         <source>write</source>
-        <translation>skriva</translation>
+        <translation>skrivning</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="292"/>
         <source>admin</source>
-        <translation>administrera</translation>
+        <translation>administration</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="298"/>
@@ -15739,7 +15739,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="306"/>
         <source>Client requests %1 access to remote libraries.</source>
-        <translation>Klienten begär behörigheten %1 för fjärrbibliotek.</translation>
+        <translation>Klienten begär behörigheten %1 för fjärrbiblioteken.</translation>
     </message>
 </context>
 <context>
@@ -16658,7 +16658,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="228"/>
         <source>Allows external applications (e.g. AI agents) to control LibrePCB.</source>
-        <translation>Låter externa program (till exempel AI-agenter) styra LibrePCB.</translation>
+        <translation>Tillåter externa appar (t.ex. AI-agenter) att styra LibrePCB.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="247"/>
@@ -19081,17 +19081,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="63"/>
         <source>Read</source>
-        <translation>Läsa</translation>
+        <translation>Läs</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="75"/>
         <source>Write</source>
-        <translation>Skriva</translation>
+        <translation>Skriv</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="87"/>
         <source>Admin</source>
-        <translation>Administratör</translation>
+        <translation>Administrera</translation>
     </message>
 </context>
 <context>
@@ -20600,7 +20600,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="314"/>
         <source>Allow the client to ask for more permissions when needed</source>
-        <translation>Låt klienten begära fler behörigheter vid behov</translation>
+        <translation>Tillåt klienten att begära fler behörigheter vid behov</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="323"/>
@@ -20610,7 +20610,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="324"/>
         <source>Remove the permissions granted for specific projects and libraries</source>
-        <translation>Ta bort behörigheterna för specifika projekt och bibliotek</translation>
+        <translation>Ta bort behörigheter för enskilda projekt och bibliotek</translation>
     </message>
 </context>
 <context>
@@ -20633,7 +20633,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="428"/>
         <source>The remote procedure call (RPC) server allows external applications to control LibrePCB. This feature is enabled in the workspace settings, but no clients are connected yet.</source>
-        <translation>Servern för fjärrproceduranrop (RPC) låter externa program styra LibrePCB. Funktionen är aktiverad i arbetsytans inställningar, men inga klienter är anslutna ännu.</translation>
+        <translation>RPC-servern (fjärrproceduranrop) låter externa appar styra LibrePCB. Funktionen är aktiverad i arbetsytans inställningar, men ännu är inga klienter anslutna.</translation>
     </message>
 </context>
 <context>
