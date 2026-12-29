@@ -18978,17 +18978,17 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="63"/>
         <source>Read</source>
-        <translation>Läs</translation>
+        <translation>Läsa</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="75"/>
         <source>Write</source>
-        <translation>Skriv</translation>
+        <translation>Skriva</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="87"/>
         <source>Admin</source>
-        <translation>Administrera</translation>
+        <translation>Administratör</translation>
     </message>
 </context>
 <context>
@@ -20507,7 +20507,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="324"/>
         <source>Remove the permissions granted for specific projects and libraries</source>
-        <translation>Ta bort behörigheter som beviljats för specifika projekt och bibliotek</translation>
+        <translation>Ta bort behörigheterna för specifika projekt och bibliotek</translation>
     </message>
 </context>
 <context>
