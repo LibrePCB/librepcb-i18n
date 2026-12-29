@@ -64,7 +64,7 @@
     <message>
         <location filename="libs/librepcb/editor/rpc/api/boardeditorunstablerpc.cpp" line="650"/>
         <source>Edit Board</source>
-        <translation type="unfinished"/>
+        <translation>Redigera kort</translation>
     </message>
 </context>
 <context>
@@ -1148,7 +1148,7 @@
     <message>
         <location filename="libs/librepcb/editor/rpc/api/componentinstanceunstablerpc.cpp" line="113"/>
         <source>Remove Component</source>
-        <translation type="unfinished"/>
+        <translation>Ta bort komponent</translation>
     </message>
 </context>
 <context>
@@ -1235,7 +1235,7 @@ Kontrollera att verktyget finns i PATH.</translation>
     <message>
         <location filename="libs/librepcb/editor/rpc/api/deviceinstanceunstablerpc.cpp" line="121"/>
         <source>Modify Device</source>
-        <translation type="unfinished"/>
+        <translation>Ändra enhet</translation>
     </message>
 </context>
 <context>
@@ -5847,7 +5847,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/editor/rpc/api/netunstablerpc.cpp" line="101"/>
         <source>Add Net</source>
-        <translation type="unfinished"/>
+        <translation>Lägg till nät</translation>
     </message>
 </context>
 <context>
@@ -5877,7 +5877,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/editor/rpc/api/packageeditorunstablerpc.cpp" line="116"/>
         <source>Edit Package</source>
-        <translation type="unfinished"/>
+        <translation>Redigera kapsel</translation>
     </message>
 </context>
 <context>
@@ -6085,7 +6085,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/editor/rpc/api/schematiceditorunstablerpc.cpp" line="469"/>
         <source>Edit Schematic</source>
-        <translation type="unfinished"/>
+        <translation>Redigera schema</translation>
     </message>
 </context>
 <context>
@@ -6214,7 +6214,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/editor/rpc/api/symbolinstanceunstablerpc.cpp" line="230"/>
         <source>Add Gate to Schematic</source>
-        <translation type="unfinished"/>
+        <translation>Lägg till grind i schema</translation>
     </message>
 </context>
 <context>
