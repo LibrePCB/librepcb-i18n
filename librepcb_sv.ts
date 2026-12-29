@@ -15699,47 +15699,47 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="277"/>
         <source>An external application, which identifies itself as &apos;%1&apos;, wants to connect to LibrePCB for the first time. Only accept this if you trust that application and the request was triggered by yourself.</source>
-        <translation>Ett externt program som identifierar sig som ”%1” vill ansluta till LibrePCB för första gången. Godkänn endast om du litar på programmet och själv startade begäran.</translation>
+        <translation>Ett externt program som identifierar sig som &apos;%1&apos; vill ansluta till LibrePCB för första gången. Godkänn bara om du litar på programmet och begäran utlöstes av dig.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="286"/>
         <source>read</source>
-        <translation>läsning</translation>
+        <translation>läsa</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="289"/>
         <source>write</source>
-        <translation>skrivning</translation>
+        <translation>skriva</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="292"/>
         <source>admin</source>
-        <translation>administration</translation>
+        <translation>administrera</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="298"/>
         <source>Client requests %1 access to all projects.</source>
-        <translation>Klienten begär behörigheten %1 för alla projekt.</translation>
+        <translation>Klienten begär behörighet att %1 alla projekt.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="299"/>
         <source>Client requests %1 access to the project &apos;%2&apos;.</source>
-        <translation>Klienten begär behörigheten %1 för projektet ”%2”.</translation>
+        <translation>Klienten begär behörighet att %1 projektet &apos;%2&apos;.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="302"/>
         <source>Client requests %1 access to all libraries.</source>
-        <translation>Klienten begär behörigheten %1 för alla bibliotek.</translation>
+        <translation>Klienten begär behörighet att %1 alla bibliotek.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="303"/>
         <source>Client requests %1 access to the library &apos;%2&apos;.</source>
-        <translation>Klienten begär behörigheten %1 för biblioteket ”%2”.</translation>
+        <translation>Klienten begär behörighet att %1 biblioteket &apos;%2&apos;.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="306"/>
         <source>Client requests %1 access to remote libraries.</source>
-        <translation>Klienten begär behörigheten %1 för fjärrbiblioteken.</translation>
+        <translation>Klienten begär behörighet att %1 fjärrbibliotek.</translation>
     </message>
 </context>
 <context>
@@ -16658,7 +16658,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="228"/>
         <source>Allows external applications (e.g. AI agents) to control LibrePCB.</source>
-        <translation>Tillåter externa appar (t.ex. AI-agenter) att styra LibrePCB.</translation>
+        <translation>Tillåter externa program (t.ex. AI-agenter) att styra LibrePCB.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="247"/>
@@ -20633,7 +20633,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="428"/>
         <source>The remote procedure call (RPC) server allows external applications to control LibrePCB. This feature is enabled in the workspace settings, but no clients are connected yet.</source>
-        <translation>RPC-servern (fjärrproceduranrop) låter externa appar styra LibrePCB. Funktionen är aktiverad i arbetsytans inställningar, men ännu är inga klienter anslutna.</translation>
+        <translation>Servern för fjärrproceduranrop (RPC) låter externa program styra LibrePCB. Funktionen är aktiverad i arbetsytans inställningar, men inga klienter är anslutna ännu.</translation>
     </message>
 </context>
 <context>
