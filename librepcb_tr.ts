@@ -60,6 +60,14 @@
     </message>
 </context>
 <context>
+    <name>BoardEditorUnstableRpc</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/boardeditorunstablerpc.cpp" line="650"/>
+        <source>Edit Board</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
     <name>BomOutputJob</name>
     <message>
         <location filename="libs/librepcb/core/job/bomoutputjob.cpp" line="40"/>
@@ -1123,6 +1131,27 @@
     </message>
 </context>
 <context>
+    <name>ComponentEditorUnstableRpc</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/componenteditorunstablerpc.cpp" line="134"/>
+        <source>Edit Component Properties</source>
+        <translation>Bileşen Özelliklerini Düzenle</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/componenteditorunstablerpc.cpp" line="169"/>
+        <source>Edit Component</source>
+        <translation>Bileşeni Düzenle</translation>
+    </message>
+</context>
+<context>
+    <name>ComponentInstanceUnstableRpc</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/componentinstanceunstablerpc.cpp" line="113"/>
+        <source>Remove Component</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
     <name>ComponentPrefix</name>
     <message>
         <location filename="libs/librepcb/core/library/cmp/componentprefix.h" line="53"/>
@@ -1190,6 +1219,22 @@
 Please make sure this tool is available in PATH.</source>
         <translation>&quot;&apos;%1&apos; çalıştırılamadı.
 Lütfen bu aracın PATH içinde bulunduğundan emin olun.</translation>
+    </message>
+</context>
+<context>
+    <name>DeviceEditorUnstableRpc</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/deviceeditorunstablerpc.cpp" line="96"/>
+        <source>Edit Device Properties</source>
+        <translation>Aygıt Özelliklerini Düzenle</translation>
+    </message>
+</context>
+<context>
+    <name>DeviceInstanceUnstableRpc</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/deviceinstanceunstablerpc.cpp" line="121"/>
+        <source>Modify Device</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -5797,6 +5842,14 @@ Bu sembolde bu kuralın izlenmediği görülüyor. Ancak düzensiz sembol şekil
     </message>
 </context>
 <context>
+    <name>NetUnstableRpc</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/netunstablerpc.cpp" line="101"/>
+        <source>Add Net</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
     <name>NetlistOutputJob</name>
     <message>
         <location filename="libs/librepcb/core/job/netlistoutputjob.cpp" line="39"/>
@@ -5816,6 +5869,14 @@ Bu sembolde bu kuralın izlenmediği görülüyor. Ancak düzensiz sembol şekil
         <location filename="libs/librepcb/core/3d/occmodel.cpp" line="719"/>
         <source>Failed to read STEP file!</source>
         <translation>STEP dosyası okunamadı!</translation>
+    </message>
+</context>
+<context>
+    <name>PackageEditorUnstableRpc</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/packageeditorunstablerpc.cpp" line="116"/>
+        <source>Edit Package</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -6019,6 +6080,14 @@ Bu sembolde bu kuralın izlenmediği görülüyor. Ancak düzensiz sembol şekil
     </message>
 </context>
 <context>
+    <name>SchematicEditorUnstableRpc</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/schematiceditorunstablerpc.cpp" line="469"/>
+        <source>Edit Schematic</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
     <name>SerializableKeyValueMap</name>
     <message>
         <location filename="libs/librepcb/core/serialization/serializablekeyvaluemap.h" line="91"/>
@@ -6119,6 +6188,32 @@ Bu sembolde bu kuralın izlenmediği görülüyor. Ancak düzensiz sembol şekil
         <location filename="libs/librepcb/core/font/strokefontpool.cpp" line="72"/>
         <source>The font &quot;%1&quot; does not exist in the font pool.</source>
         <translation>Yazı tipi &quot;%1&quot; yazı tipi havuzunda bulunmamakta.</translation>
+    </message>
+</context>
+<context>
+    <name>SymbolEditorUnstableRpc</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/symboleditorunstablerpc.cpp" line="71"/>
+        <source>Edit Symbol Properties</source>
+        <translation>Sembol Özelliklerini Düzenle</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/symboleditorunstablerpc.cpp" line="94"/>
+        <source>Edit Symbol</source>
+        <translation>Sembolü Düzenle</translation>
+    </message>
+</context>
+<context>
+    <name>SymbolInstanceUnstableRpc</name>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/symbolinstanceunstablerpc.cpp" line="187"/>
+        <source>Add Component to Schematic</source>
+        <translation>Şematiğe Bileşen Ekle</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/rpc/api/symbolinstanceunstablerpc.cpp" line="230"/>
+        <source>Add Gate to Schematic</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -6685,22 +6780,22 @@ Bu sembolde bu kuralın izlenmediği görülüyor. Ancak düzensiz sembol şekil
         <translation>Dışa aktarılacak/yazdırılacak sayfa yok.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="372"/>
+        <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="389"/>
         <source>Failed to export image &apos;%1&apos; due to unknown file extension. Supported extensions: %2</source>
         <translation>&apos;%1&apos; resmi bilinmeyen dosya uzantısı nedeniyle dışa aktarılamadı. Desteklenen uzantılar: %2</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="379"/>
+        <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="396"/>
         <source>Failed to export image &apos;%1&apos;. Check file permissions.</source>
         <translation>&apos;%1&apos; resmi dışa aktarılamadı. Dosya izinlerini kontrol edin.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="401"/>
+        <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="418"/>
         <source>Failed to finish PDF export. Check permissions of output file.</source>
         <translation>PDF dışa aktarımı tamamlanamadı. Çıktı dosyasının izinlerini kontrol edin.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="405"/>
+        <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="422"/>
         <source>Failed to finish printing with unknown error.</source>
         <translation>Yazdırma bilinmeyen bir hatayla tamamlanamadı.</translation>
     </message>
@@ -6716,7 +6811,7 @@ Bu sembolde bu kuralın izlenmediği görülüyor. Ancak düzensiz sembol şekil
 <context>
     <name>librepcb::LibraryBaseElement</name>
     <message>
-        <location filename="libs/librepcb/core/library/librarybaseelement.cpp" line="221"/>
+        <location filename="libs/librepcb/core/library/librarybaseelement.cpp" line="225"/>
         <source>This library element was created with a newer application version.
 You need at least LibrePCB %1 to open it.
 
@@ -7019,7 +7114,7 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
 <context>
     <name>librepcb::SI_Symbol</name>
     <message>
-        <location filename="libs/librepcb/core/project/schematic/items/si_symbol.cpp" line="68"/>
+        <location filename="libs/librepcb/core/project/schematic/items/si_symbol.cpp" line="69"/>
         <source>No symbol with the UUID &quot;%1&quot; found in the project&apos;s library.</source>
         <translation>Projenin kütüphanesinde &quot;%1&quot; UUID&apos;sine sahip bir sembol bulunamadı.</translation>
     </message>
@@ -7027,12 +7122,12 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
 <context>
     <name>librepcb::SQLiteDatabase</name>
     <message>
-        <location filename="libs/librepcb/core/sqlitedatabase.cpp" line="72"/>
+        <location filename="libs/librepcb/core/sqlitedatabase.cpp" line="73"/>
         <source>Invalid database: &quot;%1&quot;</source>
         <translation>Geçersiz veritabanı: &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/sqlitedatabase.cpp" line="80"/>
+        <location filename="libs/librepcb/core/sqlitedatabase.cpp" line="86"/>
         <source>Could not open database: &quot;%1&quot;</source>
         <translation>Veritabanı açılamadı: &quot;%1&quot;</translation>
     </message>
@@ -7788,47 +7883,47 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
 <context>
     <name>librepcb::editor::BoardEditor</name>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="136"/>
+        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="138"/>
         <source>Board</source>
         <translation>Kart</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="329"/>
+        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="331"/>
         <source>Running Quick Check</source>
         <translation>Hızlı Denetim Çalıştırılıyor</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="329"/>
+        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="331"/>
         <source>Running Design Rule Check</source>
         <translation>Tasarım Kural Kontrolü Çalıştırılıyor</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="386"/>
+        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="402"/>
         <source>Export STEP Model</source>
         <translation>STEP Modeli Dışa Aktar</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="411"/>
+        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="427"/>
         <source>STEP Export Failure</source>
         <translation>STEP Dışa Aktarma Hatası</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="426"/>
+        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="447"/>
         <source>This feature is not available because there is no API server configured in your workspace settings.</source>
         <translation>Bu özellik kullanılamıyor çünkü çalışma alanı ayarlarınızda yapılandırılmış bir API sunucusu yok.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="453"/>
+        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="478"/>
         <source>Success! Please continue in the web browser:</source>
         <translation>Başarılı! Lütfen web tarayıcısında devam edin:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="540"/>
+        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="568"/>
         <source>Uploading project...</source>
         <translation>Proje yükleniyor...</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="702"/>
+        <location filename="libs/librepcb/editor/project/board/boardeditor.cpp" line="728"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -8029,15 +8124,15 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1420"/>
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1509"/>
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1525"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1542"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1571"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1597"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1619"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1638"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1657"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1676"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1691"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1825"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1544"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1573"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1599"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1621"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1640"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1659"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1678"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1693"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1827"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -8052,119 +8147,119 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
         <translation>Genişliği Ayarla</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1689"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1691"/>
         <source>Copied to clipboard!</source>
         <translation>Panoya kopyalandı!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1706"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1708"/>
         <source>Paste Board Elements</source>
         <translation>Kart Öğelerini Yapıştır</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1836"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1838"/>
         <source>Measurement Result</source>
         <translation>Ölçüm Sonucu</translation>
     </message>
     <message numerus="yes">
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1838"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1840"/>
         <source>Total length of %n trace segment(s): %2 mm / %3 in</source>
         <translation><numerusform>Toplam %n iz segmentinin uzunluğu: %2 mm / %3 inç</numerusform><numerusform>Toplam %n iz segmentinin uzunluğu: %2 mm / %3 inç</numerusform></translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1846"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1848"/>
         <source>WARNING: There are %1 trace segments selected, but not all of them are connected!</source>
         <translation>UYARI: %1 iz segmenti seçili, ancak hepsi bağlı değil!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1875"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1877"/>
         <source>Selected trace segments may not branch!</source>
         <translation>Seçili iz segmentleri dallanamaz!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2396"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2398"/>
         <source>Net</source>
         <translation>Ağ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2399"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2401"/>
         <source>Class</source>
         <translation>Sınıf</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2414"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2416"/>
         <source>Name</source>
         <translation>Ad</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2415"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2417"/>
         <source>Value</source>
         <translation>Değer</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2416"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2418"/>
         <source>MPN</source>
         <translation>MPN</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2424"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2426"/>
         <source>Package</source>
         <translation>Paket</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2428"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2430"/>
         <source>Pad</source>
         <translation>Ped</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2432"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2434"/>
         <source>Signal</source>
         <translation>Sinyal</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2437"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2487"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2439"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2489"/>
         <source>Size</source>
         <translation>Boyut</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2450"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2452"/>
         <source>Slot</source>
         <translation>Yuva</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2456"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2482"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2458"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2484"/>
         <source>Drill</source>
         <translation>Delik Çapı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2467"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2469"/>
         <source>Layer</source>
         <translation>Katman</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2472"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2474"/>
         <source>Height</source>
         <translation>Yükseklik</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2477"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2479"/>
         <source>Width</source>
         <translation>Genişlik</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2494"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2496"/>
         <source>Start Layer</source>
         <translation>Başlangıç Katmanı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2495"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2497"/>
         <source>End Layer</source>
         <translation>Bitiş Katmanı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2500"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2502"/>
         <source>Position</source>
         <translation>Konum</translation>
     </message>
@@ -10216,6 +10311,14 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
     </message>
 </context>
 <context>
+    <name>librepcb::editor::CmdRemoveSchematicItems</name>
+    <message>
+        <location filename="libs/librepcb/editor/project/cmd/cmdremoveschematicitems.cpp" line="89"/>
+        <source>Remove Schematic Elements</source>
+        <translation>Şematik Öğelerini Kaldır</translation>
+    </message>
+</context>
+<context>
     <name>librepcb::editor::CmdRemoveSelectedBoardItems</name>
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdremoveselectedboarditems.cpp" line="47"/>
@@ -10234,7 +10337,7 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
 <context>
     <name>librepcb::editor::CmdRemoveSelectedSchematicItems</name>
     <message>
-        <location filename="libs/librepcb/editor/project/cmd/cmdremoveselectedschematicitems.cpp" line="91"/>
+        <location filename="libs/librepcb/editor/project/cmd/cmdremoveselectedschematicitems.cpp" line="43"/>
         <source>Remove Schematic Elements</source>
         <translation>Şematik Öğelerini Kaldır</translation>
     </message>
@@ -10787,32 +10890,32 @@ Kapatmadan önce bunları kaydetmek ister misiniz?</translation>
 <context>
     <name>librepcb::editor::ComponentTab</name>
     <message>
-        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="340"/>
-        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="349"/>
-        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="717"/>
-        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="756"/>
+        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="341"/>
+        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="350"/>
+        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="754"/>
+        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="763"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="414"/>
+        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="415"/>
         <source>Save Changes?</source>
         <translation>Değişiklikleri Kaydet?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="415"/>
+        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="416"/>
         <source>The component '%1' contains unsaved changes.
 Do you want to save them before closing it?</source>
         <translation>&apos;%1&apos; bileşeni kaydedilmemiş değişiklikler içeriyor.
 Kapatmadan önce bunları kaydetmek ister misiniz?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="523"/>
+        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="560"/>
         <source>Determine default value</source>
         <translation>Varsayılan değeri belirle</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="525"/>
+        <location filename="libs/librepcb/editor/library/cmp/componenttab.cpp" line="562"/>
         <source>Is this rather a (manufacturer-)specific component than a generic component?</source>
         <translation>Bu, genel bir bileşenden ziyade (üreticiye) özgü bir bileşen mi?</translation>
     </message>
@@ -11080,34 +11183,34 @@ Kapatmadan önce bunları kaydetmek ister misiniz?</translation>
 <context>
     <name>librepcb::editor::DeviceTab</name>
     <message>
-        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="497"/>
-        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="506"/>
-        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="974"/>
-        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1009"/>
-        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1046"/>
-        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1087"/>
+        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="498"/>
+        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="507"/>
+        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1007"/>
+        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1016"/>
+        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1052"/>
+        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1093"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="651"/>
+        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="652"/>
         <source>Save Changes?</source>
         <translation>Değişiklikleri Kaydet?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="652"/>
+        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="653"/>
         <source>The device '%1' contains unsaved changes.
 Do you want to save them before closing it?</source>
         <translation>&apos;%1&apos; aygıtı kaydedilmemiş değişiklikler içeriyor.
 Kapatmadan önce bunları kaydetmek ister misiniz?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1031"/>
+        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1037"/>
         <source>Change Component</source>
         <translation>Bileşeni Değiştir</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1068"/>
+        <location filename="libs/librepcb/editor/library/dev/devicetab.cpp" line="1074"/>
         <source>Change Package</source>
         <translation>Paketi Değiştir</translation>
     </message>
@@ -12629,43 +12732,43 @@ Minimum çizgi genişliği:</translation>
         <translation>Örnek Projeler Ekle</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="502"/>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="636"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="488"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="620"/>
         <source>Restore autosave backup?</source>
         <translation>Otomatik kaydetme yedeğini geri yükle?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="503"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="489"/>
         <source>It seems that the application crashed the last time you opened this library. Do you want to restore the last autosave backup?</source>
         <translation>Uygulamanın bu kütüphaneyi son açtığınızda çöktüğü görünüyor. Son otomatik kaydetme yedeğini geri yüklemek ister misiniz?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="541"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="509"/>
         <source>Failed to open library</source>
         <translation>Kütüphane açılamadı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="589"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="596"/>
         <source>Could not create project</source>
         <translation>Proje oluşturulamadı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="603"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="610"/>
         <source>Open Project</source>
         <translation>Proje Aç</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="604"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="611"/>
         <source>LibrePCB project files (%1)</source>
         <translation>LibrePCB proje dosyaları (%1)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="637"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="621"/>
         <source>It seems that the application crashed the last time you opened this project. Do you want to restore the last autosave backup?</source>
         <translation>Uygulamanın bu projeyi son açtığınızda çöktüğü görünüyor. Son otomatik kaydetme yedeğini geri yüklemek ister misiniz?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/guiapplication.cpp" line="712"/>
+        <location filename="libs/librepcb/editor/guiapplication.cpp" line="640"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -13446,17 +13549,17 @@ Do you want to save them before closing it?</source>
 <context>
     <name>librepcb::editor::LibraryEditorTab</name>
     <message>
-        <location filename="libs/librepcb/editor/library/libraryeditortab.cpp" line="200"/>
+        <location filename="libs/librepcb/editor/library/libraryeditortab.cpp" line="215"/>
         <source>User name not set</source>
         <translation>Kullanıcı adı ayarlanmamış</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/libraryeditortab.cpp" line="201"/>
+        <location filename="libs/librepcb/editor/library/libraryeditortab.cpp" line="216"/>
         <source>No user name is defined in the workspace settings. Please open the workspace settings to set a default user name.</source>
         <translation>Çalışma alanı ayarlarında hiç kullanıcı adı tanımlanmamış. Varsayılan bir kullanıcı adı ayarlamak için lütfen çalışma alanı ayarlarını açın.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/libraryeditortab.cpp" line="218"/>
+        <location filename="libs/librepcb/editor/library/libraryeditortab.cpp" line="233"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -13464,17 +13567,17 @@ Do you want to save them before closing it?</source>
 <context>
     <name>librepcb::editor::LibraryElementCache</name>
     <message>
-        <location filename="libs/librepcb/editor/library/libraryelementcache.cpp" line="150"/>
+        <location filename="libs/librepcb/editor/library/libraryelementcache.cpp" line="172"/>
         <source>Library element &apos;%1&apos; with UUID &apos;%2&apos; not found in workspace library.</source>
         <translation>%2&apos; UUID&apos;sine sahip &apos;%1&apos; kütüphane öğesi, çalışma alanı kütüphanesinde bulunamadı.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/libraryelementcache.cpp" line="156"/>
+        <location filename="libs/librepcb/editor/library/libraryelementcache.cpp" line="178"/>
         <source>Please try again after the background library rescan has completed.</source>
         <translation>Lütfen arka plan kütüphane yeniden taraması tamamlandıktan sonra tekrar deneyin.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/libraryelementcache.cpp" line="160"/>
+        <location filename="libs/librepcb/editor/library/libraryelementcache.cpp" line="182"/>
         <source>Please make sure that all dependent libraries are installed.</source>
         <translation>Lütfen tüm bağımlı kütüphanelerin kurulu olduğundan emin olun.</translation>
     </message>
@@ -13600,9 +13703,9 @@ Are you still sure to delete the following library elements?</source>
         <translation>Kopyala</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/mainwindow.cpp" line="977"/>
-        <location filename="libs/librepcb/editor/mainwindow.cpp" line="1245"/>
-        <location filename="libs/librepcb/editor/mainwindow.cpp" line="1273"/>
+        <location filename="libs/librepcb/editor/mainwindow.cpp" line="990"/>
+        <location filename="libs/librepcb/editor/mainwindow.cpp" line="1258"/>
+        <location filename="libs/librepcb/editor/mainwindow.cpp" line="1286"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -13778,7 +13881,7 @@ This can be reverted in the workspace settings dialog.</source>
         <translation>Yeni Proje Oluştur</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizard.cpp" line="207"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizard.cpp" line="220"/>
         <source>EAGLE import failed:</source>
         <translation>EAGLE içe aktarma başarısız oldu:</translation>
     </message>
@@ -13941,92 +14044,92 @@ For more information about licensing, click on this icon.</source>
         <translation>Bir LibrePCB projesi yalnızca tek bir dosyadan değil, tam bir dizinden oluşur. Yeni projenin üst dizinini seçmeniz yeterli, alt dizin ve dosya adı otomatik olarak eklenecektir.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="84"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="83"/>
         <source>None</source>
         <translation>Yok</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="86"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="85"/>
         <source>CC0-1.0 (no restrictions)</source>
         <translation>CC0-1.0 (kısıtlama yok)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="88"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="86"/>
         <source>CC-BY-4.0 (requires attribution)</source>
         <translation>CC-BY-4.0 (atıf gerektirir)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="91"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="89"/>
         <source>CC-BY-SA-4.0 (requires attribution + share alike)</source>
         <translation>CC-BY-SA-4.0 (atıf + aynı lisansla paylaşım gerektirir)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="94"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="92"/>
         <source>CC-BY-NC-4.0 (requires attribution + non commercial)</source>
         <translation>CC-BY-NC-4.0 (atıf + ticari olmayan kullanım gerektirir)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="96"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="94"/>
         <source>CC-BY-NC-SA-4.0 (requires attribution + non commercial + share alike)</source>
         <translation>CC-BY-NC-SA-4.0 (atıf + ticari olmayan kullanım + aynı lisansla paylaşım gerektirir)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="99"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="97"/>
         <source>CC-BY-NC-ND-4.0 (requires attribution + non commercial + no derivatives)</source>
         <translation>CC-BY-NC-ND-4.0 (atıf + ticari olmayan kullanım + türev çalışma yok gerektirir)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="103"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="101"/>
         <source>CC-BY-ND-4.0 (requires attribution + no derivatives)</source>
         <translation>CC-BY-ND-4.0 (atıf + türev çalışma yok gerektirir)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="105"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="103"/>
         <source>TAPR-OHL-1.0</source>
         <translation> TAPR-OHL-1.0</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="107"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="104"/>
         <source>CERN-OHL-P-2.0 (permissive)</source>
         <translation>CERN-OHL-P-2.0 (izin verici)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="109"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="106"/>
         <source>CERN-OHL-W-2.0 (weakly reciprocal)</source>
         <translation>CERN-OHL-W-2.0 (zayıf karşılıklı)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="111"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="108"/>
         <source>CERN-OHL-S-2.0 (strongly reciprocal)</source>
         <translation>CERN-OHL-S-2.0 (güçlü karşılıklı)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="192"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="179"/>
         <source>Please enter a project name</source>
         <translation>Lütfen bir proje adı girin</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="217"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="204"/>
         <source>Project&apos;s parent directory</source>
         <translation>Projenin üst dizini</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="240"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="227"/>
         <source>Please enter a valid project path with &apos;%1&apos; file extension.</source>
         <translation>Lütfen &apos;%1&apos; dosya uzantısına sahip geçerli bir proje yolu girin.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="252"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="239"/>
         <source>The selected directory is not empty.</source>
         <translation>Seçilen dizin boş değil.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="275"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="262"/>
         <source>Invalid filepath</source>
         <translation>Geçersiz dosya yolu</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="276"/>
+        <location filename="libs/librepcb/editor/project/newprojectwizard/newprojectwizardpage_metadata.cpp" line="263"/>
         <source>The project&apos;s directory exists already and is not empty.</source>
         <translation>Projenin dizini zaten mevcut ve boş değil.</translation>
     </message>
@@ -14748,50 +14851,50 @@ Kapatmadan önce bunları kaydetmek ister misiniz?</translation>
 <context>
     <name>librepcb::editor::PackageTab</name>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="842"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="851"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="860"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="955"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2755"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2793"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2860"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="845"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="854"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="863"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="958"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2820"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2829"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2895"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1276"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1279"/>
         <source>Save Changes?</source>
         <translation>Değişiklikleri Kaydet?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1277"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1280"/>
         <source>The package '%1' contains unsaved changes.
 Do you want to save them before closing it?</source>
         <translation>&apos;%1&apos; paketi kaydedilmemiş değişiklikler içeriyor.
 Kapatmadan önce bunları kaydetmek ister misiniz?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1905"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1947"/>
         <source>(unconnected)</source>
         <translation>(bağlantısız)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2336"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2378"/>
         <source>New Line Width</source>
         <translation>Yeni Çizgi Genişliği</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2559"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2601"/>
         <source>Apply to all unspecified pads</source>
         <translation>Tüm belirtilmemiş pedlere uygula</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2582"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2624"/>
         <source>Fix Unspecified Pad Functions</source>
         <translation>Belirtilmemiş Ped İşlevlerini Düzelt</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2937"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2972"/>
         <source>Please select a footprint.</source>
         <translation>Lütfen bir ayak izi seçin.</translation>
     </message>
@@ -15067,136 +15170,136 @@ Kapatmadan önce bunları kaydetmek ister misiniz?</translation>
 <context>
     <name>librepcb::editor::ProjectEditor</name>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="172"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="171"/>
         <source>The project &apos;%1&apos; has been migrated to a new file format. After saving, it will not be possible anymore to open it with an older LibrePCB version!</source>
         <translation>&apos;%1&apos; projesi yeni bir dosya biçimine taşındı. Kaydettikten sonra, artık daha eski bir LibrePCB sürümüyle açmak mümkün olmayacak!</translation>
     </message>
     <message numerus="yes">
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="179"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="178"/>
         <source>The migration produced %n message(s), please review before proceeding.</source>
         <translation><numerusform>Taşıma işlemi %n mesaj üretti, devam etmeden önce lütfen inceleyin.</numerusform><numerusform>Taşıma işlemi %n mesaj üretti, devam etmeden önce lütfen inceleyin.</numerusform></translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="185"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="184"/>
         <source>ATTENTION: Project File Format Upgraded</source>
         <translation>DİKKAT: Proje Dosya Biçimi Yükseltildi</translation>
     </message>
     <message numerus="yes">
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="187"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="186"/>
         <source>Show %n Message(s)</source>
         <translation><numerusform>%n Mesajı Göster</numerusform><numerusform>%n Mesajı Göster</numerusform></translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="199"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="198"/>
         <source>Migration log saved to &apos;%1&apos;.</source>
         <translation> Taşıma günlüğü &apos;%1&apos; konumuna kaydedildi.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="406"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="469"/>
         <source>Save Project?</source>
         <translation>Projeyi Kaydet?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="407"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="470"/>
         <source>The project '%1' contains unsaved changes.
 Do you want to save them before closing the project?</source>
         <translation>&apos;%1&apos; projesi kaydedilmemiş değişiklikler içeriyor.
 Projeyi kapatmadan önce bunları kaydetmek ister misiniz?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="450"/>
-        <source>Project saved!</source>
-        <translation>Proje kaydedildi!</translation>
-    </message>
-    <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="456"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="490"/>
         <source>Error while saving the project</source>
         <translation>Proje kaydedilirken hata oluştu</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="538"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="523"/>
+        <source>Project saved!</source>
+        <translation>Proje kaydedildi!</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="605"/>
         <source>Export project to *.lppz</source>
         <translation>Projeyi *.lppz olarak dışa aktar</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="568"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="635"/>
         <source>Export succeeded!</source>
         <translation>Dışa aktarma başarılı!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="571"/>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="602"/>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="625"/>
         <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="638"/>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="684"/>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="704"/>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="854"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="669"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="692"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="705"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="751"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="771"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="869"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="576"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="643"/>
         <source>Sheet %1</source>
         <translation>Sayfa %1</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="582"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="649"/>
         <source>New Sheet</source>
         <translation>Yeni Sayfa</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="583"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="650"/>
         <source>Choose a name for the new schematic page:</source>
         <translation>Yeni şematik sayfası için bir ad seçin:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="592"/>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="675"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="659"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="742"/>
         <source>Invalid name: &apos;%1&apos;</source>
         <translation>Geçersiz ad: &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="613"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="680"/>
         <source>Rename sheet</source>
         <translation>Sayfayı yeniden adlandır</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="613"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="680"/>
         <source>Choose new name:</source>
         <translation>Yeni ad seçin:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="651"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="718"/>
         <source>Board %1</source>
         <translation>Kart %1</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="653"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="720"/>
         <source>Copy of %1</source>
         <translation>%1 kopyası</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="664"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="731"/>
         <source>Copy Board</source>
         <translation>Kartı Kopyala</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="664"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="731"/>
         <source>Add New Board</source>
         <translation>Yeni Kart Ekle</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="665"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="732"/>
         <source>Choose a name:</source>
         <translation>Bir ad seçin:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="694"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="761"/>
         <source>Remove board</source>
         <translation>Kartı kaldır</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="695"/>
+        <location filename="libs/librepcb/editor/project/projecteditor.cpp" line="762"/>
         <source>Are you really sure to remove the board &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; kartını kaldırmak istediğinizden gerçekten emin misiniz?</translation>
     </message>
@@ -15794,70 +15897,70 @@ Bundan sonra proje kütüphanesi güncellenebilir.</translation>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="962"/>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="982"/>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="998"/>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1016"/>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1043"/>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1062"/>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1077"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1018"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1045"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1064"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1079"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1075"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1077"/>
         <source>Copied to clipboard!</source>
         <translation>Panoya kopyalandı!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1092"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1094"/>
         <source>Paste Schematic Elements</source>
         <translation> Şematik Öğelerini Yapıştır</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1429"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1431"/>
         <source>Name</source>
         <translation>Ad</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1430"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1432"/>
         <source>Value</source>
         <translation>Değer</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1431"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1433"/>
         <source>MPN</source>
         <translation>MPN</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1442"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1444"/>
         <source>Net</source>
         <translation>Ağ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1445"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1447"/>
         <source>Class</source>
         <translation>Sınıf</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1449"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1451"/>
         <source>Bus</source>
         <translation>Veri Yolu</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1456"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1458"/>
         <source>Signal</source>
         <translation>Sinyal</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1457"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1459"/>
         <source>Pin</source>
         <translation>Pin</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1458"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1460"/>
         <source>Pad(s)</source>
         <translation>Ped(ler)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1460"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_select.cpp" line="1462"/>
         <source>Wire net &apos;%1&apos; does not match forced net &apos;%2&apos;!</source>
         <translation>&apos;%1&apos; tel ağı, zorlanmış &apos;%2&apos; ağıyla eşleşmiyor!</translation>
     </message>
@@ -16358,28 +16461,28 @@ Bundan sonra proje kütüphanesi güncellenebilir.</translation>
 <context>
     <name>librepcb::editor::SymbolTab</name>
     <message>
-        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="533"/>
-        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="542"/>
-        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="551"/>
-        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="1653"/>
-        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="1692"/>
-        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="1750"/>
+        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="534"/>
+        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="543"/>
+        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="552"/>
+        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="1690"/>
+        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="1699"/>
+        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="1756"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="800"/>
+        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="801"/>
         <source>Save Changes?</source>
         <translation>Değişiklikleri Kaydet?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="801"/>
+        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="802"/>
         <source>The symbol '%1' contains unsaved changes.
 Do you want to save them before closing it?</source>
         <translation>&apos;%1&apos; sembolü kaydedilmemiş değişiklikler içeriyor.Kapatmadan önce bunları kaydetmek ister misiniz?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="1634"/>
+        <location filename="libs/librepcb/editor/library/sym/symboltab.cpp" line="1671"/>
         <source>Edit Symbol Properties</source>
         <translation>Sembol Özelliklerini Düzenle</translation>
     </message>
