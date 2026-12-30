@@ -6105,12 +6105,12 @@ It looks like this rule is not followed in this symbol. However, for irregular s
 <context>
     <name>SerializableObjectList</name>
     <message>
-        <location filename="libs/librepcb/core/serialization/serializableobjectlist.h" line="482"/>
+        <location filename="libs/librepcb/core/serialization/serializableobjectlist.h" line="499"/>
         <source>There is no element of type &quot;%1&quot; with the UUID &quot;%2&quot; in the list.</source>
         <translation>В списке нет элемента типа &quot;%1&quot; с UUID &quot;%2&quot;.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/serialization/serializableobjectlist.h" line="491"/>
+        <location filename="libs/librepcb/core/serialization/serializableobjectlist.h" line="508"/>
         <source>There is no element of type &quot;%1&quot; with the name &quot;%2&quot; in the list.</source>
         <translation>В списке нет элемента типа &quot;%1&quot; с именем &quot;%2&quot;.</translation>
     </message>
@@ -6277,7 +6277,7 @@ It looks like this rule is not followed in this symbol. However, for irregular s
 <context>
     <name>Uuid</name>
     <message>
-        <location filename="libs/librepcb/core/types/uuid.cpp" line="120"/>
+        <location filename="libs/librepcb/core/types/uuid.cpp" line="121"/>
         <source>String is not a valid UUID: &quot;%1&quot;</source>
         <translation>Строка не является действительным UUID: &quot;%1&quot;</translation>
     </message>
@@ -7429,22 +7429,22 @@ You need at least LibrePCB %1 to open it.
         <translation>&amp;Добавить ещё</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/addcomponentdialog.cpp" line="808"/>
+        <location filename="libs/librepcb/editor/project/addcomponentdialog.cpp" line="815"/>
         <source>No component selected</source>
         <translation>Компонент не выбран</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/addcomponentdialog.cpp" line="871"/>
+        <location filename="libs/librepcb/editor/project/addcomponentdialog.cpp" line="881"/>
         <source>No device selected</source>
         <translation>Устройство не выбрано</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/addcomponentdialog.cpp" line="1021"/>
+        <location filename="libs/librepcb/editor/project/addcomponentdialog.cpp" line="1044"/>
         <source>Invalid Selection</source>
         <translation>Неверный выбор</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/addcomponentdialog.cpp" line="1022"/>
+        <location filename="libs/librepcb/editor/project/addcomponentdialog.cpp" line="1045"/>
         <source>Please select a component and a symbol variant.</source>
         <translation>Пожалуйста, выберите компонент и вариант символа.</translation>
     </message>
@@ -11721,7 +11721,7 @@ Warning: This cannot be undone!</source>
         <translation>Ошибка</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/footprintlistmodel.cpp" line="347"/>
+        <location filename="libs/librepcb/editor/library/pkg/footprintlistmodel.cpp" line="346"/>
         <source>There is already a footprint with the name &quot;%1&quot;.</source>
         <translation>Посадочное место с названием &quot;%1&quot; уже существует.</translation>
     </message>
@@ -14817,32 +14817,32 @@ Do you want to save them before closing it?</source>
         <translation>Ошибка</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="249"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="248"/>
         <source>There is already a 3D model with the name &quot;%1&quot;.</source>
         <translation>3D-модель с названием &quot;%1&quot; уже существует.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="260"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="259"/>
         <source>Choose STEP Model</source>
         <translation>Выбор STEP-модели</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="294"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="293"/>
         <source>Failed to minify the provided STEP file, will keep the original as-is.</source>
         <translation>Не удалось уменьшить размер предоставленного STEP-файла, оставляем оригинал как есть.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="297"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="296"/>
         <source>Reason:</source>
         <translation>Причина:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="299"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="298"/>
         <source>Please &lt;a href=&apos;%1&apos;&gt;report this issue&lt;/a&gt; to the LibrePCB developers with the STEP file attached.</source>
         <translation>Пожалуйста, &lt;a href=&apos;%1&apos;&gt;сообщите об этой проблеме&lt;/a&gt; разработчикам LibrePCB, приложив этот STEP-файл.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="303"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagemodellistmodel.cpp" line="302"/>
         <source>Warning</source>
         <translation>Предупреждение</translation>
     </message>
@@ -14868,50 +14868,50 @@ Do you want to save them before closing it?</source>
 <context>
     <name>librepcb::editor::PackageTab</name>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="845"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="854"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="863"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="958"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2820"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2829"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2895"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="848"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="857"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="866"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="961"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2835"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2844"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2910"/>
         <source>Error</source>
         <translation>Ошибка</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1279"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1282"/>
         <source>Save Changes?</source>
         <translation>Сохранить изменения?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1280"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1283"/>
         <source>The package '%1' contains unsaved changes.
 Do you want to save them before closing it?</source>
         <translation>Пакет &apos;%1&apos; содержит несохранённые изменения.
 Хотите сохранить их перед закрытием?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1947"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1950"/>
         <source>(unconnected)</source>
         <translation>(не подключен)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2378"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2384"/>
         <source>New Line Width</source>
         <translation>Новая толщина линии</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2601"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2616"/>
         <source>Apply to all unspecified pads</source>
         <translation>Применить для всех неопределённых контактных площадок</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2624"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2639"/>
         <source>Fix Unspecified Pad Functions</source>
         <translation>Исправить  функции неопределённых контактных площадок</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2972"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2987"/>
         <source>Please select a footprint.</source>
         <translation>Пожалуйста, выберите посадочное место.</translation>
     </message>
@@ -15759,7 +15759,7 @@ Afterwards the project library can be updated.</source>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_addcomponent.cpp" line="187"/>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_addcomponent.cpp" line="234"/>
         <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_addcomponent.cpp" line="292"/>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_addcomponent.cpp" line="592"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_addcomponent.cpp" line="601"/>
         <source>Error</source>
         <translation>Ошибка</translation>
     </message>
@@ -15779,7 +15779,7 @@ Afterwards the project library can be updated.</source>
         <translation>Добавить компонент на схему</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_addcomponent.cpp" line="496"/>
+        <location filename="libs/librepcb/editor/project/schematic/fsm/schematiceditorstate_addcomponent.cpp" line="505"/>
         <source>The component with the UUID &quot;%1&quot; does not have any symbol.</source>
         <translation>Компонент с UUID &quot;%1&quot; не имеет никаких символов.</translation>
     </message>
