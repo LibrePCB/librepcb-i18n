@@ -3055,7 +3055,7 @@ This cutout is on the &quot;%1&quot; layer but does not have copper on both top 
     </message>
     <message>
         <location filename="libs/librepcb/editor/editorcommandset.h" line="804"/>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1867"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1868"/>
         <source>Lock Placement</source>
         <translation>ລັອກຕຳແໜ່ງ</translation>
     </message>
@@ -4186,97 +4186,97 @@ This cutout is on the &quot;%1&quot; layer but does not have copper on both top 
         <translation>ເລືອກເສັ້ນລາຍວົງຈອນທັງໝົດ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1849"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1850"/>
         <source>Measure Selected Segments Length</source>
         <translation>ແທກຄວາມຍາວຂອງສ່ວນເສັ້ນທີ່ເລືອກ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1850"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1851"/>
         <source>Measure the total length of all selected trace segments</source>
         <translation>ແທກຄວາມຍາວທັງໝົດຂອງທຸກສ່ວນເສັ້ນລາຍວົງຈອນທີ່ເລືອກ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1858"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1859"/>
         <source>Remove Whole Trace</source>
         <translation>ເອົາເສັ້ນລາຍວົງຈອນທັງໝົດອອກ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1859"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1860"/>
         <source>Remove the whole trace</source>
         <translation>ເອົາເສັ້ນລາຍວົງຈອນທັງໝົດອອກ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1868"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1869"/>
         <source>Toggle placement lock</source>
         <translation>ສະຫຼັບການລັອກຕຳແໜ່ງ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1876"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1877"/>
         <source>Visible</source>
         <translation>ການເບິ່ງເຫັນ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1877"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1878"/>
         <source>Toggle visibility</source>
         <translation>ສະຫຼັບການສະແດງຜົນ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1885"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1886"/>
         <source>Reset to Default</source>
         <translation>ຄືນຄ່າເລີ່ມຕົ້ນ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1886"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1887"/>
         <source>Restore default value</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1894"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1895"/>
         <source>Copy MPN to Clipboard</source>
         <translation>ສຳເນົາ MPN ໄປຍັງຄລິບບອດ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1895"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1896"/>
         <source>Copy this MPN into the clipboard</source>
         <translation>ສຳເນົາ MPN ນີ້ລົງໃນຄລິບບອດ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1903"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1904"/>
         <source>Place Remaining Gates</source>
         <translation>ວາງເກດທີ່ເຫຼືອ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1904"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1905"/>
         <source>Add more of the components gates to the schematic</source>
         <translation>ເພີ່ມເກດຂອງອຸປະກອນເຂົ້າໃນຜັງວົງຈອນຕື່ມອີກ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1912"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1913"/>
         <source>Open Product Website</source>
         <translation>ເປີດເວັບໄຊຜະລິດຕະພັນ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1913"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1914"/>
         <source>Open product details about this part in the web browser</source>
         <translation>ເປີດລາຍລະອຽດຜະລິດຕະພັນກ່ຽວກັບຊິ້ນສ່ວນນີ້ໃນເວັບບຣາວເຊີ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1921"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1922"/>
         <source>Open Pricing Website</source>
         <translation>ເປີດເວັບໄຊຂໍ້ມູນລາຄາ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1922"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1923"/>
         <source>Open pricing details about this part in the web browser</source>
         <translation>ເປີດລາຍລະອຽດລາຄາກ່ຽວກັບຊິ້ນສ່ວນນີ້ໃນເວັບບຣາວເຊີ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1931"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1932"/>
         <source>Generate Content</source>
         <translation>ສ້າງເນື້ອຫາ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/editorcommandset.h" line="1932"/>
+        <location filename="libs/librepcb/editor/editorcommandset.h" line="1933"/>
         <source>Various helper tools to generate or modify objects</source>
         <translation>ເຄື່ອງມືຊ່ວຍເຫຼືອຕ່າງໆເພື່ອສ້າງ ຫຼື ແກ້ໄຂວັດຖຸ</translation>
     </message>
@@ -8033,28 +8033,33 @@ You need at least LibrePCB %1 to open it.
 <context>
     <name>librepcb::editor::BoardEditorState_DrawTrace</name>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="533"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="534"/>
         <source>Draw Board Trace</source>
         <translation>ແຕ້ມເສັ້ນທອງແດງ (trace) ໃສ່ແຜ່ນວົງຈອນ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="541"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="542"/>
         <source>Invalid layer selected.</source>
         <translation>ຊັ້ນ (layer) ທີ່ເລືອກບໍ່ຖືກຕ້ອງ.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="549"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="550"/>
         <source>This pad is not connected to any net, therefore no trace can be attached to it. To allow attaching a trace, first connect this pad to a net in the schematics. So this is a problem of the schematics, not of the board.</source>
         <translation>ຂານີ້ (pad) ບໍ່ໄດ້ເຊື່ອມຕໍ່ກັບເນັດໃດໆ, ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດແຕ້ມເສັ້ນທອງແດງໃສ່ໄດ້. ເພື່ອໃຫ້ສາມາດແຕ້ມເສັ້ນທອງແດງໄດ້, ກະລຸນາເຊື່ອມຕໍ່ຂານີ້ເຂົ້າກັບເນັດໃນແຜນຜັງວົງຈອນ (schematic) ກ່ອນ. ນີ້ແມ່ນບັນຫາຈາກແຜນຜັງວົງຈອນ, ບໍ່ແມ່ນຈາກແຜ່ນວົງຈອນ.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="713"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="885"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="906"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="936"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="1056"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="714"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="886"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="907"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="937"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="1061"/>
         <source>Error</source>
         <translation>ຂໍ້ຜິດພາດ</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_drawtrace.cpp" line="1172"/>
+        <source>Path</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -8091,22 +8096,21 @@ You need at least LibrePCB %1 to open it.
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="916"/>
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="944"/>
         <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="973"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1346"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1367"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1383"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1404"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1420"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1509"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1525"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1544"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1573"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1599"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1621"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1640"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1659"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1678"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1693"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1827"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1329"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1350"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1366"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1387"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1403"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1492"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1508"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1527"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1556"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1582"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1604"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1623"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1642"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1661"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1676"/>
         <source>Error</source>
         <translation>ຂໍ້ຜິດພາດ</translation>
     </message>
@@ -8116,124 +8120,124 @@ You need at least LibrePCB %1 to open it.
         <translation>ບໍ່ມີ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1480"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1463"/>
         <source>Set Width</source>
         <translation>ກຳນົດຄວາມກວ້າງ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1691"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1674"/>
         <source>Copied to clipboard!</source>
         <translation>ຄັດລອກໃສ່ຄລິບບອດແລ້ວ!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1708"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1691"/>
         <source>Paste Board Elements</source>
         <translation>ວາງອົງປະກອບແຜ່ນວົງຈອນ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1838"/>
-        <source>Measurement Result</source>
-        <translation>ຜົນການແທກ</translation>
-    </message>
-    <message numerus="yes">
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1840"/>
-        <source>Total length of %n trace segment(s): %2 mm / %3 in</source>
-        <translation><numerusform>ຄວາມຍາວທັງໝົດຂອງສ່ວນເສັ້ນທາງ %n ສ່ວນ: %2 ມມ / %3 ນິ້ວ</numerusform></translation>
-    </message>
-    <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1848"/>
-        <source>WARNING: There are %1 trace segments selected, but not all of them are connected!</source>
-        <translation>ຄຳເຕືອນ: ມີ %1 ສ່ວນເສັ້ນທາງຖືກເລືອກ, ແຕ່ພວກມັນບໍ່ໄດ້ເຊື່ອມຕໍ່ກັນທັງໝົດ!</translation>
-    </message>
-    <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="1877"/>
-        <source>Selected trace segments may not branch!</source>
-        <translation>ສ່ວນເສັ້ນທາງທີ່ເລືອກຕ້ອງບໍ່ມີການແຕກແໜງ!</translation>
-    </message>
-    <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2398"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2318"/>
         <source>Net</source>
         <translation>ເນັດ (Net)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2401"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2321"/>
         <source>Class</source>
         <translation>ຄລາດ (Class)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2416"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2336"/>
         <source>Name</source>
         <translation>ຊື່</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2417"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2337"/>
         <source>Value</source>
         <translation>ຄ່າ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2418"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2338"/>
         <source>MPN</source>
         <translation>MPN</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2426"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2346"/>
         <source>Package</source>
         <translation>ແພັກເກດ (Package)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2430"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2350"/>
         <source>Pad</source>
         <translation>ແພັດ (Pad)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2434"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2354"/>
         <source>Signal</source>
         <translation>ສັນຍານ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2439"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2489"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2359"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2430"/>
         <source>Size</source>
         <translation>ຂະໜາດ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2452"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2372"/>
         <source>Slot</source>
         <translation>ຊ່ອງ (Slot)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2458"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2484"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2378"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2425"/>
         <source>Drill</source>
         <translation>ເຈາະ (Drill)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2469"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2389"/>
         <source>Layer</source>
         <translation>ຊັ້ນ (Layer)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2474"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2394"/>
         <source>Height</source>
         <translation>ຄວາມສູງ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2479"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2399"/>
         <source>Width</source>
         <translation>ຄວາມກວ້າງ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2496"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2404"/>
+        <source>Length</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2410"/>
+        <source>Path Min</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2414"/>
+        <source>Path Max</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2419"/>
+        <source>Path</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2437"/>
         <source>Start Layer</source>
         <translation>ຊັ້ນເລີ່ມຕົ້ນ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2497"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2438"/>
         <source>End Layer</source>
         <translation>ຊັ້ນສິ້ນສຸດ</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2502"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_select.cpp" line="2443"/>
         <source>Position</source>
         <translation>ຕຳແໜ່ງ</translation>
     </message>
