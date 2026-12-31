@@ -15703,7 +15703,7 @@ Därefter kan projektbiblioteket uppdateras.</translation>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="277"/>
         <source>An external application, which identifies itself as &apos;%1&apos;, wants to connect to LibrePCB for the first time. Only accept this if you trust that application and the request was triggered by yourself.</source>
-        <translation>Ett externt program som identifierar sig som &apos;%1&apos; vill ansluta till LibrePCB för första gången. Godkänn bara om du litar på programmet och själv startade begäran.</translation>
+        <translation>Ett externt program som identifierar sig som ”%1” vill ansluta till LibrePCB för första gången. Godkänn bara om du litar på programmet och själv gjorde begäran.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/rpc/rpcclientsmodel.cpp" line="286"/>
