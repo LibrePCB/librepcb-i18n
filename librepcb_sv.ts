@@ -6648,12 +6648,12 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
 <context>
     <name>librepcb::ComponentInstance</name>
     <message>
-        <location filename="libs/librepcb/core/project/circuit/componentinstance.cpp" line="215"/>
+        <location filename="libs/librepcb/core/project/circuit/componentinstance.cpp" line="255"/>
         <source>The component &quot;%1&quot; cannot be removed because it is still in use!</source>
         <translation>Komponenten &quot;%1&quot; kan inte tas bort eftersom den fortfarande används!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/project/circuit/componentinstance.cpp" line="253"/>
+        <location filename="libs/librepcb/core/project/circuit/componentinstance.cpp" line="293"/>
         <source>All symbols of a component must be placed in the same schematic.</source>
         <translation>Alla symboler för en komponent måste placeras i samma schema.</translation>
     </message>
@@ -7972,15 +7972,15 @@ Du behöver minst LibrePCB %1 för att öppna det.
 <context>
     <name>librepcb::editor::BoardEditorState_AddPad</name>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="459"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="458"/>
         <source>Add Pad to Board</source>
         <translation>Lägg till lödö på kortet</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="481"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="511"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="536"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="556"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="480"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="510"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="535"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="549"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
@@ -8003,15 +8003,15 @@ Du behöver minst LibrePCB %1 för att öppna det.
 <context>
     <name>librepcb::editor::BoardEditorState_AddVia</name>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="339"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="338"/>
         <source>Add via to board</source>
         <translation>Lägg till via på kortet</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="360"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="472"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="497"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="517"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="359"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="471"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="496"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="509"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
@@ -8377,130 +8377,140 @@ Du behöver minst LibrePCB %1 för att öppna det.
         <translation>Funktion:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="362"/>
-        <source>TextLabel</source>
-        <translation>Textetikett</translation>
-    </message>
-    <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="369"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="365"/>
         <source>Options:</source>
         <translation>Alternativ:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="378"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="374"/>
         <source>Lock</source>
         <translation>Lås</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="388"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="384"/>
         <source>Plated Holes</source>
         <translation>Pläterade hål</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="406"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="402"/>
         <source>Select previous hole</source>
         <translation>Välj föregående hål</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="419"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="415"/>
         <source>Select next hole</source>
         <translation>Välj nästa hål</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="432"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="428"/>
         <source>Remove current hole</source>
         <translation>Ta bort det aktuella hålet</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="443"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="439"/>
         <source>Add new hole</source>
         <translation>Lägg till nytt hål</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="483"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="479"/>
         <source>Clearances</source>
         <translation>Avstånd</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="492"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="488"/>
         <source>Stop Mask:</source>
         <translation>Lödmask:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="507"/>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="573"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="503"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="569"/>
         <source>Off</source>
         <translation>Av</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="523"/>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="589"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="519"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="585"/>
         <source>From Design Rules</source>
         <translation>Från konstruktionsreglerna</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="539"/>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="605"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="535"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="601"/>
         <source>Manual:</source>
         <translation>Manuellt:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="558"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="554"/>
         <source>Solder Paste:</source>
         <translation>Lödpasta:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="629"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="625"/>
         <source>Note: For THT pads the solder paste should usually be set to &apos;Off&apos;. But if enabled anyway, the solder paste is added only to the solder side of the pad.</source>
         <translation>Obs: För lödöar för hålmontering bör lödpasta normalt vara avstängd. Om den ändå aktiveras läggs lödpasta bara på lödöns lödsida.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="642"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="638"/>
         <source>Copper Keepout:</source>
         <translation>Kopparspärr:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="657"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="653"/>
         <source>Note: Intended to keep copper away from fiducials.</source>
         <translation>Obs! Avsedd att hålla koppar borta från referenspunkter.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="671"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="667"/>
         <source>Custom Shape</source>
         <translation>Anpassad form</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="685"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="681"/>
         <source>Coordinates are relative to the pad origin and before rotation.</source>
         <translation>Koordinaterna är relativa till lödöns utgångspunkt och anges före rotationen.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="354"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="187"/>
+        <source>None</source>
+        <translation>Ingen</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="202"/>
+        <source>The net cannot be changed because this net segment is connected to pads of devices.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="384"/>
         <source>Hole %1 of %2</source>
         <translation>Hål %1 av %2</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="358"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="388"/>
         <source>Pad has no holes</source>
         <translation>Lödön har inga hål</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="407"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="437"/>
         <source>The drill diameter is exceeding the pad width or height. Reduce the drill diameter or increase the pad width and/or height.</source>
         <translation>Borrdiametern överstiger lödöns bredd eller höjd. Minska borrdiametern eller öka lödöns bredd och/eller höjd.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="418"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="448"/>
         <source>The custom pad outline does not represent a valid area.</source>
         <translation>Den anpassade lödökonturen bildar inte ett giltigt område.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="425"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="455"/>
         <source>Invalid Properties</source>
         <translation>Ogiltiga egenskaper</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="479"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="461"/>
+        <source>Edit Pad</source>
+        <translation>Redigera lödö</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="519"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
@@ -9060,79 +9070,94 @@ Du behöver minst LibrePCB %1 för att öppna det.
         <translation>Nätsignal:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="39"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="35"/>
         <source>Position:</source>
         <translation>Position:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="56"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="52"/>
         <source>Drill Diameter:</source>
         <translation>Borrdiameter:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="68"/>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="89"/>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="140"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="64"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="85"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="136"/>
         <source>From Design Rules</source>
         <translation>Från konstruktionsreglerna</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="77"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="73"/>
         <source>Outer Diameter:</source>
         <translation>Ytterdiameter:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="98"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="94"/>
         <source>Start Layer:</source>
         <translation>Startlager:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="108"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="104"/>
         <source>End Layer:</source>
         <translation>Slutlager:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="118"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="114"/>
         <source>Exposure:</source>
         <translation>Friläggning:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="127"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="123"/>
         <source>The copper area of the via is covered with solder resist, i.e. not exposed.</source>
         <translation>Kopparområdet på vian täcks med lödmask och är alltså inte frilagt.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="130"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="126"/>
         <source>Off</source>
         <translation>Av</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="137"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="133"/>
         <source>A solder resist opening is created to expose the via. The clearance is taken from the board design rules.</source>
         <translation>En lödmasköppning skapas så att vian friläggs. Avståndet hämtas från kortets konstruktionsregler.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="147"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="143"/>
         <source>A solder resist opening with a custom clearance is created to expose the via.</source>
         <translation>En lödmasköppning med ett eget avstånd skapas så att vian friläggs.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="150"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="146"/>
         <source>Manual:</source>
         <translation>Manuellt:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="194"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="128"/>
+        <source>None</source>
+        <translation>Ingen</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="142"/>
+        <source>The net cannot be changed because this net segment is connected to pads of devices.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="222"/>
         <source>The drill diameter is exceeding the outer via size. Reduce the drill diameter or increase the via size.</source>
         <translation>Borrdiametern överstiger vians ytterdiameter. Minska borrdiametern eller öka vians storlek.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="202"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="230"/>
         <source>Invalid Properties</source>
         <translation>Ogiltiga egenskaper</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="235"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="236"/>
+        <source>Edit Via</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="271"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
@@ -9811,6 +9836,14 @@ Du behöver minst LibrePCB %1 för att öppna det.
         <location filename="libs/librepcb/editor/project/cmd/cmdchangebusofschematicbussegment.cpp" line="50"/>
         <source>Change Bus Of Segment</source>
         <translation>Byt buss för segment</translation>
+    </message>
+</context>
+<context>
+    <name>librepcb::editor::CmdChangeNetSignalOfBoardNetSegment</name>
+    <message>
+        <location filename="libs/librepcb/editor/project/cmd/cmdchangenetsignalofboardnetsegment.cpp" line="45"/>
+        <source>Change Net of Pads/Vias/Traces</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -14871,50 +14904,50 @@ Vill du spara dem innan du stänger den?</translation>
 <context>
     <name>librepcb::editor::PackageTab</name>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="848"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="857"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="866"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="961"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2835"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2844"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2910"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="852"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="861"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="870"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="974"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2876"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2885"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2951"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1282"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1295"/>
         <source>Save Changes?</source>
         <translation>Spara ändringar?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1283"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1296"/>
         <source>The package '%1' contains unsaved changes.
 Do you want to save them before closing it?</source>
         <translation>Kapslingen &apos;%1&apos; innehåller osparade ändringar.
 Vill du spara dem innan du stänger den?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1950"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1963"/>
         <source>(unconnected)</source>
         <translation>(oansluten)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2384"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2397"/>
         <source>New Line Width</source>
         <translation>Ny linjebredd</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2616"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2629"/>
         <source>Apply to all unspecified pads</source>
         <translation>Tillämpa på alla ospecificerade anslutningsytor</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2639"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2652"/>
         <source>Fix Unspecified Pad Functions</source>
         <translation>Rätta ospecificerade lödöfunktioner</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2987"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="3028"/>
         <source>Please select a footprint.</source>
         <translation>Välj ett komponentavtryck.</translation>
     </message>
@@ -15688,12 +15721,12 @@ Därefter kan projektbiblioteket uppdateras.</translation>
 <context>
     <name>librepcb::editor::RenumberComponentsModel</name>
     <message>
-        <location filename="libs/librepcb/editor/project/renumbercomponentsmodel.cpp" line="77"/>
+        <location filename="libs/librepcb/editor/project/renumbercomponentsmodel.cpp" line="76"/>
         <source>Renumber Components</source>
         <translation>Numrera om komponenter</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/renumbercomponentsmodel.cpp" line="103"/>
+        <location filename="libs/librepcb/editor/project/renumbercomponentsmodel.cpp" line="102"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
@@ -15992,17 +16025,17 @@ Därefter kan projektbiblioteket uppdateras.</translation>
 <context>
     <name>librepcb::editor::SchematicTab</name>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1396"/>
+        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1395"/>
         <source>Preparing schematics...</source>
         <translation>Förbereder scheman...</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1396"/>
+        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1395"/>
         <source>Cancel</source>
         <translation>Avbryt</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1425"/>
+        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1424"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
@@ -16364,52 +16397,52 @@ Därefter kan projektbiblioteket uppdateras.</translation>
         <translation>Egenskaper för %1</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="115"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="116"/>
         <source>symbol variant &quot;%1&quot;</source>
         <translation>symbolvariant &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="136"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="137"/>
         <source>Gate</source>
         <translation>Symbol</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="137"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="138"/>
         <source>Gate &apos;%1&apos;</source>
         <translation>Symbol &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="181"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="182"/>
         <source>Attributes of Selected Part</source>
         <translation>Attribut för vald del</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="184"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="185"/>
         <source>Attributes of Component</source>
         <translation>Attribut för komponent</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="218"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="219"/>
         <source>Change properties of %1</source>
         <translation>Ändra egenskaper för %1</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="228"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="229"/>
         <source>%1 gets renamed to %2</source>
         <translation>%1 byter namn till %2</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="229"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="230"/>
         <source>There is already a component with the name &apos;%1&apos; in the schematic. Do you want to swap their names?</source>
         <translation>Det finns redan en komponent med namnet &apos;%1&apos; i schemat. Vill du byta plats på deras namn?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="235"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="236"/>
         <source>Name already in use</source>
         <translation>Namnet används redan</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="282"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="283"/>
         <source>Error</source>
         <translation>Fel</translation>
     </message>
@@ -20059,32 +20092,32 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
 <context>
     <name>ui::PackageEditorTab</name>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="770"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="799"/>
         <source>Helper Tools</source>
         <translation>Hjälpverktyg</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="867"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="896"/>
         <source>Background Image</source>
         <translation>Bakgrundsbild</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="885"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="914"/>
         <source>Devices</source>
         <translation>Enheter</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="897"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="926"/>
         <source>Solder Paste</source>
         <translation>Lödpasta</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="909"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="938"/>
         <source>Silkscreen</source>
         <translation>Screentryck</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="921"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="950"/>
         <source>Solder Resist</source>
         <translation>Lödmask</translation>
     </message>
@@ -20100,6 +20133,19 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
         <location filename="libs/librepcb/ui/library/pkg/packageeditortagspanel.slint" line="86"/>
         <source>Suggested Tags:</source>
         <translation>Föreslagna taggar:</translation>
+    </message>
+</context>
+<context>
+    <name>ui::PackageMetadataTab</name>
+    <message>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="215"/>
+        <source>Drawing:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="223"/>
+        <source>URL to online package drawing (optional)</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -20123,42 +20169,42 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
 <context>
     <name>ui::PackagePadsEditorTab</name>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="268"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="297"/>
         <source>Add all (potentially solderable) package pads which are electrically independent, no matter if they actually have an electrical function in a particular part.</source>
         <translation>Lägg till alla elektriskt oberoende lödöar i paketet som kan lödas, oavsett om de har någon elektrisk funktion i den aktuella komponenten.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="269"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="298"/>
         <source>For example, a thermal pad should be listed here, even though it may not have an electrical function.</source>
         <translation>En värmeavledande lödö bör till exempel läggas till här även om den saknar elektrisk funktion.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="270"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="299"/>
         <source>Once the package is finished, it is *not* possible anymore to add or remove pads.</source>
         <translation>När paketet är färdigt går det *inte* längre att lägga till eller ta bort lödöar.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="276"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="305"/>
         <source>Important:</source>
         <translation>Viktigt:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="287"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="316"/>
         <source>Add Pads:</source>
         <translation>Lägg till lödöar:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="292"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="321"/>
         <source>Pad name (may contain ranges like \&quot;1..5\&quot;)</source>
         <translation>Lödöns namn (kan innehålla intervall som \&quot;1..5\&quot;)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="340"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="369"/>
         <source>Finish</source>
         <translation>Avsluta</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="350"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="379"/>
         <source>Back</source>
         <translation>Tillbaka</translation>
     </message>
@@ -20166,32 +20212,32 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
 <context>
     <name>ui::PackageTab</name>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1102"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1131"/>
         <source>Metadata</source>
         <translation>Metadata</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1103"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1132"/>
         <source>Pads</source>
         <translation>Lödöar</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1104"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1133"/>
         <source>Footprints</source>
         <translation>Komponentavtryck</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1105"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1134"/>
         <source>3D Models</source>
         <translation>3D-modeller</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1201"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1230"/>
         <source>This package is used by the following devices:</source>
         <translation>Det här paketet används av följande enheter:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1202"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1231"/>
         <source>This package is not used by any device.</source>
         <translation>Det här paketet används inte av någon enhet.</translation>
     </message>

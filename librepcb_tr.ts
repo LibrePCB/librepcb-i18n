@@ -6647,12 +6647,12 @@ Bu sembolde bu kuralın izlenmediği görülüyor. Ancak düzensiz sembol şekil
 <context>
     <name>librepcb::ComponentInstance</name>
     <message>
-        <location filename="libs/librepcb/core/project/circuit/componentinstance.cpp" line="215"/>
+        <location filename="libs/librepcb/core/project/circuit/componentinstance.cpp" line="255"/>
         <source>The component &quot;%1&quot; cannot be removed because it is still in use!</source>
         <translation>&quot;%1&quot; bileşeni hâlâ kullanımda olduğu için kaldırılamaz!</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/core/project/circuit/componentinstance.cpp" line="253"/>
+        <location filename="libs/librepcb/core/project/circuit/componentinstance.cpp" line="293"/>
         <source>All symbols of a component must be placed in the same schematic.</source>
         <translation>Bir bileşenin tüm sembolleri aynı şematiğe yerleştirilmelidir.</translation>
     </message>
@@ -7971,15 +7971,15 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
 <context>
     <name>librepcb::editor::BoardEditorState_AddPad</name>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="459"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="458"/>
         <source>Add Pad to Board</source>
         <translation>Karta Ped Ekle</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="481"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="511"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="536"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="556"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="480"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="510"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="535"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addpad.cpp" line="549"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -8002,15 +8002,15 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
 <context>
     <name>librepcb::editor::BoardEditorState_AddVia</name>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="339"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="338"/>
         <source>Add via to board</source>
         <translation>Karta via ekle</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="360"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="472"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="497"/>
-        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="517"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="359"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="471"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="496"/>
+        <location filename="libs/librepcb/editor/project/board/fsm/boardeditorstate_addvia.cpp" line="509"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -8376,130 +8376,140 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
         <translation>İşlev:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="362"/>
-        <source>TextLabel</source>
-        <translation>TextLabel</translation>
-    </message>
-    <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="369"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="365"/>
         <source>Options:</source>
         <translation>Seçenekler:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="378"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="374"/>
         <source>Lock</source>
         <translation>Kilitle</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="388"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="384"/>
         <source>Plated Holes</source>
         <translation>Kaplamalı Delikler</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="406"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="402"/>
         <source>Select previous hole</source>
         <translation>Önceki deliği seç</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="419"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="415"/>
         <source>Select next hole</source>
         <translation>Sonraki deliği seç</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="432"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="428"/>
         <source>Remove current hole</source>
         <translation>Geçerli deliği kaldır</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="443"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="439"/>
         <source>Add new hole</source>
         <translation>Yeni delik ekle</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="483"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="479"/>
         <source>Clearances</source>
         <translation>Boşluklar</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="492"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="488"/>
         <source>Stop Mask:</source>
         <translation>Lehim Maskesi:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="507"/>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="573"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="503"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="569"/>
         <source>Off</source>
         <translation>Kapalı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="523"/>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="589"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="519"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="585"/>
         <source>From Design Rules</source>
         <translation>Tasarım Kurallarından</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="539"/>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="605"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="535"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="601"/>
         <source>Manual:</source>
         <translation>Manuel:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="558"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="554"/>
         <source>Solder Paste:</source>
         <translation>Lehim Pastası:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="629"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="625"/>
         <source>Note: For THT pads the solder paste should usually be set to &apos;Off&apos;. But if enabled anyway, the solder paste is added only to the solder side of the pad.</source>
         <translation>Not: THT pedler için lehim pastası genellikle &apos;Kapalı&apos; olarak ayarlanmalıdır. Ancak yine de etkinleştirilirse, lehim pastası yalnızca pedin lehim tarafına eklenir.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="642"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="638"/>
         <source>Copper Keepout:</source>
         <translation>Bakır Yasak Bölgesi:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="657"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="653"/>
         <source>Note: Intended to keep copper away from fiducials.</source>
         <translation>Not: Bakırı referans işaretlerinden uzak tutmak için tasarlanmıştır.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="671"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="667"/>
         <source>Custom Shape</source>
         <translation>Özel Şekil</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="685"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.ui" line="681"/>
         <source>Coordinates are relative to the pad origin and before rotation.</source>
         <translation>Koordinatlar, ped orijinine göre ve döndürmeden öncedir.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="354"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="187"/>
+        <source>None</source>
+        <translation>Yok</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="202"/>
+        <source>The net cannot be changed because this net segment is connected to pads of devices.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="384"/>
         <source>Hole %1 of %2</source>
         <translation>%2 delikten %1.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="358"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="388"/>
         <source>Pad has no holes</source>
         <translation>Pedin deliği yok</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="407"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="437"/>
         <source>The drill diameter is exceeding the pad width or height. Reduce the drill diameter or increase the pad width and/or height.</source>
         <translation>Delik çapı, ped genişliğini veya yüksekliğini aşıyor. Delik çapını azaltın veya ped genişliğini ve/veya yüksekliğini artırın.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="418"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="448"/>
         <source>The custom pad outline does not represent a valid area.</source>
         <translation>Özel ped dış hattı geçerli bir alanı temsil etmiyor.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="425"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="455"/>
         <source>Invalid Properties</source>
         <translation>Geçersiz Özellikler</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="479"/>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="461"/>
+        <source>Edit Pad</source>
+        <translation>Pedi Düzenle</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="519"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -9059,79 +9069,94 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
         <translation>Ağ Sinyali:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="39"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="35"/>
         <source>Position:</source>
         <translation>Konum:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="56"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="52"/>
         <source>Drill Diameter:</source>
         <translation>Delik Çapı:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="68"/>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="89"/>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="140"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="64"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="85"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="136"/>
         <source>From Design Rules</source>
         <translation>Tasarım Kurallarından</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="77"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="73"/>
         <source>Outer Diameter:</source>
         <translation>Dış Çap:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="98"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="94"/>
         <source>Start Layer:</source>
         <translation>Başlangıç Katmanı:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="108"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="104"/>
         <source>End Layer:</source>
         <translation>Bitiş Katmanı:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="118"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="114"/>
         <source>Exposure:</source>
         <translation>Açıklık:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="127"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="123"/>
         <source>The copper area of the via is covered with solder resist, i.e. not exposed.</source>
         <translation>Via&apos;nın bakır alanı lehim maskesiyle kaplanır, yani açıkta değildir.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="130"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="126"/>
         <source>Off</source>
         <translation>Kapalı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="137"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="133"/>
         <source>A solder resist opening is created to expose the via. The clearance is taken from the board design rules.</source>
         <translation>Via&apos;yı açığa çıkarmak için bir lehim maskesi açıklığı oluşturulur. Boşluk, kart tasarım kurallarından alınır.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="147"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="143"/>
         <source>A solder resist opening with a custom clearance is created to expose the via.</source>
         <translation>Via&apos;yı açığa çıkarmak için özel bir boşlukla bir lehim maskesi açıklığı oluşturulur.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="150"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.ui" line="146"/>
         <source>Manual:</source>
         <translation>Manuel:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="194"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="128"/>
+        <source>None</source>
+        <translation>Yok</translation>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="142"/>
+        <source>The net cannot be changed because this net segment is connected to pads of devices.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="222"/>
         <source>The drill diameter is exceeding the outer via size. Reduce the drill diameter or increase the via size.</source>
         <translation>Delik çapı, via&apos;nın dış boyutunu aşıyor. Delik çapını azaltın veya via boyutunu artırın.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="202"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="230"/>
         <source>Invalid Properties</source>
         <translation>Geçersiz Özellikler</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="235"/>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="236"/>
+        <source>Edit Via</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="271"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -9810,6 +9835,14 @@ Bunu açmak için en az LibrePCB %1 sürümüne ihtiyacınız var.
         <location filename="libs/librepcb/editor/project/cmd/cmdchangebusofschematicbussegment.cpp" line="50"/>
         <source>Change Bus Of Segment</source>
         <translation>Segmentin Veri Yolunu Değiştir</translation>
+    </message>
+</context>
+<context>
+    <name>librepcb::editor::CmdChangeNetSignalOfBoardNetSegment</name>
+    <message>
+        <location filename="libs/librepcb/editor/project/cmd/cmdchangenetsignalofboardnetsegment.cpp" line="45"/>
+        <source>Change Net of Pads/Vias/Traces</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -14855,50 +14888,50 @@ Kapatmadan önce bunları kaydetmek ister misiniz?</translation>
 <context>
     <name>librepcb::editor::PackageTab</name>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="848"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="857"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="866"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="961"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2835"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2844"/>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2910"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="852"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="861"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="870"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="974"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2876"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2885"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2951"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1282"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1295"/>
         <source>Save Changes?</source>
         <translation>Değişiklikleri Kaydet?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1283"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1296"/>
         <source>The package '%1' contains unsaved changes.
 Do you want to save them before closing it?</source>
         <translation>&apos;%1&apos; paketi kaydedilmemiş değişiklikler içeriyor.
 Kapatmadan önce bunları kaydetmek ister misiniz?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1950"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="1963"/>
         <source>(unconnected)</source>
         <translation>(bağlantısız)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2384"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2397"/>
         <source>New Line Width</source>
         <translation>Yeni Çizgi Genişliği</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2616"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2629"/>
         <source>Apply to all unspecified pads</source>
         <translation>Tüm belirtilmemiş pedlere uygula</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2639"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2652"/>
         <source>Fix Unspecified Pad Functions</source>
         <translation>Belirtilmemiş Ped İşlevlerini Düzelt</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="2987"/>
+        <location filename="libs/librepcb/editor/library/pkg/packagetab.cpp" line="3028"/>
         <source>Please select a footprint.</source>
         <translation>Lütfen bir ayak izi seçin.</translation>
     </message>
@@ -15668,12 +15701,12 @@ Bundan sonra proje kütüphanesi güncellenebilir.</translation>
 <context>
     <name>librepcb::editor::RenumberComponentsModel</name>
     <message>
-        <location filename="libs/librepcb/editor/project/renumbercomponentsmodel.cpp" line="77"/>
+        <location filename="libs/librepcb/editor/project/renumbercomponentsmodel.cpp" line="76"/>
         <source>Renumber Components</source>
         <translation>Bileşenleri Yeniden Numaralandır</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/renumbercomponentsmodel.cpp" line="103"/>
+        <location filename="libs/librepcb/editor/project/renumbercomponentsmodel.cpp" line="102"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -15972,17 +16005,17 @@ Bundan sonra proje kütüphanesi güncellenebilir.</translation>
 <context>
     <name>librepcb::editor::SchematicTab</name>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1396"/>
+        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1395"/>
         <source>Preparing schematics...</source>
         <translation>Şematikler hazırlanıyor...</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1396"/>
+        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1395"/>
         <source>Cancel</source>
         <translation>İptal</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1425"/>
+        <location filename="libs/librepcb/editor/project/schematic/schematictab.cpp" line="1424"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -16344,52 +16377,52 @@ Bundan sonra proje kütüphanesi güncellenebilir.</translation>
         <translation>%1 Özellikleri</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="115"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="116"/>
         <source>symbol variant &quot;%1&quot;</source>
         <translation>&quot;%1&quot; sembol varyantı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="136"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="137"/>
         <source>Gate</source>
         <translation>Kapı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="137"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="138"/>
         <source>Gate &apos;%1&apos;</source>
         <translation>&apos;%1&apos; kapısı</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="181"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="182"/>
         <source>Attributes of Selected Part</source>
         <translation>Seçili Parçanın Öznitelikleri</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="184"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="185"/>
         <source>Attributes of Component</source>
         <translation>Bileşenin Öznitelikleri</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="218"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="219"/>
         <source>Change properties of %1</source>
         <translation>%1 özelliklerini değiştir</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="228"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="229"/>
         <source>%1 gets renamed to %2</source>
         <translation>%1, %2 olarak yeniden adlandırılacak</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="229"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="230"/>
         <source>There is already a component with the name &apos;%1&apos; in the schematic. Do you want to swap their names?</source>
         <translation>Şematikte &apos;%1&apos; adında bir bileşen zaten var. Adlarını değiştirmek (takas etmek) ister misiniz?</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="235"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="236"/>
         <source>Name already in use</source>
         <translation>Ad zaten kullanımda</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="282"/>
+        <location filename="libs/librepcb/editor/project/schematic/symbolinstancepropertiesdialog.cpp" line="283"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
@@ -20038,32 +20071,32 @@ Dikkat: Bu hemen uygulanacak ve geri alınamaz!</translation>
 <context>
     <name>ui::PackageEditorTab</name>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="770"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="799"/>
         <source>Helper Tools</source>
         <translation>Yardımcı Araçlar</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="867"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="896"/>
         <source>Background Image</source>
         <translation>Arka Plan Resmi</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="885"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="914"/>
         <source>Devices</source>
         <translation>Aygıtlar</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="897"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="926"/>
         <source>Solder Paste</source>
         <translation>Lehim Pastası</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="909"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="938"/>
         <source>Silkscreen</source>
         <translation>Serigrafi</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="921"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="950"/>
         <source>Solder Resist</source>
         <translation>Lehim Maskesi</translation>
     </message>
@@ -20079,6 +20112,19 @@ Dikkat: Bu hemen uygulanacak ve geri alınamaz!</translation>
         <location filename="libs/librepcb/ui/library/pkg/packageeditortagspanel.slint" line="86"/>
         <source>Suggested Tags:</source>
         <translation>Önerilen Etiketler:</translation>
+    </message>
+</context>
+<context>
+    <name>ui::PackageMetadataTab</name>
+    <message>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="215"/>
+        <source>Drawing:</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="223"/>
+        <source>URL to online package drawing (optional)</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -20102,42 +20148,42 @@ Dikkat: Bu hemen uygulanacak ve geri alınamaz!</translation>
 <context>
     <name>ui::PackagePadsEditorTab</name>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="268"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="297"/>
         <source>Add all (potentially solderable) package pads which are electrically independent, no matter if they actually have an electrical function in a particular part.</source>
         <translation>Elektriksel olarak bağımsız olan tüm (potansiyel olarak lehimlenebilir) paket pedlerini ekleyin, belirli bir parçada gerçekten elektriksel bir işlevi olup olmadığına bakılmaksızın.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="269"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="298"/>
         <source>For example, a thermal pad should be listed here, even though it may not have an electrical function.</source>
         <translation>Örneğin, elektriksel bir işlevi olmasa bile bir termal ped burada listelenmelidir.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="270"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="299"/>
         <source>Once the package is finished, it is *not* possible anymore to add or remove pads.</source>
         <translation>Paket tamamlandıktan sonra ped ekleme veya kaldırmanın artık mümkün olmadığını unutmayın.</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="276"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="305"/>
         <source>Important:</source>
         <translation>Önemli:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="287"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="316"/>
         <source>Add Pads:</source>
         <translation>Pedler Ekle:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="292"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="321"/>
         <source>Pad name (may contain ranges like \&quot;1..5\&quot;)</source>
         <translation>Ped adı (&quot;1..5&quot; gibi aralıklar içerebilir)</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="340"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="369"/>
         <source>Finish</source>
         <translation>Bitir</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="350"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="379"/>
         <source>Back</source>
         <translation>Geri</translation>
     </message>
@@ -20145,32 +20191,32 @@ Dikkat: Bu hemen uygulanacak ve geri alınamaz!</translation>
 <context>
     <name>ui::PackageTab</name>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1102"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1131"/>
         <source>Metadata</source>
         <translation>Meta Veri</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1103"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1132"/>
         <source>Pads</source>
         <translation>Padler</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1104"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1133"/>
         <source>Footprints</source>
         <translation>Ayak İzleri</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1105"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1134"/>
         <source>3D Models</source>
         <translation>3B Modeller</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1201"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1230"/>
         <source>This package is used by the following devices:</source>
         <translation>Bu paket aşağıdaki aygıtlar tarafından kullanılıyor:</translation>
     </message>
     <message>
-        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1202"/>
+        <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="1231"/>
         <source>This package is not used by any device.</source>
         <translation>Bu paket hiçbir aygıt tarafından kullanılmıyor.</translation>
     </message>
