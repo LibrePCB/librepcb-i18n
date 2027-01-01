@@ -709,7 +709,7 @@
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="295"/>
         <source>Export the contained footprint(s) to a graphical file. Supported file extensions: %1</source>
-        <translation>Exportera de ingående kapslingsavtrycken till en bildfil. Filnamnstillägg som stöds: %1</translation>
+        <translation>Exportera de ingående fotavtrycken till en bildfil. Filnamnstillägg som stöds: %1</translation>
     </message>
     <message>
         <location filename="apps/librepcb-cli/commandlineinterface.cpp" line="303"/>
@@ -1185,7 +1185,7 @@
     <message>
         <location filename="libs/librepcb/editor/workspace/desktopintegration.cpp" line="131"/>
         <source>To avoid troubles, only proceed if there are no other (installed) LibrePCB applications on this computer.</source>
-        <translation>Fortsätt bara om det inte finns några andra installerade LibrePCB-program på datorn, så undviker du problem.</translation>
+        <translation>Fortsätt bara om det inte finns några andra LibrePCB-program installerade på datorn, så undviker du problem.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/desktopintegration.cpp" line="144"/>
@@ -6783,7 +6783,7 @@ Regeln verkar inte följas för denna symbol. För oregelbundna symbolformer kan
     <message>
         <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="389"/>
         <source>Failed to export image &apos;%1&apos; due to unknown file extension. Supported extensions: %2</source>
-        <translation>Det gick inte att exportera bilden ’%1’ på grund av ett okänt filnamnstillägg. Filnamnstillägg som stöds: %2</translation>
+        <translation>Det gick inte att exportera bilden ”%1” eftersom filnamnstillägget är okänt. Filnamnstillägg som stöds: %2</translation>
     </message>
     <message>
         <location filename="libs/librepcb/core/export/graphicsexport.cpp" line="396"/>
@@ -16695,7 +16695,7 @@ Vill du spara dem innan du stänger den?</translation>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="228"/>
         <source>Allows external applications (e.g. AI agents) to control LibrePCB.</source>
-        <translation>Tillåter externa program (t.ex. AI-agenter) att styra LibrePCB.</translation>
+        <translation>Låter externa program (t.ex. AI-agenter) styra LibrePCB.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/workspace/workspacesettingsdialog.ui" line="247"/>
@@ -19942,7 +19942,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="43"/>
         <source>Successful</source>
-        <translation>Lyckat</translation>
+        <translation>Lyckades</translation>
     </message>
     <message numerus="yes">
         <location filename="libs/librepcb/ui/project/orderpanel.slint" line="45"/>
@@ -20597,7 +20597,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="162"/>
         <source>Deny</source>
-        <translation>Neka</translation>
+        <translation>Neka åtkomst</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="171"/>
@@ -20645,7 +20645,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="313"/>
         <source>Allow requesting more permissions</source>
-        <translation>Tillåt begäran om fler behörigheter</translation>
+        <translation>Tillåt att fler behörigheter begärs</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="314"/>
@@ -20660,7 +20660,7 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/rpcclientspopup.slint" line="324"/>
         <source>Remove the permissions granted for specific projects and libraries</source>
-        <translation>Ta bort behörigheter för enskilda projekt och bibliotek</translation>
+        <translation>Ta bort de behörigheter som beviljats för specifika projekt och bibliotek</translation>
     </message>
 </context>
 <context>
