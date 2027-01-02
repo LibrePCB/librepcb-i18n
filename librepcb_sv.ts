@@ -8477,7 +8477,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="202"/>
         <source>The net cannot be changed because this net segment is connected to pads of devices.</source>
-        <translation type="unfinished"/>
+        <translation>Nätet kan inte ändras eftersom det här nätsegmentet är anslutet till lödytor på komponenter.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardpadpropertiesdialog.cpp" line="384"/>
@@ -9139,7 +9139,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="142"/>
         <source>The net cannot be changed because this net segment is connected to pads of devices.</source>
-        <translation type="unfinished"/>
+        <translation>Nätet kan inte ändras eftersom det här nätsegmentet är anslutet till lödytor på komponenter.</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="222"/>
@@ -9154,7 +9154,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="236"/>
         <source>Edit Via</source>
-        <translation type="unfinished"/>
+        <translation>Redigera via</translation>
     </message>
     <message>
         <location filename="libs/librepcb/editor/project/board/boardviapropertiesdialog.cpp" line="271"/>
@@ -9843,7 +9843,7 @@ Du behöver minst LibrePCB %1 för att öppna det.
     <message>
         <location filename="libs/librepcb/editor/project/cmd/cmdchangenetsignalofboardnetsegment.cpp" line="45"/>
         <source>Change Net of Pads/Vias/Traces</source>
-        <translation type="unfinished"/>
+        <translation>Ändra nät för lödytor/vior/ledarbanor</translation>
     </message>
 </context>
 <context>
@@ -20140,12 +20140,12 @@ Observera: Ändringen börjar gälla omedelbart och kan inte ångras!</translati
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="215"/>
         <source>Drawing:</source>
-        <translation type="unfinished"/>
+        <translation>Ritning:</translation>
     </message>
     <message>
         <location filename="libs/librepcb/ui/library/pkg/packagetab.slint" line="223"/>
         <source>URL to online package drawing (optional)</source>
-        <translation type="unfinished"/>
+        <translation>Webbadress till kapslingsritning (valfritt)</translation>
     </message>
 </context>
 <context>
